@@ -455,7 +455,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.baryshnikovarts.org/"
    }
   },
@@ -471,7 +471,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bax.org/"
    }
   },
@@ -1270,7 +1270,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.gemsny.org/"
    }
   },
@@ -2496,7 +2496,7 @@
    "active": true,
    "discovery": {
     "status": "error",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "timed out or crashed"
    }
   },
@@ -4415,7 +4415,7 @@
    "active": true,
    "discovery": {
     "status": "error",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "timed out or crashed"
    }
   },
@@ -4892,7 +4892,7 @@
    "active": true,
    "discovery": {
     "status": "error",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "timed out or crashed"
    }
   },
@@ -5186,7 +5186,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-16",
+    "checked": "2026-11-23",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.evidencedance.com/"
    }
   },
