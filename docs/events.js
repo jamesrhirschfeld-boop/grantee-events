@@ -1,8 +1,8 @@
 window.EVENTS = {
- "generated_at": "2026-11-23T13:35:21+00:00",
+ "generated_at": "2026-11-30T13:31:38+00:00",
  "window": {
-  "start": "2026-11-23",
-  "end": "2027-01-22"
+  "start": "2026-11-30",
+  "end": "2027-01-29"
  },
  "orgs": [
   "92NY Harkness Dance Center",
@@ -10,12 +10,12 @@ window.EVENTS = {
   "Abrons Arts Center",
   "AILEY",
   "American Composers Orchestra",
+  "Apollo Theater",
   "Ars Nova",
   "Asian American Arts Alliance (A4)",
   "Atlantic Theater Company",
   "BAAD! Bronx Academy of Arts and Dance",
   "Bang on a Can",
-  "Bedlam",
   "Belongó",
   "Beth Morrison Projects",
   "The Billie Holiday Theatre",
@@ -38,14 +38,12 @@ window.EVENTS = {
   "Composers Now",
   "Culture Lab LIC",
   "Dance Heginbotham",
-  "Dance Lab New York",
   "Danspace Project",
   "Dorrance Dance",
   "EMERGE125",
   "En Garde Arts",
   "Ensemble Studio Theatre",
   "Entertainment Community Fund",
-  "EPIC Players",
   "Flamenco Vivo Carlota Santana",
   "Flushing Town Hall",
   "FRIGID New York",
@@ -88,7 +86,6 @@ window.EVENTS = {
   "The Metropolitan Opera",
   "Miller Theatre",
   "Movement Research",
-  "MOVE|NYC|",
   "Multicultural Music Group",
   "National Black Theatre",
   "The National Jazz Museum in Harlem",
@@ -97,7 +94,6 @@ window.EVENTS = {
   "New 42",
   "New Dramatists",
   "New Federal Theatre",
-  "The New Group",
   "New Music USA",
   "New York City Ballet",
   "New York City Center",
@@ -107,7 +103,6 @@ window.EVENTS = {
   "New York Theatre Workshop",
   "Nuyorican Poets Cafe",
   "Omnium Circus",
-  "OPERA America",
   "Orchestra of St. Luke's",
   "Orpheus Chamber Orchestra",
   "PAC NYC",
@@ -128,7 +123,6 @@ window.EVENTS = {
   "Signature Theatre",
   "Skirball Center for the Performing Arts",
   "Snug Harbor",
-  "STREB",
   "Symphony Space",
   "Talea Ensemble",
   "The Tank",
@@ -146,101 +140,116 @@ window.EVENTS = {
   "The Wooster Group",
   "Working Theater",
   "Works & Process",
-  "World Music Institute",
   "WP Theater",
   "Yarn/Wire"
  ],
  "counts": {
-  "92NY Harkness Dance Center": 20,
+  "92NY Harkness Dance Center": 17,
   "A.R.T./New York": 5,
-  "Abrons Arts Center": 7,
+  "Abrons Arts Center": 8,
   "Belongó": 3,
-  "AILEY": 59,
+  "AILEY": 40,
   "American Composers Orchestra": 1,
+  "Apollo Theater": 2,
   "Ars Nova": 3,
-  "Atlantic Theater Company": 32,
+  "Atlantic Theater Company": 44,
   "BAAD! Bronx Academy of Arts and Dance": 1,
   "Bang on a Can": 1,
-  "Bedlam": 6,
-  "Beth Morrison Projects": 11,
+  "Beth Morrison Projects": 13,
   "Blank Forms": 1,
-  "Brooklyn Academy of Music": 23,
-  "Carnegie Hall": 29,
+  "Brooklyn Academy of Music": 18,
+  "Carnegie Hall": 31,
   "Center for Performance Research": 6,
   "Center for Traditional Music and Dance": 4,
-  "Chamber Music Society of Lincoln Center": 12,
-  "Classic Stage Company": 16,
+  "Chamber Music Society of Lincoln Center": 15,
+  "Classic Stage Company": 5,
   "Dance Heginbotham": 14,
-  "Dance Lab New York": 1,
   "Danspace Project": 6,
   "Dorrance Dance": 2,
   "EMERGE125": 2,
   "En Garde Arts": 16,
   "Ensemble Studio Theatre": 3,
   "Flamenco Vivo Carlota Santana": 1,
-  "Flushing Town Hall": 6,
+  "Flushing Town Hall": 4,
   "National Yiddish Theatre Folksbiene": 1,
-  "L'Alliance New York": 21,
+  "L'Alliance New York": 15,
   "Gibney Dance": 4,
-  "HERE": 35,
+  "HERE": 15,
   "Imani Winds": 1,
   "International Contemporary Ensemble": 1,
-  "Irish Arts Center": 3,
-  "Irish Repertory Theatre": 93,
+  "Irish Arts Center": 4,
+  "Irish Repertory Theatre": 72,
   "ISSUE Project Room": 3,
   "JACK Arts": 5,
   "JACK Quartet": 2,
   "JCAL": 2,
-  "Jazz at Lincoln Center": 23,
+  "Jazz at Lincoln Center": 16,
   "José Limón Dance Foundation": 3,
   "Kaufman Music Center": 6,
+  "Keen Company": 0,
   "Kupferberg Center for the Arts at Queens College": 9,
-  "La MaMa Experimental Theatre Club": 16,
+  "Kyle Abraham Dance Vanguard": 0,
+  "La MaMa Experimental Theatre Club": 13,
+  "League of American Orchestras": 0,
   "Les Ballets Trockadero de Monte Carlo": 1,
-  "Lincoln Center for the Performing Arts": 50,
-  "Lincoln Center Theater": 90,
-  "Jalopy Theatre and School of Folk Music": 21,
+  "Lincoln Center for the Performing Arts": 7,
+  "Lincoln Center Theater": 74,
+  "Jalopy Theatre and School of Folk Music": 18,
   "The Louis Armstrong House Museum": 1,
   "Lower Manhattan Cultural Council": 10,
+  "Ma-Yi Theater Company": 0,
   "Mabou Mines": 15,
   "Mama Foundation for the Arts": 1,
-  "Manhattan Theatre Club": 59,
+  "Manhattan Theatre Club": 53,
+  "Mark Morris Dance Group": 0,
   "Martha Graham Dance Company": 3,
   "MasterVoices": 1,
   "MCC Theater": 1,
   "Miller Theatre": 3,
-  "MOVE|NYC|": 1,
+  "Mint Theater Company": 0,
+  "MOVE|NYC|": 0,
   "Movement Research": 2,
-  "National Black Theatre": 5,
-  "National Sawdust": 14,
+  "NAMT": 0,
+  "National Black Theatre": 4,
+  "National Sawdust": 15,
   "New Dramatists": 4,
-  "New Music USA": 21,
-  "New York City Ballet": 52,
+  "New Georges": 0,
+  "New Music USA": 16,
+  "New York City Ballet": 47,
   "New York City Center": 2,
   "New York City Children's Theater": 0,
-  "New York Philharmonic": 32,
-  "New York Theatre Ballet": 8,
-  "New York Theatre Workshop": 52,
-  "OPERA America": 2,
-  "Orchestra of St. Luke's": 11,
+  "New York City Players": 0,
+  "New York Philharmonic": 33,
+  "The New York Public Library for the Performing Arts": 0,
+  "New York Public Radio": 0,
+  "New York Theatre Ballet": 7,
+  "New York Theatre Workshop": 46,
+  "New Yorkers for Culture and Arts": 0,
+  "OPERA America": 0,
+  "Orchestra of St. Luke's": 8,
   "Orpheus Chamber Orchestra": 2,
+  "Page 73 Productions": 0,
+  "Pan Asian Repertory Theatre": 0,
   "Park Avenue Armory": 13,
+  "Parsons Dance": 0,
+  "Paul Taylor Dance Company": 0,
   "The People’s Theatre": 6,
   "Performance Space New York": 2,
   "Pick Up Performance Co.": 3,
-  "Playwrights Horizons": 2,
+  "Playwrights Horizons": 1,
   "Pregones/Puerto Rican Traveling Theater": 5,
-  "Primary Stages": 38,
+  "Primary Stages": 32,
   "Queens Theatre": 7,
   "Red Bull Theater": 2,
-  "Repertorio Español": 22,
-  "Roulette": 9,
-  "Roundabout Theatre Company": 3,
-  "Second Stage Theater": 83,
+  "Repertorio Español": 21,
+  "Roulette": 7,
+  "Roundabout Theatre Company": 1,
+  "Second Stage Theater": 68,
   "Signature Theatre": 5,
-  "Skirball Center for the Performing Arts": 23,
-  "Snug Harbor": 47,
-  "STREB": 1,
+  "Skirball Center for the Performing Arts": 20,
+  "Snug Harbor": 40,
+  "Soho Rep": 0,
+  "STREB": 0,
   "Symphony Space": 4,
   "Talea Ensemble": 2,
   "Teatro Círculo": 8,
@@ -248,55 +257,89 @@ window.EVENTS = {
   "The Billie Holiday Theatre": 2,
   "The Bushwick Starr": 7,
   "The Chocolate Factory Theater": 13,
+  "The Civilians": 0,
   "The Classical Theatre of Harlem": 1,
+  "The Flea Theater": 0,
   "The Harlem Chamber Players": 1,
-  "The Jazz Gallery": 32,
-  "The Joyce Theater": 57,
+  "The Jazz Gallery": 23,
+  "The Joyce Theater": 50,
+  "The Kitchen": 0,
   "The Knights": 1,
-  "The Metropolitan Opera": 11,
+  "The Metropolitan Opera": 7,
   "The National Jazz Museum in Harlem": 1,
-  "New 42": 35,
-  "The New Group": 7,
-  "The Tank": 69,
+  "New 42": 29,
+  "The New Group": 0,
+  "The Play Company": 0,
+  "The Tank": 67,
   "The Wooster Group": 1,
+  "Theater Breaking Through Barriers": 0,
+  "Theater Mitu": 0,
+  "Theatre Communications Group": 0,
   "TDF": 14,
   "Theatre for a New Audience": 1,
+  "Transport Group Theatre Company": 0,
+  "Trisha Brown Dance Company": 0,
   "Urban Bush Women": 5,
-  "Vineyard Theatre": 7,
+  "Vineyard Theatre": 1,
+  "Women of Color in the Arts": 0,
   "Working Theater": 1,
-  "World Music Institute": 1,
+  "World Music Institute": 0,
   "WP Theater": 3,
   "Yarn/Wire": 1,
   "Japan Society": 5,
-  "New York Live Arts": 25,
-  "Braata Productions": 3,
+  "New York Live Arts": 22,
+  "Bronx Council on the Arts": 0,
+  "Angela’s Pulse": 0,
+  "Braata Productions": 2,
+  "Jazz Power Initiative": 0,
+  "Chinese Theatre Works": 0,
   "Multicultural Music Group": 1,
+  "ID Studio Theater": 0,
+  "Lotus Music & Dance": 0,
   "Haiti Cultural Exchange": 2,
   "WHEDco, Bronx Music Heritage Center (BMHC), Bronx Music Hall (BMH)": 0,
-  "New Federal Theatre": 25,
-  "Calpulli Mexican Dance Company": 5,
-  "Thalia Spanish Theatre": 16,
-  "Teatro SEA": 4,
-  "Nuyorican Poets Cafe": 6,
-  "EPIC Players": 1,
+  "New Federal Theatre": 23,
+  "Calpulli Mexican Dance Company": 4,
+  "Thalia Spanish Theatre": 12,
+  "Theatre of the Oppressed NYC": 0,
+  "Teatro SEA": 5,
+  "Nuyorican Poets Cafe": 2,
+  "Casita Maria Center for Arts and Education": 0,
+  "Heartbeat Opera": 0,
+  "Pipeline Theatre Company": 0,
+  "CultureHub": 0,
+  "Musical Theatre Factory": 0,
+  "EPIC Players": 0,
   "Triskelion Arts": 3,
-  "Asian American Arts Alliance (A4)": 18,
-  "FRIGID New York": 13,
+  "Asian American Arts Alliance (A4)": 6,
+  "FRIGID New York": 7,
+  "New York Classical Theatre": 0,
   "Voices of Ascension": 4,
-  "Works & Process": 24,
+  "Works & Process": 9,
   "The Clemente": 2,
+  "artEquity": 0,
   "wild project": 14,
-  "Lehman Center": 4,
+  "Lehman Center": 2,
   "TRIBE - Multidisciplinary Visual Performances": 2,
+  "Kinetic Light": 0,
+  "Sphinx Organization": 0,
   "Composers Now": 2,
   "HBArts Collective": 1,
+  "Black Trans Femmes in the Arts": 0,
   "Bindlestiff Family Cirkus": 1,
   "Pioneers Collective": 7,
-  "PAC NYC": 23,
+  "American Modern Opera Company": 0,
+  "PAC NYC": 9,
+  "IlluminArt Productions": 0,
   "Omnium Circus": 5,
+  "¡Oye! Group": 0,
+  "Bronx Arts Ensemble": 0,
+  "Indo American Arts Council": 0,
   "Culture Lab LIC": 6,
-  "Black Spectrum Theatre Co, Inc.": 1,
-  "The Bronx River Art Center": 2
+  "Black Spectrum Theatre Co, Inc.": 5,
+  "Music from the Sole": 0,
+  "The Bronx River Art Center": 2,
+  "Circle O": 0
  },
  "health": {
   "651 ARTS": {
@@ -306,7 +349,7 @@ window.EVENTS = {
   },
   "92NY Harkness Dance Center": {
    "status": "ok",
-   "events": 20
+   "events": 17
   },
   "A Better Jamaica": {
    "status": "empty",
@@ -319,7 +362,7 @@ window.EVENTS = {
   },
   "Abrons Arts Center": {
    "status": "ok",
-   "events": 7
+   "events": 8
   },
   "Belongó": {
    "status": "ok",
@@ -332,7 +375,7 @@ window.EVENTS = {
   },
   "AILEY": {
    "status": "ok",
-   "events": 59
+   "events": 40
   },
   "American Ballet Theatre": {
    "status": "empty",
@@ -354,9 +397,8 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Apollo Theater": {
-   "status": "empty",
-   "events": 0,
-   "reason": "no performances listed in the window"
+   "status": "ok",
+   "events": 2
   },
   "Ars Nova": {
    "status": "ok",
@@ -374,7 +416,7 @@ window.EVENTS = {
   },
   "Atlantic Theater Company": {
    "status": "ok",
-   "events": 32
+   "events": 44
   },
   "BAAD! Bronx Academy of Arts and Dance": {
    "status": "ok",
@@ -400,12 +442,13 @@ window.EVENTS = {
    "reason": "unreachable"
   },
   "Bedlam": {
-   "status": "ok",
-   "events": 6
+   "status": "empty",
+   "events": 0,
+   "reason": "no performances listed in the window"
   },
   "Beth Morrison Projects": {
    "status": "ok",
-   "events": 11
+   "events": 13
   },
   "Big Dance Theater": {
    "status": "empty",
@@ -423,7 +466,7 @@ window.EVENTS = {
   },
   "Brooklyn Academy of Music": {
    "status": "ok",
-   "events": 23
+   "events": 18
   },
   "Brooklyn Arts Council": {
    "status": "empty",
@@ -442,7 +485,7 @@ window.EVENTS = {
   },
   "Carnegie Hall": {
    "status": "ok",
-   "events": 29
+   "events": 31
   },
   "Center for Performance Research": {
    "status": "ok",
@@ -459,7 +502,7 @@ window.EVENTS = {
   },
   "Chamber Music Society of Lincoln Center": {
    "status": "ok",
-   "events": 12
+   "events": 15
   },
   "City Parks Foundation": {
    "status": "empty",
@@ -468,7 +511,7 @@ window.EVENTS = {
   },
   "Classic Stage Company": {
    "status": "ok",
-   "events": 16
+   "events": 5
   },
   "Clubbed Thumb": {
    "status": "empty",
@@ -480,8 +523,9 @@ window.EVENTS = {
    "events": 14
   },
   "Dance Lab New York": {
-   "status": "ok",
-   "events": 1
+   "status": "empty",
+   "events": 0,
+   "reason": "no performances listed in the window"
   },
   "Dance Theatre of Harlem": {
    "status": "empty",
@@ -534,11 +578,12 @@ window.EVENTS = {
   },
   "Flushing Town Hall": {
    "status": "ok",
-   "events": 6
+   "events": 4
   },
   "National Yiddish Theatre Folksbiene": {
-   "status": "ok",
-   "events": 1
+   "status": "blocked",
+   "events": 1,
+   "reason": "its calendar is behind bot protection, which we do not bypass"
   },
   "Forces of Nature Dance Theatre": {
    "status": "empty",
@@ -547,7 +592,7 @@ window.EVENTS = {
   },
   "L'Alliance New York": {
    "status": "ok",
-   "events": 21
+   "events": 15
   },
   "Gallim Dance": {
    "status": "empty",
@@ -570,7 +615,7 @@ window.EVENTS = {
   },
   "HERE": {
    "status": "ok",
-   "events": 35
+   "events": 15
   },
   "Hi-ARTS": {
    "status": "empty",
@@ -602,11 +647,12 @@ window.EVENTS = {
   },
   "Irish Arts Center": {
    "status": "ok",
-   "events": 3
+   "events": 4
   },
   "Irish Repertory Theatre": {
-   "status": "ok",
-   "events": 93
+   "status": "failed",
+   "events": 72,
+   "reason": "the page did not load or could not be read this week"
   },
   "ISSUE Project Room": {
    "status": "ok",
@@ -625,8 +671,9 @@ window.EVENTS = {
    "events": 2
   },
   "Jazz at Lincoln Center": {
-   "status": "ok",
-   "events": 23
+   "status": "failed",
+   "events": 16,
+   "reason": "the page did not load or could not be read this week"
   },
   "Jazz Foundation of America": {
    "status": "empty",
@@ -634,30 +681,34 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "José Limón Dance Foundation": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 3,
+   "reason": "the page did not load or could not be read this week"
   },
   "Kaufman Music Center": {
-   "status": "ok",
-   "events": 6
+   "status": "failed",
+   "events": 6,
+   "reason": "the page did not load or could not be read this week"
   },
   "Keen Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Kupferberg Center for the Arts at Queens College": {
-   "status": "ok",
-   "events": 9
+   "status": "failed",
+   "events": 9,
+   "reason": "the page did not load or could not be read this week"
   },
   "Kyle Abraham Dance Vanguard": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "La MaMa Experimental Theatre Club": {
-   "status": "ok",
-   "events": 16
+   "status": "failed",
+   "events": 13,
+   "reason": "the page did not load or could not be read this week"
   },
   "LAByrinth Theater Company": {
    "status": "empty",
@@ -665,42 +716,48 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "League of American Orchestras": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Les Ballets Trockadero de Monte Carlo": {
    "status": "ok",
    "events": 1
   },
   "Lincoln Center for the Performing Arts": {
-   "status": "ok",
-   "events": 50
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "Lincoln Center Theater": {
-   "status": "ok",
-   "events": 90
+   "status": "failed",
+   "events": 74,
+   "reason": "the page did not load or could not be read this week"
   },
   "Jalopy Theatre and School of Folk Music": {
-   "status": "ok",
-   "events": 21
+   "status": "failed",
+   "events": 18,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Louis Armstrong House Museum": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Lower Manhattan Cultural Council": {
-   "status": "ok",
-   "events": 10
+   "status": "failed",
+   "events": 10,
+   "reason": "the page did not load or could not be read this week"
   },
   "Ma-Yi Theater Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Mabou Mines": {
-   "status": "ok",
-   "events": 15
+   "status": "failed",
+   "events": 15,
+   "reason": "the page did not load or could not be read this week"
   },
   "Mama Foundation for the Arts": {
    "status": "empty",
@@ -708,34 +765,39 @@ window.EVENTS = {
    "reason": "the page was read but no performances were found"
   },
   "Manhattan Theatre Club": {
-   "status": "ok",
-   "events": 59
+   "status": "failed",
+   "events": 53,
+   "reason": "the page did not load or could not be read this week"
   },
   "Mark Morris Dance Group": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Martha Graham Dance Company": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 3,
+   "reason": "the page did not load or could not be read this week"
   },
   "MasterVoices": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "MCC Theater": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Miller Theatre": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 3,
+   "reason": "the page did not load or could not be read this week"
   },
   "Mint Theater Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Monica Bill Barnes & Company": {
    "status": "empty",
@@ -743,43 +805,48 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "MOVE|NYC|": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "Movement Research": {
-   "status": "empty",
+   "status": "failed",
    "events": 2,
-   "reason": "the page was read but no performances were found"
+   "reason": "the page did not load or could not be read this week"
   },
   "NAMT": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "National Black Theatre": {
-   "status": "ok",
-   "events": 5
+   "status": "failed",
+   "events": 4,
+   "reason": "the page did not load or could not be read this week"
   },
   "National Sawdust": {
    "status": "ok",
-   "events": 14
+   "events": 15
   },
   "New Dramatists": {
-   "status": "ok",
-   "events": 4
+   "status": "failed",
+   "events": 4,
+   "reason": "the page did not load or could not be read this week"
   },
   "New Georges": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "New Music USA": {
-   "status": "ok",
-   "events": 21
+   "status": "failed",
+   "events": 16,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York City Ballet": {
-   "status": "ok",
-   "events": 52
+   "status": "failed",
+   "events": 47,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York City Center": {
    "status": "ok",
@@ -791,23 +858,23 @@ window.EVENTS = {
    "reason": "its calendar is behind bot protection, which we do not bypass"
   },
   "New York City Players": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Philharmonic": {
    "status": "ok",
-   "events": 32
+   "events": 33
   },
   "The New York Public Library for the Performing Arts": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Public Radio": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Stage and Film": {
    "status": "no_source",
@@ -815,61 +882,68 @@ window.EVENTS = {
    "reason": "error"
   },
   "New York Theatre Ballet": {
-   "status": "ok",
-   "events": 8
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Theatre Workshop": {
-   "status": "ok",
-   "events": 52
+   "status": "failed",
+   "events": 46,
+   "reason": "the page did not load or could not be read this week"
   },
   "New Yorkers for Culture and Arts": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "OPERA America": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "Orchestra of St. Luke's": {
-   "status": "ok",
-   "events": 11
+   "status": "failed",
+   "events": 8,
+   "reason": "the page did not load or could not be read this week"
   },
   "Orpheus Chamber Orchestra": {
    "status": "ok",
    "events": 2
   },
   "Page 73 Productions": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Pan Asian Repertory Theatre": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Park Avenue Armory": {
-   "status": "ok",
-   "events": 13
+   "status": "failed",
+   "events": 13,
+   "reason": "the page did not load or could not be read this week"
   },
   "Parsons Dance": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Paul Taylor Dance Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The People’s Theatre": {
-   "status": "ok",
-   "events": 6
+   "status": "failed",
+   "events": 6,
+   "reason": "the page did not load or could not be read this week"
   },
   "Performance Space New York": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "Pick Up Performance Co.": {
    "status": "ok",
@@ -882,16 +956,18 @@ window.EVENTS = {
   },
   "Playwrights Horizons": {
    "status": "empty",
-   "events": 2,
+   "events": 1,
    "reason": "the page was read but no performances were found"
   },
   "Pregones/Puerto Rican Traveling Theater": {
-   "status": "ok",
-   "events": 5
+   "status": "failed",
+   "events": 5,
+   "reason": "the page did not load or could not be read this week"
   },
   "Primary Stages": {
-   "status": "ok",
-   "events": 38
+   "status": "failed",
+   "events": 32,
+   "reason": "the page did not load or could not be read this week"
   },
   "Prospect Musicals": {
    "status": "empty",
@@ -899,8 +975,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Queens Theatre": {
-   "status": "ok",
-   "events": 7
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "Rattlestick Playwrights Theater": {
    "status": "empty",
@@ -912,33 +989,39 @@ window.EVENTS = {
    "events": 2
   },
   "Repertorio Español": {
-   "status": "ok",
-   "events": 22
+   "status": "failed",
+   "events": 21,
+   "reason": "the page did not load or could not be read this week"
   },
   "Roulette": {
-   "status": "ok",
-   "events": 9
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "Roundabout Theatre Company": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Second Stage Theater": {
-   "status": "ok",
-   "events": 83
+   "status": "failed",
+   "events": 68,
+   "reason": "the page did not load or could not be read this week"
   },
   "Signature Theatre": {
-   "status": "ok",
-   "events": 5
+   "status": "failed",
+   "events": 5,
+   "reason": "the page did not load or could not be read this week"
   },
   "Skirball Center for the Performing Arts": {
-   "status": "ok",
-   "events": 23
+   "status": "failed",
+   "events": 20,
+   "reason": "the page did not load or could not be read this week"
   },
   "Snug Harbor": {
-   "status": "empty",
-   "events": 47,
-   "reason": "the page was read but no performances were found"
+   "status": "failed",
+   "events": 40,
+   "reason": "the page did not load or could not be read this week"
   },
   "Sō Percussion": {
    "status": "empty",
@@ -946,9 +1029,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Soho Rep": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "St. Ann's Warehouse": {
    "status": "blocked",
@@ -956,16 +1039,19 @@ window.EVENTS = {
    "reason": "blocked_bot"
   },
   "STREB": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "Symphony Space": {
-   "status": "ok",
-   "events": 4
+   "status": "failed",
+   "events": 4,
+   "reason": "the page did not load or could not be read this week"
   },
   "Talea Ensemble": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "Target Margin Theater": {
    "status": "empty",
@@ -973,8 +1059,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Teatro Círculo": {
-   "status": "ok",
-   "events": 8
+   "status": "failed",
+   "events": 8,
+   "reason": "the page did not load or could not be read this week"
   },
   "Tectonic Theater Project": {
    "status": "empty",
@@ -991,25 +1078,29 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "The Billie Holiday Theatre": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Bushwick Starr": {
-   "status": "ok",
-   "events": 7
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Chocolate Factory Theater": {
-   "status": "ok",
-   "events": 13
+   "status": "failed",
+   "events": 13,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Civilians": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The Classical Theatre of Harlem": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Drama League of New York": {
    "status": "empty",
@@ -1022,51 +1113,58 @@ window.EVENTS = {
    "reason": "no_calendar_found"
   },
   "The Flea Theater": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The Harlem Chamber Players": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Jazz Gallery": {
-   "status": "ok",
-   "events": 32
+   "status": "failed",
+   "events": 23,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Joyce Theater": {
-   "status": "ok",
-   "events": 57
+   "status": "failed",
+   "events": 50,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Kitchen": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The Knights": {
    "status": "ok",
    "events": 1
   },
   "The Metropolitan Opera": {
-   "status": "ok",
-   "events": 11
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "The National Jazz Museum in Harlem": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "New 42": {
-   "status": "ok",
-   "events": 35
+   "status": "failed",
+   "events": 29,
+   "reason": "the page did not load or could not be read this week"
   },
   "The New Group": {
-   "status": "ok",
-   "events": 7
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Play Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The Playwrights Realm": {
    "status": "empty",
@@ -1084,8 +1182,9 @@ window.EVENTS = {
    "reason": "blocked_robots"
   },
   "The Tank": {
-   "status": "ok",
-   "events": 69
+   "status": "failed",
+   "events": 67,
+   "reason": "the page did not load or could not be read this week"
   },
   "the TEAM": {
    "status": "empty",
@@ -1093,42 +1192,44 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "The Wooster Group": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Theater Breaking Through Barriers": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Theater Mitu": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Theatre Communications Group": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "TDF": {
-   "status": "empty",
+   "status": "failed",
    "events": 14,
-   "reason": "the page was read but no performances were found"
+   "reason": "the page did not load or could not be read this week"
   },
   "Theatre for a New Audience": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Transport Group Theatre Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Trisha Brown Dance Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Urban Bush Women": {
    "status": "ok",
@@ -1140,8 +1241,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Vineyard Theatre": {
-   "status": "ok",
-   "events": 7
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Waterwell": {
    "status": "empty",
@@ -1149,25 +1251,28 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Women of Color in the Arts": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Working Theater": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "World Music Institute": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "WP Theater": {
    "status": "ok",
    "events": 3
   },
   "Yarn/Wire": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Houses On The Moon Theater Co.": {
    "status": "empty",
@@ -1175,17 +1280,19 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Japan Society": {
-   "status": "ok",
-   "events": 5
+   "status": "failed",
+   "events": 5,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Live Arts": {
-   "status": "ok",
-   "events": 25
+   "status": "failed",
+   "events": 22,
+   "reason": "the page did not load or could not be read this week"
   },
   "Bronx Council on the Arts": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Staten Island Arts": {
    "status": "empty",
@@ -1193,13 +1300,14 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Angela’s Pulse": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Braata Productions": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "LEIMAY": {
    "status": "empty",
@@ -1212,14 +1320,14 @@ window.EVENTS = {
    "reason": "error"
   },
   "Jazz Power Initiative": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Chinese Theatre Works": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Multicultural Music Group": {
    "status": "ok",
@@ -1231,14 +1339,14 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "ID Studio Theater": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Lotus Music & Dance": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "NAATCO": {
    "status": "no_source",
@@ -1246,17 +1354,19 @@ window.EVENTS = {
    "reason": "no_calendar_found"
   },
   "Haiti Cultural Exchange": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "WHEDco, Bronx Music Heritage Center (BMHC), Bronx Music Hall (BMH)": {
-   "status": "blocked",
+   "status": "failed",
    "events": 0,
-   "reason": "its calendar is behind bot protection, which we do not bypass"
+   "reason": "the page did not load or could not be read this week"
   },
   "New Federal Theatre": {
-   "status": "ok",
-   "events": 25
+   "status": "failed",
+   "events": 23,
+   "reason": "the page did not load or could not be read this week"
   },
   "El Taller Latino Americano": {
    "status": "empty",
@@ -1264,8 +1374,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Calpulli Mexican Dance Company": {
-   "status": "ok",
-   "events": 5
+   "status": "failed",
+   "events": 4,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Chinese Cultural Center": {
    "status": "empty",
@@ -1274,30 +1385,31 @@ window.EVENTS = {
   },
   "Thalia Spanish Theatre": {
    "status": "ok",
-   "events": 16
+   "events": 12
   },
   "Theatre of the Oppressed NYC": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Teatro SEA": {
    "status": "ok",
-   "events": 4
+   "events": 5
   },
   "Nuyorican Poets Cafe": {
-   "status": "ok",
-   "events": 6
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "Casita Maria Center for Arts and Education": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Heartbeat Opera": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "American Symphony Orchestra": {
    "status": "empty",
@@ -1305,9 +1417,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Pipeline Theatre Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Jamel Gaines Creative Outlet": {
    "status": "no_source",
@@ -1315,9 +1427,9 @@ window.EVENTS = {
    "reason": "error"
   },
   "CultureHub": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Americas Society": {
    "status": "blocked",
@@ -1330,9 +1442,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Musical Theatre Factory": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Dancing in the Streets": {
    "status": "no_source",
@@ -1340,33 +1452,38 @@ window.EVENTS = {
    "reason": "no_calendar_found"
   },
   "EPIC Players": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 0,
+   "reason": "the page did not load or could not be read this week"
   },
   "Triskelion Arts": {
-   "status": "ok",
-   "events": 3
+   "status": "failed",
+   "events": 3,
+   "reason": "the page did not load or could not be read this week"
   },
   "Asian American Arts Alliance (A4)": {
-   "status": "ok",
-   "events": 18
+   "status": "failed",
+   "events": 6,
+   "reason": "the page did not load or could not be read this week"
   },
   "FRIGID New York": {
-   "status": "ok",
-   "events": 13
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "New York Classical Theatre": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Voices of Ascension": {
    "status": "ok",
    "events": 4
   },
   "Works & Process": {
-   "status": "ok",
-   "events": 24
+   "status": "failed",
+   "events": 9,
+   "reason": "the page did not load or could not be read this week"
   },
   "The Clemente": {
    "status": "ok",
@@ -1378,13 +1495,14 @@ window.EVENTS = {
    "reason": "unreachable"
   },
   "artEquity": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "wild project": {
-   "status": "ok",
-   "events": 14
+   "status": "failed",
+   "events": 14,
+   "reason": "the page did not load or could not be read this week"
   },
   "Emily Johnson / Catalyst": {
    "status": "blocked",
@@ -1397,39 +1515,44 @@ window.EVENTS = {
    "reason": "no_calendar_found"
   },
   "Lehman Center": {
-   "status": "ok",
-   "events": 4
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "TRIBE - Multidisciplinary Visual Performances": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "Kinetic Light": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Sphinx Organization": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Composers Now": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "HBArts Collective": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Black Trans Femmes in the Arts": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Bindlestiff Family Cirkus": {
-   "status": "ok",
-   "events": 1
+   "status": "failed",
+   "events": 1,
+   "reason": "the page did not load or could not be read this week"
   },
   "Beyond Booking": {
    "status": "empty",
@@ -1437,22 +1560,24 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Pioneers Collective": {
-   "status": "ok",
-   "events": 7
+   "status": "failed",
+   "events": 7,
+   "reason": "the page did not load or could not be read this week"
   },
   "American Modern Opera Company": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "PAC NYC": {
-   "status": "ok",
-   "events": 23
+   "status": "failed",
+   "events": 9,
+   "reason": "the page did not load or could not be read this week"
   },
   "IlluminArt Productions": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Omnium Circus": {
    "status": "ok",
@@ -1464,19 +1589,19 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "¡Oye! Group": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Bronx Arts Ensemble": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "Indo American Arts Council": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "IATI Theater": {
    "status": "empty",
@@ -1484,8 +1609,9 @@ window.EVENTS = {
    "reason": "no performances listed in the window"
   },
   "Culture Lab LIC": {
-   "status": "ok",
-   "events": 6
+   "status": "failed",
+   "events": 6,
+   "reason": "the page did not load or could not be read this week"
   },
   "Culture and Arts Policy Institute": {
    "status": "empty",
@@ -1499,30 +1625,31 @@ window.EVENTS = {
   },
   "Black Spectrum Theatre Co, Inc.": {
    "status": "ok",
-   "events": 1
+   "events": 5
   },
   "Music from the Sole": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   },
   "The Bronx River Art Center": {
-   "status": "ok",
-   "events": 2
+   "status": "failed",
+   "events": 2,
+   "reason": "the page did not load or could not be read this week"
   },
   "Circle O": {
-   "status": "empty",
+   "status": "failed",
    "events": 0,
-   "reason": "no performances listed in the window"
+   "reason": "the page did not load or could not be read this week"
   }
  },
  "coverage": {
   "total": 271,
-  "with_events": 144,
-  "no_events": 106,
+  "with_events": 137,
+  "no_events": 56,
   "no_source": 10,
-  "blocked": 11,
-  "failed": 0
+  "blocked": 10,
+  "failed": 57
  },
  "coverage_orgs": {
   "no_events": [
@@ -1543,28 +1670,12 @@ window.EVENTS = {
     "site": "https://www.altnyc.org"
    },
    {
-    "name": "American Modern Opera Company",
-    "site": "https://www.runningamoc.org"
-   },
-   {
     "name": "American Opera Projects",
     "site": "https://www.aopopera.org"
    },
    {
     "name": "American Symphony Orchestra",
     "site": "https://americansymphony.org"
-   },
-   {
-    "name": "Angela’s Pulse",
-    "site": "https://angelaspulse.org"
-   },
-   {
-    "name": "Apollo Theater",
-    "site": "https://www.apollotheater.org"
-   },
-   {
-    "name": "artEquity",
-    "site": "https://www.artEquity.org"
    },
    {
     "name": "Arts for Art",
@@ -1579,6 +1690,10 @@ window.EVENTS = {
     "site": "https://www.ballethispanico.org"
    },
    {
+    "name": "Bedlam",
+    "site": "https://www.bedlam.org"
+   },
+   {
     "name": "A Better Jamaica",
     "site": "https://www.abetterjamaica.org"
    },
@@ -1591,24 +1706,12 @@ window.EVENTS = {
     "site": "https://www.bigdancetheater.org"
    },
    {
-    "name": "Black Trans Femmes in the Arts",
-    "site": "https://www.btfacollective.org"
-   },
-   {
     "name": "Breaking the Binary Theatre",
     "site": "https://www.btb-nyc.com/"
    },
    {
     "name": "BRIC",
     "site": "https://www.bricartsmedia.org"
-   },
-   {
-    "name": "Bronx Arts Ensemble",
-    "site": "https://www.bronxartsensemble.org"
-   },
-   {
-    "name": "Bronx Council on the Arts",
-    "site": "https://www.bronxarts.org"
    },
    {
     "name": "Brooklyn Arts Council",
@@ -1623,28 +1726,12 @@ window.EVENTS = {
     "site": "https://www.cccadi.org"
    },
    {
-    "name": "Casita Maria Center for Arts and Education",
-    "site": "https://www.casitamaria.org"
-   },
-   {
     "name": "Chamber Music America",
     "site": "https://chambermusicamerica.org/"
    },
    {
-    "name": "Chinese Theatre Works",
-    "site": "https://chinesetheatreworks.org"
-   },
-   {
-    "name": "Circle O",
-    "site": "https://www.circleo.org/"
-   },
-   {
     "name": "City Parks Foundation",
     "site": "https://www.cityparksfoundation.org"
-   },
-   {
-    "name": "The Civilians",
-    "site": "https://www.thecivilians.org"
    },
    {
     "name": "Clubbed Thumb",
@@ -1655,8 +1742,8 @@ window.EVENTS = {
     "site": "https://culturepolicy.org/"
    },
    {
-    "name": "CultureHub",
-    "site": "https://www.culturehub.org"
+    "name": "Dance Lab New York",
+    "site": "https://www.dancelabny.org"
    },
    {
     "name": "Dance Theatre of Harlem",
@@ -1683,10 +1770,6 @@ window.EVENTS = {
     "site": "https://www.fiascotheater.com"
    },
    {
-    "name": "The Flea Theater",
-    "site": "https://www.theflea.org"
-   },
-   {
     "name": "Forces of Nature Dance Theatre",
     "site": "https://www.forcesofnature.org"
    },
@@ -1697,10 +1780,6 @@ window.EVENTS = {
    {
     "name": "Harlem Stage",
     "site": "https://www.harlemstage.org"
-   },
-   {
-    "name": "Heartbeat Opera",
-    "site": "https://www.heartbeatopera.org"
    },
    {
     "name": "Hi-ARTS",
@@ -1723,20 +1802,8 @@ window.EVENTS = {
     "site": "http://www.iatitheater.org"
    },
    {
-    "name": "ID Studio Theater",
-    "site": "https://www.idstudiotheater.org"
-   },
-   {
-    "name": "IlluminArt Productions",
-    "site": "https://www.illuminart.org"
-   },
-   {
     "name": "IndieSpace",
     "site": "https://www.indiespace.org"
-   },
-   {
-    "name": "Indo American Arts Council",
-    "site": "https://www.iaac.us"
    },
    {
     "name": "INTAR",
@@ -1747,52 +1814,12 @@ window.EVENTS = {
     "site": "https://www.jazzfoundation.org"
    },
    {
-    "name": "Jazz Power Initiative",
-    "site": "https://www.jazzpower.org"
-   },
-   {
-    "name": "Keen Company",
-    "site": "https://www.keencompany.org"
-   },
-   {
-    "name": "Kinetic Light",
-    "site": "https://www.kineticlight.org"
-   },
-   {
-    "name": "The Kitchen",
-    "site": "https://www.thekitchen.org"
-   },
-   {
-    "name": "Kyle Abraham Dance Vanguard",
-    "site": "https://www.aimbykyleabraham.org"
-   },
-   {
     "name": "LAByrinth Theater Company",
     "site": "https://www.labtheater.org"
    },
    {
-    "name": "League of American Orchestras",
-    "site": "https://www.americanorchestras.org"
-   },
-   {
     "name": "LEIMAY",
     "site": "https://www.leimay.org"
-   },
-   {
-    "name": "Lotus Music & Dance",
-    "site": "https://www.lotusmusicanddance.org"
-   },
-   {
-    "name": "Ma-Yi Theater Company",
-    "site": "https://www.ma-yitheatre.org"
-   },
-   {
-    "name": "Mark Morris Dance Group",
-    "site": "https://www.markmorrisdancegroup.org"
-   },
-   {
-    "name": "Mint Theater Company",
-    "site": "https://www.minttheater.org"
    },
    {
     "name": "Monica Bill Barnes & Company",
@@ -1803,72 +1830,12 @@ window.EVENTS = {
     "site": "https://www.themovementtheatrecompany.org"
    },
    {
-    "name": "Music from the Sole",
-    "site": "https://www.musicfromthesole.com"
-   },
-   {
-    "name": "Musical Theatre Factory",
-    "site": "https://www.mtf.nyc"
-   },
-   {
-    "name": "NAMT",
-    "site": "https://www.namt.org"
-   },
-   {
-    "name": "New Georges",
-    "site": "https://www.newgeorges.org"
-   },
-   {
     "name": "New York Chinese Cultural Center",
     "site": "https://www.nychineseculturalcenter.org"
    },
    {
-    "name": "New York City Players",
-    "site": "https://www.nycplayers.org"
-   },
-   {
-    "name": "New York Classical Theatre",
-    "site": "https://www.nyclassical.org"
-   },
-   {
-    "name": "The New York Public Library for the Performing Arts",
-    "site": "https://www.nypl.org"
-   },
-   {
-    "name": "New York Public Radio",
-    "site": "https://www.nypublicradio.org"
-   },
-   {
-    "name": "New Yorkers for Culture and Arts",
-    "site": "https://www.ny4ca.org"
-   },
-   {
-    "name": "Page 73 Productions",
-    "site": "https://www.page73.org"
-   },
-   {
-    "name": "Pan Asian Repertory Theatre",
-    "site": "https://www.panasianrep.org"
-   },
-   {
-    "name": "Parsons Dance",
-    "site": "https://www.parsonsdance.org"
-   },
-   {
-    "name": "Paul Taylor Dance Company",
-    "site": "https://www.paultaylordance.org"
-   },
-   {
     "name": "Pink Fang",
     "site": "https://www.pinkfang.org"
-   },
-   {
-    "name": "Pipeline Theatre Company",
-    "site": "https://www.pipelinetheatre.org"
-   },
-   {
-    "name": "The Play Company",
-    "site": "https://www.playco.org"
    },
    {
     "name": "The Playwrights Realm",
@@ -1881,14 +1848,6 @@ window.EVENTS = {
    {
     "name": "Rattlestick Playwrights Theater",
     "site": "https://www.rattlestick.org"
-   },
-   {
-    "name": "Soho Rep",
-    "site": "https://www.sohorep.org"
-   },
-   {
-    "name": "Sphinx Organization",
-    "site": "https://www.sphinxmusic.org"
    },
    {
     "name": "Staten Island Arts",
@@ -1911,44 +1870,12 @@ window.EVENTS = {
     "site": "https://www.tectonictheaterproject.org"
    },
    {
-    "name": "Theater Breaking Through Barriers",
-    "site": "https://www.tbtb.org"
-   },
-   {
-    "name": "Theater Mitu",
-    "site": "https://www.theatermitu.org"
-   },
-   {
-    "name": "Theatre Communications Group",
-    "site": "https://www.tcg.org"
-   },
-   {
-    "name": "Theatre of the Oppressed NYC",
-    "site": "https://www.tonyc.nyc"
-   },
-   {
-    "name": "Transport Group Theatre Company",
-    "site": "https://www.transportgroup.org"
-   },
-   {
-    "name": "Trisha Brown Dance Company",
-    "site": "https://www.trishabrowncompany.org"
-   },
-   {
     "name": "viBe Theater Experience",
     "site": "https://www.vibetheater.org"
    },
    {
     "name": "Waterwell",
     "site": "https://www.waterwell.org"
-   },
-   {
-    "name": "Women of Color in the Arts",
-    "site": "https://www.womenofcolorinthearts.org/"
-   },
-   {
-    "name": "¡Oye! Group",
-    "site": "https://www.oyegroup.org/"
    }
   ],
   "no_source": [
@@ -2072,2998 +1999,394 @@ window.EVENTS = {
     "site": "https://www.stannswarehouse.org",
     "reason": "blocked_bot",
     "note": "bot protection page on the calendar: https://stannswarehouse.org/"
+   }
+  ],
+  "failed": [
+   {
+    "name": "American Modern Opera Company",
+    "site": "https://www.runningamoc.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Angela’s Pulse",
+    "site": "https://angelaspulse.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "artEquity",
+    "site": "https://www.artEquity.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Black Trans Femmes in the Arts",
+    "site": "https://www.btfacollective.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Bronx Arts Ensemble",
+    "site": "https://www.bronxartsensemble.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Bronx Council on the Arts",
+    "site": "https://www.bronxarts.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Casita Maria Center for Arts and Education",
+    "site": "https://www.casitamaria.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Chinese Theatre Works",
+    "site": "https://chinesetheatreworks.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Circle O",
+    "site": "https://www.circleo.org/",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The Civilians",
+    "site": "https://www.thecivilians.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "CultureHub",
+    "site": "https://www.culturehub.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "EPIC Players",
+    "site": "https://www.epicplayersnyc.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The Flea Theater",
+    "site": "https://www.theflea.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Heartbeat Opera",
+    "site": "https://www.heartbeatopera.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "ID Studio Theater",
+    "site": "https://www.idstudiotheater.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "IlluminArt Productions",
+    "site": "https://www.illuminart.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Indo American Arts Council",
+    "site": "https://www.iaac.us",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Jazz Power Initiative",
+    "site": "https://www.jazzpower.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Keen Company",
+    "site": "https://www.keencompany.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Kinetic Light",
+    "site": "https://www.kineticlight.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The Kitchen",
+    "site": "https://www.thekitchen.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Kyle Abraham Dance Vanguard",
+    "site": "https://www.aimbykyleabraham.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "League of American Orchestras",
+    "site": "https://www.americanorchestras.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Lotus Music & Dance",
+    "site": "https://www.lotusmusicanddance.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Ma-Yi Theater Company",
+    "site": "https://www.ma-yitheatre.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Mark Morris Dance Group",
+    "site": "https://www.markmorrisdancegroup.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Mint Theater Company",
+    "site": "https://www.minttheater.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "MOVE|NYC|",
+    "site": "https://www.movenyc.nyc",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Music from the Sole",
+    "site": "https://www.musicfromthesole.com",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Musical Theatre Factory",
+    "site": "https://www.mtf.nyc",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "NAMT",
+    "site": "https://www.namt.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "New Georges",
+    "site": "https://www.newgeorges.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The New Group",
+    "site": "https://www.thenewgroup.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "New York City Players",
+    "site": "https://www.nycplayers.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "New York Classical Theatre",
+    "site": "https://www.nyclassical.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The New York Public Library for the Performing Arts",
+    "site": "https://www.nypl.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "New York Public Radio",
+    "site": "https://www.nypublicradio.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "New Yorkers for Culture and Arts",
+    "site": "https://www.ny4ca.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "OPERA America",
+    "site": "https://www.operaamerica.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Page 73 Productions",
+    "site": "https://www.page73.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Pan Asian Repertory Theatre",
+    "site": "https://www.panasianrep.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Parsons Dance",
+    "site": "https://www.parsonsdance.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Pipeline Theatre Company",
+    "site": "https://www.pipelinetheatre.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "The Play Company",
+    "site": "https://www.playco.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Soho Rep",
+    "site": "https://www.sohorep.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Sphinx Organization",
+    "site": "https://www.sphinxmusic.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "STREB",
+    "site": "https://www.streb.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Theater Breaking Through Barriers",
+    "site": "https://www.tbtb.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Theater Mitu",
+    "site": "https://www.theatermitu.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Theatre Communications Group",
+    "site": "https://www.tcg.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Theatre of the Oppressed NYC",
+    "site": "https://www.tonyc.nyc",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Transport Group Theatre Company",
+    "site": "https://www.transportgroup.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Trisha Brown Dance Company",
+    "site": "https://www.trishabrowncompany.org",
+    "reason": "the page did not load or could not be read this week"
    },
    {
     "name": "WHEDco, Bronx Music Heritage Center (BMHC), Bronx Music Hall (BMH)",
     "site": "https://whedco.org",
-    "reason": "its calendar is behind bot protection, which we do not bypass"
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "Women of Color in the Arts",
+    "site": "https://www.womenofcolorinthearts.org/",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "World Music Institute",
+    "site": "https://www.worldmusicinstitute.org",
+    "reason": "the page did not load or could not be read this week"
+   },
+   {
+    "name": "¡Oye! Group",
+    "site": "https://www.oyegroup.org/",
+    "reason": "the page did not load or could not be read this week"
    }
-  ],
-  "failed": []
+  ]
  },
  "warnings": [
+  "Classic Stage Company: only 5 listings this time, down from 16 last time. The page may not have loaded fully; check it before relying on the list.",
+  "National Yiddish Theatre Folksbiene: its calendar is behind bot protection, which we do not bypass; showing 1 events from the last successful update.",
+  "Irish Repertory Theatre: the page did not load or could not be read this week; showing 72 events from the last successful update. The site layout may have changed.",
+  "Jazz at Lincoln Center: the page did not load or could not be read this week; showing 16 events from the last successful update. The site layout may have changed.",
+  "José Limón Dance Foundation: the page did not load or could not be read this week; showing 3 events from the last successful update. The site layout may have changed.",
+  "Kaufman Music Center: the page did not load or could not be read this week; showing 6 events from the last successful update. The site layout may have changed.",
+  "Kupferberg Center for the Arts at Queens College: the page did not load or could not be read this week; showing 9 events from the last successful update. The site layout may have changed.",
+  "La MaMa Experimental Theatre Club: the page did not load or could not be read this week; showing 13 events from the last successful update. The site layout may have changed.",
+  "Lincoln Center for the Performing Arts: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "Lincoln Center Theater: the page did not load or could not be read this week; showing 74 events from the last successful update. The site layout may have changed.",
+  "Jalopy Theatre and School of Folk Music: the page did not load or could not be read this week; showing 18 events from the last successful update. The site layout may have changed.",
+  "The Louis Armstrong House Museum: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Lower Manhattan Cultural Council: the page did not load or could not be read this week; showing 10 events from the last successful update. The site layout may have changed.",
+  "Mabou Mines: the page did not load or could not be read this week; showing 15 events from the last successful update. The site layout may have changed.",
   "Mama Foundation for the Arts: the page was read but no performances were found; showing 1 events from the last successful update. The site layout may have changed.",
-  "Movement Research: the page was read but no performances were found; showing 2 events from the last successful update. The site layout may have changed.",
-  "Playwrights Horizons: the page was read but no performances were found; showing 2 events from the last successful update. The site layout may have changed.",
-  "Snug Harbor: the page was read but no performances were found; showing 47 events from the last successful update. The site layout may have changed.",
-  "TDF: the page was read but no performances were found; showing 14 events from the last successful update. The site layout may have changed."
+  "Manhattan Theatre Club: the page did not load or could not be read this week; showing 53 events from the last successful update. The site layout may have changed.",
+  "Martha Graham Dance Company: the page did not load or could not be read this week; showing 3 events from the last successful update. The site layout may have changed.",
+  "MasterVoices: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "MCC Theater: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Miller Theatre: the page did not load or could not be read this week; showing 3 events from the last successful update. The site layout may have changed.",
+  "Movement Research: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "National Black Theatre: the page did not load or could not be read this week; showing 4 events from the last successful update. The site layout may have changed.",
+  "New Dramatists: the page did not load or could not be read this week; showing 4 events from the last successful update. The site layout may have changed.",
+  "New Music USA: the page did not load or could not be read this week; showing 16 events from the last successful update. The site layout may have changed.",
+  "New York City Ballet: the page did not load or could not be read this week; showing 47 events from the last successful update. The site layout may have changed.",
+  "New York Theatre Ballet: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "New York Theatre Workshop: the page did not load or could not be read this week; showing 46 events from the last successful update. The site layout may have changed.",
+  "Orchestra of St. Luke's: the page did not load or could not be read this week; showing 8 events from the last successful update. The site layout may have changed.",
+  "Park Avenue Armory: the page did not load or could not be read this week; showing 13 events from the last successful update. The site layout may have changed.",
+  "Paul Taylor Dance Company: the page did not load or could not be read this week; showing 0 events from the last successful update. The site layout may have changed.",
+  "The People’s Theatre: the page did not load or could not be read this week; showing 6 events from the last successful update. The site layout may have changed.",
+  "Performance Space New York: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "Playwrights Horizons: the page was read but no performances were found; showing 1 events from the last successful update. The site layout may have changed.",
+  "Pregones/Puerto Rican Traveling Theater: the page did not load or could not be read this week; showing 5 events from the last successful update. The site layout may have changed.",
+  "Primary Stages: the page did not load or could not be read this week; showing 32 events from the last successful update. The site layout may have changed.",
+  "Queens Theatre: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "Repertorio Español: the page did not load or could not be read this week; showing 21 events from the last successful update. The site layout may have changed.",
+  "Roulette: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "Roundabout Theatre Company: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Second Stage Theater: the page did not load or could not be read this week; showing 68 events from the last successful update. The site layout may have changed.",
+  "Signature Theatre: the page did not load or could not be read this week; showing 5 events from the last successful update. The site layout may have changed.",
+  "Skirball Center for the Performing Arts: the page did not load or could not be read this week; showing 20 events from the last successful update. The site layout may have changed.",
+  "Snug Harbor: the page did not load or could not be read this week; showing 40 events from the last successful update. The site layout may have changed.",
+  "Symphony Space: the page did not load or could not be read this week; showing 4 events from the last successful update. The site layout may have changed.",
+  "Talea Ensemble: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "Teatro Círculo: the page did not load or could not be read this week; showing 8 events from the last successful update. The site layout may have changed.",
+  "The Billie Holiday Theatre: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "The Bushwick Starr: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "The Chocolate Factory Theater: the page did not load or could not be read this week; showing 13 events from the last successful update. The site layout may have changed.",
+  "The Classical Theatre of Harlem: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "The Harlem Chamber Players: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "The Jazz Gallery: the page did not load or could not be read this week; showing 23 events from the last successful update. The site layout may have changed.",
+  "The Joyce Theater: the page did not load or could not be read this week; showing 50 events from the last successful update. The site layout may have changed.",
+  "The Metropolitan Opera: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "The National Jazz Museum in Harlem: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "New 42: the page did not load or could not be read this week; showing 29 events from the last successful update. The site layout may have changed.",
+  "The Tank: the page did not load or could not be read this week; showing 67 events from the last successful update. The site layout may have changed.",
+  "The Wooster Group: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "TDF: the page did not load or could not be read this week; showing 14 events from the last successful update. The site layout may have changed.",
+  "Theatre for a New Audience: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Vineyard Theatre: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Working Theater: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Yarn/Wire: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Japan Society: the page did not load or could not be read this week; showing 5 events from the last successful update. The site layout may have changed.",
+  "New York Live Arts: the page did not load or could not be read this week; showing 22 events from the last successful update. The site layout may have changed.",
+  "Braata Productions: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "Haiti Cultural Exchange: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "New Federal Theatre: the page did not load or could not be read this week; showing 23 events from the last successful update. The site layout may have changed.",
+  "Calpulli Mexican Dance Company: the page did not load or could not be read this week; showing 4 events from the last successful update. The site layout may have changed.",
+  "Nuyorican Poets Cafe: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "Triskelion Arts: the page did not load or could not be read this week; showing 3 events from the last successful update. The site layout may have changed.",
+  "Asian American Arts Alliance (A4): the page did not load or could not be read this week; showing 6 events from the last successful update. The site layout may have changed.",
+  "FRIGID New York: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "Works & Process: the page did not load or could not be read this week; showing 9 events from the last successful update. The site layout may have changed.",
+  "wild project: the page did not load or could not be read this week; showing 14 events from the last successful update. The site layout may have changed.",
+  "Lehman Center: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "TRIBE - Multidisciplinary Visual Performances: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "Composers Now: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed.",
+  "HBArts Collective: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Bindlestiff Family Cirkus: the page did not load or could not be read this week; showing 1 events from the last successful update. The site layout may have changed.",
+  "Pioneers Collective: the page did not load or could not be read this week; showing 7 events from the last successful update. The site layout may have changed.",
+  "PAC NYC: the page did not load or could not be read this week; showing 9 events from the last successful update. The site layout may have changed.",
+  "Culture Lab LIC: the page did not load or could not be read this week; showing 6 events from the last successful update. The site layout may have changed.",
+  "The Bronx River Art Center: the page did not load or could not be read this week; showing 2 events from the last successful update. The site layout may have changed."
  ],
  "events": [
   {
-   "date": "2026-11-23",
-   "time": "3:00 PM",
-   "title": "My Mobster",
-   "org": "The Tank",
-   "location": "The Tank",
-   "description": "One-woman show about a sheltered American girl who meets a handsome stranger on the streets of Italy.",
-   "discipline": "Theater",
-   "genre": "solo show",
-   "url": "https://thetanknyc.org/calendar-1/mymobster",
-   "notes": "only the final day falls in the window; Page lists a single 3:00 PM time but no specific days",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25304",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "6:30 PM",
-   "title": "The Labaret",
-   "org": "Dance Lab New York",
-   "location": "54 Below, 254 West 54th, New York, NY 10019",
-   "description": "Cabaret night of song benefiting Dance Lab New York, with DLNY founder Josh Prince performing and his brother Ben accompanying on piano.",
-   "discipline": "Music",
-   "genre": "cabaret",
-   "url": "https://dancelabny.org/labaret-2026/",
-   "notes": "Doors open 5:00 PM; Most seating categories sold out; bar seating $60; two drink minimum; Benefit for DLNY",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "6:45 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's play Seven Guitars.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "Yellow Frosted Willow: The Anna May Wong Musical (In Concert)",
-   "org": "Asian American Arts Alliance (A4)",
-   "location": "Don't Tell Mama, Brick Room, 343 W 46th Street",
-   "description": "One-night concert presentation of selections from a new musical about Anna May Wong's Hollywood career and Chinese American identity, with a cast and piano accompaniment.",
-   "discipline": "Theater",
-   "genre": "new musical in concert",
-   "url": "https://www.aaartsalliance.org/events/yellow-frosted-willow-the-anna-may-wong-musical-in-concert",
-   "notes": "One night only; RSVP link provided, price not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "POP!",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Chris Gethard performs a new one-man workshop piece reflecting on his grandfather's emigration from Northern Ireland to America and on Irish-American identity.",
-   "discipline": "Theater",
-   "genre": "new solo play (workshop performance)",
-   "url": "https://irishrep.org/whats-on/pop",
-   "notes": "Part of New Works Fall Festival 2026; Listed as SOLD OUT; waitlist via phone; Ticket $20",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "Manhattan School of Music",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Evening Dizzy's Club jazz set featuring Manhattan School of Music performers; the page gives only the title and the nightly set times.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21736/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; lineup details not stated; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "Composers Concordance Presents Inspired by Miles",
-   "org": "New Music USA",
-   "location": "The Bitter End, 147 Bleecker Street, NYC",
-   "description": "Composers Concordance concert at the Greenwich Village club, with a program inspired by Miles Davis.",
-   "discipline": "Music",
-   "genre": "new music / jazz",
-   "url": "https://newmusicusa.org/events/composers-concordance-presents-inspired-by-miles/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "Tribute to Ennio Morricone - Sound Espressivo Candlelight Gala Concert",
-   "org": "New Music USA",
-   "location": "Weill Recital Hall at Carnegie Hall, 154 West 57th Street, New York, NY",
-   "description": "Candlelight concert paying tribute to film composer Ennio Morricone, presented by Sound Espressivo.",
-   "discipline": "Music",
-   "genre": "film music tribute",
-   "url": "https://newmusicusa.org/events/tribute-to-ennio-morricone-sound-espressivo-candlelight-gala-concert/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "TJG George Wein Fellowship Commission 2026 presents Becca Stevens",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Becca Stevens leads a vocal-centered commission project with Gretchen Parlato, Alan Hampton and banjoist Brad Kolodner.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/becca-stevens-nov-23-24-2026",
-   "notes": "Two sets, 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-23-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:30 PM",
-   "title": "Janáček's Jenůfa",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Metropolitan Opera",
-   "description": "Metropolitan Opera performance of Janáček's opera Jenůfa.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "https://www.metopera.org/season/2026-27-season/jenufa/",
-   "notes": "also listed by The Metropolitan Opera",
-   "free": false,
-   "also": [
-    "The Metropolitan Opera"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:30 PM",
-   "title": "Jenufa",
-   "org": "OPERA America",
-   "location": "Metropolitan Opera, Lincoln Center for the Performing Arts, New York, NY",
-   "description": "Metropolitan Opera performance of Janáček's Jenufa, listed on OPERA America's National Opera Calendar.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "http://www.metopera.org/",
-   "notes": "Listed on the National Opera Calendar; ticket price not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "8:00 PM",
-   "title": "No Regrets Coyote: Joni Mitchell's 'Hejira' 50th Anniversary",
-   "org": "Jalopy Theatre and School of Folk Music",
-   "location": "Jalopy Theatre",
-   "description": "NYC musicians with a full band perform Joni Mitchell's album Hejira plus other favorites, hosted by Lesley Braver with a long list of guest singers.",
-   "discipline": "Music",
-   "genre": "Joni Mitchell tribute",
-   "url": "https://www.viewcy.com/event/no_regrets_coyote_jo",
-   "notes": "Doors 7:30 PM; tickets $20",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "8:00 PM",
-   "title": "Talujon with Brian Chase and John Hollenbeck",
-   "org": "Roulette",
-   "location": "Roulette, 509 Atlantic Ave, Brooklyn",
-   "description": "Percussion ensemble Talujon joins Brian Chase and John Hollenbeck to premiere two new works.",
-   "discipline": "Music",
-   "genre": "contemporary percussion",
-   "url": "https://roulette.org/event/talujon-brian-chase-john-hollenbeck/",
-   "notes": "Listed as 'TODAY' on page; tickets $25",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "9:00 PM",
-   "title": "Manhattan School of Music",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Late Dizzy's Club jazz set featuring Manhattan School of Music performers; the page gives only the title and the nightly set times.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21736/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; lineup details not stated; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "time": "9:00 PM",
-   "title": "TJG Joyce Wein Mentoring Series '26 Presents Logan Richardson & Esteban Castro at Bar LunÁtico",
-   "org": "The Jazz Gallery",
-   "location": "Bar LunÁtico, 486 Halsey Street, Brooklyn",
-   "description": "Saxophonist Logan Richardson and pianist Esteban Castro perform with bassist Harish Raghavan and drummer Damion Reid.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/logan-esteban-2026-nov-23",
-   "notes": "Sets at 9pm and 10:15pm; presented at partner venue",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "9:00 PM",
-   "title": "TJG George Wein Fellowship Commission 2026 presents Becca Stevens",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Becca Stevens leads a vocal-centered commission project with Gretchen Parlato, Alan Hampton and banjoist Brad Kolodner.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/becca-stevens-nov-23-24-2026",
-   "notes": "Two sets, 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "The Curious Incident of the Dog in the Night-Time",
-   "org": "A.R.T./New York",
-   "location": "A.R.T./New York Theatres",
-   "description": "EPIC Players stage Simon Stephens' adaptation of Mark Haddon's novel about a 15-year-old investigating a neighbor's dog's death.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://art-newyork.org/events/curious-incident-epic/",
-   "notes": "Run Nov 20–Dec 6, 2026; page gives no individual showtimes, so only the first in-window date is listed. Presented by EPIC Players (rental).; also listed by EPIC Players",
-   "free": false,
-   "also": [
-    "EPIC Players"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "In Search Of Something",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "A new play written and directed by Peter BD with an ensemble cast of eleven, presented as part of FRIGID's Co-Productions Season 29.",
-   "discipline": "Theater",
-   "genre": "dramedy / new play",
-   "url": "https://tickets.frigid.nyc/event/6897:1540",
-   "notes": "Runs 60 minutes; start time not stated on page.",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "Everything That Follows",
-   "org": "La MaMa Experimental Theatre Club",
-   "location": "La MaMa Experimental Theatre Club",
-   "description": "LOCO7 Dance Puppet Theatre Company presents a piece mixing rod puppets, marionettes, dance, acrobatics and video about the bond between humans and animals.",
-   "discipline": "Multidisciplinary",
-   "genre": "dance puppetry",
-   "url": "https://lamama.org/everything-that-follows/",
-   "notes": "Puppet Festival 2026; run listed as Nov 19-23, only Nov 23 falls in window; showtime not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "Imitation of Life",
-   "org": "National Black Theatre",
-   "location": "The Shed, 545 W 30th St, New York, NY 10001",
-   "description": "World premiere musical with book by Lynn Nottage and score by John Legend, following two single mothers and their daughters from 1920s Atlantic City to 1930s New York.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://nationalblacktheatre.org/event/imitation-of-life/",
-   "notes": "Run is Nov 21, 2026 – Jan 3, 2027; page gives no individual showtimes, so only the first in-window date is listed. Tickets required.",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "Nuyorican Bowery Slam",
-   "org": "Nuyorican Poets Cafe",
-   "location": "Bowery Poetry Club, 308 Bowery, New York, NY",
-   "description": "Weekly open slam with two rounds of poetry; cumulative scores decide the night's winner, who earns a spot in the Final Friday Slam.",
-   "discipline": "Other",
-   "genre": "poetry slam",
-   "url": "https://www.nuyorican.org/slam",
-   "notes": "Page says every Monday with no start/end dates or time",
-   "free": false
-  },
-  {
-   "date": "2026-11-23",
-   "time": "",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "STREB",
-   "location": "New Victory Theater, 209 W 42nd Street, New York, NY 10036",
-   "description": "STREB EXTREME ACTION's Action Heroes fall, flip, fly and crash through a series of extreme action pieces choreographed by Elizabeth Streb. Running time is 55 minutes with no intermission.",
-   "discipline": "Dance",
-   "genre": "extreme action / PopAction",
-   "url": "https://www.newvictory.org/events/2627-live-performance-do-not-try-this-at-home",
-   "notes": "Run is Nov 14–29, 2026; the page gives no individual show dates or times, so only the next date within the window is listed (the Nov 23 date is the window start, not a confirmed showtime). Recommended for ages 7 and up. Tickets start at $25.",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "11:00 AM",
-   "title": "El Quijote",
-   "org": "Repertorio Español",
-   "location": "Repertorio Español, 138 East 27th Street",
-   "description": "Santiago García's adaptation of Cervantes, directed by Jorge Alí Triana.",
-   "discipline": "Theater",
-   "genre": "classic adaptation",
-   "url": "https://repertorio.nyc/show/293/el-quijote",
-   "notes": "possibly a school matinee (not stated)",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "2:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25305",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "5:30 PM",
-   "title": "Rush Hour Performance | Standards as Solos",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Juilliard School",
-   "description": "Early-evening Juilliard Rush Hour performance built around jazz standards played as solos.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://www.juilliard.edu/event/187941/rush-hour-performance-standards-solos",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "6:30 PM",
-   "title": "LOUR",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Live set by LOUR on the PAC NYC Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/lour/",
-   "notes": "RSVP offered",
-   "free": true
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Memberfest: Sasha Diamond",
-   "org": "Ensemble Studio Theatre",
-   "location": "Ensemble Studio Theatre, 545 W 52nd Street (Floor 6)",
-   "description": "A work-in-progress reading by an EST member artist, part of the monthly Memberfest series of self-produced readings.",
-   "discipline": "Theater",
-   "genre": "staged reading / work-in-progress",
-   "url": "https://www.ensemblestudiotheatre.org/show-details/memberfest-sasha-diamond",
-   "notes": "Reservation required; reading takes place on Floor 6",
-   "free": true
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Bennie Wallace: Backcountry Jazz with Herlin Riley",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Saxophonist Bennie Wallace performs backcountry jazz with drummer Herlin Riley at Dizzy's Club.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21739/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about a Glasgow woman fresh out of jail who dreams of Nashville, directed by John Tiffany.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "CheapTix performance ($25), one of the first two performances of the run",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Thanksgiving week schedule; bilingual English/Spanish production",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Heart",
-   "org": "Roundabout Theatre Company",
-   "location": "Laura Pels Theatre, Harold and Miriam Steinberg Center for Theatre, 111 West 46th Street, New York, NY 10036",
-   "description": "A new Off-Broadway musical based on Maylis de Kerangal's novel, following two families and a medical team through a single day after a young surfer's death.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.roundabouttheatre.org/production/2026-2027-season/the-heart/",
-   "notes": "8 – Dec; 13, 2026; only this performance date/time is listed on the page; Tickets from $149",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "TJG George Wein Fellowship Commission 2026 presents Becca Stevens",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Becca Stevens leads a vocal-centered commission project with Gretchen Parlato, Alan Hampton and banjoist Brad Kolodner.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/becca-stevens-nov-23-24-2026",
-   "notes": "Two sets, 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-24-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Epiphora",
-   "org": "The Tank",
-   "location": "The Tank",
-   "description": "A play about threesomes, triangles and throuples, and what happens when your eyes water and won't stop.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thetanknyc.org/calendar-1/2026/10/5/epiphora",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:30 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:30 PM",
-   "title": "Puccini's La Bohème",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Metropolitan Opera",
-   "description": "Metropolitan Opera performance of Puccini's La Bohème.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "https://www.metopera.org/season/2026-27-season/la-boheme/",
-   "notes": "also listed by The Metropolitan Opera",
-   "free": false,
-   "also": [
-    "The Metropolitan Opera"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:30 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Micah Fay Lupin; limited tickets",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:30 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "9:00 PM",
-   "title": "Bennie Wallace: Backcountry Jazz with Herlin Riley",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Saxophonist Bennie Wallace performs backcountry jazz with drummer Herlin Riley at Dizzy's Club.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21739/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "time": "9:00 PM",
-   "title": "TJG George Wein Fellowship Commission 2026 presents Becca Stevens",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Becca Stevens leads a vocal-centered commission project with Gretchen Parlato, Alan Hampton and banjoist Brad Kolodner.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/becca-stevens-nov-23-24-2026",
-   "notes": "Two sets, 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "9:30 PM",
-   "title": "The Open Mic Downstairs @ Frigid New York",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "Weekly open mic where sign-ups get seven minutes to try comedy, music, storytelling, dance, performance art or anything else.",
-   "discipline": "Multidisciplinary",
-   "genre": "open mic / variety",
-   "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "",
-   "title": "Weekly Live Jazz at The Pocket",
-   "org": "Belongó",
-   "location": "The Pocket, 130 W 46th St, New York, NY 10036",
-   "description": "Arturo O'Farrill & The Afro Latin Jazz Orchestra play their weekly residency at The Pocket jazz club, mixing classic works, originals and new music.",
-   "discipline": "Music",
-   "genre": "Afro Latin jazz",
-   "url": "https://www.afrolatinjazz.org/events/weekly-live-jazz-at-the-pocket",
-   "notes": "Recurring every Tuesday since June 2, 2026 with no end date given; only the next occurrence is listed. Start time not stated on page.",
-   "free": false
-  },
-  {
-   "date": "2026-11-24",
-   "time": "",
-   "title": "Tribute to Ennio Morricone - Sound Espressivo Candlelight Gala Concert",
-   "org": "New Music USA",
-   "location": "Weill Recital Hall at Carnegie Hall, 154 West 57th Street, Manhattan, New York, NY 10019",
-   "description": "Second listing of the candlelight Morricone tribute concert by Sound Espressivo.",
-   "discipline": "Music",
-   "genre": "film music tribute",
-   "url": "https://newmusicusa.org/events/tribute-to-ennio-morricone-sound-espressivo-candlelight-gala-concert-2/",
-   "notes": "Start time not stated on page.",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Thanksgiving week schedule; bilingual English/Spanish production",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25306",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "6:30 PM",
-   "title": "Nuyorican Poets Cafe Open Mic at the Loisaida Center",
-   "org": "Nuyorican Poets Cafe",
-   "location": "Loisaida Center, New York, NY",
-   "description": "Weekly open mic hosted by Brian the Motel Guy, welcoming all forms of performance art, in person or on YouTube livestream.",
-   "discipline": "Other",
-   "genre": "open mic",
-   "url": "https://www.nuyorican.org/openmics",
-   "notes": "Held every Wednesday except the first of the month; in-person price listed as $10",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "6:30 PM",
-   "title": "Kate Douglas",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Live performance by Kate Douglas on the Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/kate-douglas/",
-   "notes": "RSVP offered",
-   "free": true
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Drummer Herlin Riley leads a evening of jazz with friends at Dizzy's Club.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21742/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about a Glasgow woman fresh out of jail who dreams of Nashville, directed by John Tiffany.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "CheapTix performance ($25)",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-25-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:30 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:30 PM",
-   "title": "Rouvali Conducts Schubert's Great Symphony",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York Philharmonic",
-   "description": "New York Philharmonic concert led by Santtu-Matias Rouvali featuring Schubert's Great Symphony.",
-   "discipline": "Music",
-   "genre": "classical",
-   "url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-   "notes": "also listed by New York Philharmonic",
-   "free": false,
-   "also": [
-    "New York Philharmonic"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:30 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Titan Cody Love; limited tickets",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "7:30 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "8:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "8:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "9:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "Drummer Herlin Riley leads a evening of jazz with friends at Dizzy's Club.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21742/",
-   "notes": "Page lists Dizzy's nightly sets at 7PM and 9PM; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "time": "8:30 AM",
-   "title": "Macy's 100th Anniversary Thanksgiving Day Parade",
-   "org": "MOVE|NYC|",
-   "location": "NBC/Peacock (Macy's Thanksgiving Day Parade, New York City)",
-   "description": "MOVE|NYC| appears for the third consecutive year in the 100th annual Macy's Thanksgiving Day Parade.",
-   "discipline": "Dance",
-   "genre": "parade performance",
-   "url": "https://www.movenyc.nyc/events/macys-100th-anniversary-thanksgiving-day-parade",
-   "notes": "Listed venue is NBC/Peacock (broadcast); admission not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-26",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25307",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-26",
-   "time": "7:00 PM",
-   "title": "Dizzy's Club Thanksgiving with Herlin Riley",
-   "org": "Jazz at Lincoln Center",
-   "location": "Dizzy's Club, Frederick P. Rose Hall, Broadway at 60th Street",
-   "description": "New Orleans drummer Herlin Riley and his quartet play a Thanksgiving night show, with a Thanksgiving menu available.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21897/",
-   "notes": "page lists Dizzy's nightly sets at 7PM and 9PM; also listed by Lincoln Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Lincoln Center for the Performing Arts"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "2:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "2:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "2:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Low availability; Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "2:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25308",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Drummer Herlin Riley leads a jazz set with friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21747",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about Glasgow's Rose-Lynn chasing her Nashville dream.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Final Friday Slam",
-   "org": "Nuyorican Poets Cafe",
-   "location": "Loisaida Center, 710 East 9th Street, New York, NY",
-   "description": "Monthly tournament-style slam with eight poets in head-to-head rounds, drawn from Monday winners, invitees and an audience lottery slot.",
-   "discipline": "Other",
-   "genre": "poetry slam",
-   "url": "https://nuyorican.org/ffs",
-   "notes": "Held the last Friday of each month",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "DJ Tali",
-   "org": "PAC NYC",
-   "location": "Metropolis by Marcus Samuelsson",
-   "description": "DJ set by DJ Tali as part of the free music series.",
-   "discipline": "Music",
-   "genre": "DJ set",
-   "url": "https://pacnyc.org/whats-on/dj-tali/",
-   "notes": "",
-   "free": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Thanksgiving week schedule; bilingual English/Spanish production",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Navidad en Colombia — Christmas in Colombia",
-   "org": "Thalia Spanish Theatre",
-   "location": "Thalia Spanish Theatre, 41-17 Greenpoint Ave, Sunnyside",
-   "description": "Mestizo Dance Company with guest singer María Escobar present Colombian Christmas traditions through folkloric music and dance.",
-   "discipline": "Dance",
-   "genre": "Colombian folkloric dance and music",
-   "url": "https://thaliatheatre.org/2026/10/25/navidad-en-colombia-2026/",
-   "notes": "schedule expanded from weekly pattern (Fri 7 PM, Sat 2 & 7 PM, Sun 4 PM); Tickets $60, $55 students/seniors",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Joe Martin Quartet",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Bassist Joe Martin leads a quartet with Gilad Hekselman, Glenn Zaleski and JK Kim.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/joe-martin-nov-27-28-2026",
-   "notes": "Sets at 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-27-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:30 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:30 PM",
-   "title": "Saint-Saëns's Samson et Dalila",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Metropolitan Opera",
-   "description": "Metropolitan Opera performance of Saint-Saëns's Samson et Dalila.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "also listed by OPERA America, The Metropolitan Opera",
-   "free": false,
-   "also": [
-    "OPERA America",
-    "The Metropolitan Opera"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:30 PM",
-   "title": "Rouvali Conducts Schubert's Great Symphony",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York Philharmonic",
-   "description": "New York Philharmonic concert led by Santtu-Matias Rouvali featuring Schubert's Great Symphony.",
-   "discipline": "Music",
-   "genre": "classical",
-   "url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-   "notes": "also listed by New York Philharmonic",
-   "free": false,
-   "also": [
-    "New York Philharmonic"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "7:30 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "Hanksgiving 2026!",
-   "org": "Jalopy Theatre and School of Folk Music",
-   "location": "Jalopy Theatre",
-   "description": "A night of Hank Williams songs by the Thriftin' Cowpersons band with guest singers and hosts Rachel Swaner and Oren Bloedow.",
-   "discipline": "Music",
-   "genre": "country / Hank Williams tribute",
-   "url": "https://www.viewcy.com/event/hanksgiving_2027",
-   "notes": "Doors 7:30 PM; pumpkin pie after the show",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "George Balanchine's The Nutcracker",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York City Ballet",
-   "description": "New York City Ballet's holiday staging of Balanchine's Nutcracker.",
-   "discipline": "Dance",
-   "genre": "ballet",
-   "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "also listed by New York City Ballet",
-   "free": false,
-   "also": [
-    "New York City Ballet"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "From Opera to Hollywood",
-   "org": "Orchestra of St. Luke's",
-   "location": "Carnegie Hall",
-   "description": "Orchestra of St. Luke's concert at Carnegie Hall with a program spanning opera and film music.",
-   "discipline": "Music",
-   "genre": "classical",
-   "url": "https://oslmusic.org/calendar/2026/11/27/vissi-darte-gala-concert-8pm/",
-   "notes": "Page URL refers to a gala concert; program details not listed on the calendar page",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "8:00 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Titan Cody Love; limited tickets",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "9:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Late set with drummer Herlin Riley and friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21748",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "9:00 PM",
-   "title": "Joe Martin Quartet",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Bassist Joe Martin leads a quartet with Gilad Hekselman, Glenn Zaleski and JK Kim.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/joe-martin-nov-27-28-2026",
-   "notes": "Sets at 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Jackson Sturkey's Thanksgiving Turkey",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "An hour of original songs and storytelling from cabaret performer and singer-songwriter Jackson Sturkey.",
-   "discipline": "Music",
-   "genre": "cabaret",
-   "url": "https://tickets.frigid.nyc/event/6897:1585",
-   "notes": "Start time not stated on page.",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Planet of the Grapes - An Epic, Tabletop, Sci-Fi Adventure!",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "Peter Michael Marino's puppet-filled solo sci-fi comedy spoof about an astronaut stranded on a planet ruled by speaking grapes.",
-   "discipline": "Theater",
-   "genre": "comedy / puppetry",
-   "url": "https://tickets.frigid.nyc/event/6897:1409",
-   "notes": "start time not stated. Suggested ages 8+.",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Mirrored Pool",
-   "org": "La MaMa Experimental Theatre Club",
-   "location": "La MaMa Experimental Theatre Club",
-   "description": "Puppet work by Tom Lee, Matthew Duvall and Lisa Kaplan contemplating humanity's place in the universe and the fragility of Earth.",
-   "discipline": "Theater",
-   "genre": "puppetry",
-   "url": "https://lamama.org/mirrored-pool/",
-   "notes": "Puppet Festival 2026; run Nov 27-29, 2026; individual showtimes not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Jump Start 2026",
-   "org": "La MaMa Experimental Theatre Club",
-   "location": "La MaMa Experimental Theatre Club",
-   "description": "Annual showcase of puppet works-in-progress by Justin Perkins, William Carter, Andrew Murdock, Marcella Murray and Torry Bend.",
-   "discipline": "Theater",
-   "genre": "puppetry works in progress",
-   "url": "https://lamama.org/jump-start-2026/",
-   "notes": "Puppet Festival 2026; run Nov 27-29; individual showtimes not stated",
-   "free": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "The Twilight Hour Open Mic",
-   "org": "Nuyorican Poets Cafe",
-   "location": "Loisaida Center, 710 East 9th Street, New York, NY",
-   "description": "Open mic hosted by La Bruja right after the Final Friday Slam, with sign-up in person for those inspired by the night's poetry.",
-   "discipline": "Other",
-   "genre": "open mic",
-   "url": "https://www.nuyorican.org/openmics",
-   "notes": "Last Friday of each month; start time not stated (follows the Final Friday Slam); venue assumed from Final Friday Slam location is not explicitly stated for this open mic. Only next occurrence listed.",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "1:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "1:00 PM",
-   "title": "Janáček's Jenůfa",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Metropolitan Opera",
-   "description": "Metropolitan Opera matinee of Janáček's Jenůfa.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "https://www.metopera.org/season/2026-27-season/jenufa/",
-   "notes": "also listed by The Metropolitan Opera",
-   "free": false,
-   "also": [
-    "The Metropolitan Opera"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "George Balanchine's The Nutcracker",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York City Ballet",
-   "description": "New York City Ballet's holiday staging of Balanchine's Nutcracker (matinee).",
-   "discipline": "Dance",
-   "genre": "ballet",
-   "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "also listed by New York City Ballet",
-   "free": false,
-   "also": [
-    "New York City Ballet"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Micah Fay Lupin; limited tickets",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Thanksgiving week schedule; bilingual English/Spanish production",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "Navidad en Colombia — Christmas in Colombia",
-   "org": "Thalia Spanish Theatre",
-   "location": "Thalia Spanish Theatre, 41-17 Greenpoint Ave, Sunnyside",
-   "description": "Mestizo Dance Company with guest singer María Escobar present Colombian Christmas traditions through folkloric music and dance.",
-   "discipline": "Dance",
-   "genre": "Colombian folkloric dance and music",
-   "url": "https://thaliatheatre.org/2026/10/25/navidad-en-colombia-2026/",
-   "notes": "schedule expanded from weekly pattern; Tickets $60, $55 students/seniors",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-28-200-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "2:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "3:00 PM",
-   "title": "The Crone Barrier / Just Me",
-   "org": "New Federal Theatre",
-   "location": "NFT @ WP Theater, 2162 Broadway @ 76th Street",
-   "description": "Two solo shows: June Ballinger on aging and power, and Perri Gaffney's storytelling about love, loss and longing.",
-   "discipline": "Theater",
-   "genre": "solo plays",
-   "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "4:15 PM",
-   "title": "Lauraliz Morales and Horacio Martínez",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Live music set by Lauraliz Morales and Horacio Martínez on the Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/lauraliz-morales-and-horacio-martinez/",
-   "notes": "RSVP offered",
-   "free": true
-  },
-  {
-   "date": "2026-11-28",
-   "time": "5:00 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25309",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Rashan Brown Presents: Poetry me, Please",
-   "org": "Lehman Center",
-   "location": "Lehman Center for the Performing Arts, 250 Bedford Park Blvd W, Bronx, NY 10468",
-   "description": "Five-year anniversary homecoming show for the poetry me, please spoken word community, featuring high-energy spoken word on stage.",
-   "discipline": "Other",
-   "genre": "spoken word",
-   "url": "https://www.lehmancenter.org/events/poetry-me-please",
-   "notes": "Doors open at 6:00 PM",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Drummer Herlin Riley leads a jazz set with friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21749",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about Glasgow's Rose-Lynn chasing her Nashville dream.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Lauraliz Morales and Horacio Martínez",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Live music set by Lauraliz Morales and Horacio Martínez on the Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/lauraliz-morales-and-horacio-martinez/",
-   "notes": "RSVP offered",
-   "free": true
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Listed as sold out on 59E59 page",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Navidad en Colombia — Christmas in Colombia",
-   "org": "Thalia Spanish Theatre",
-   "location": "Thalia Spanish Theatre, 41-17 Greenpoint Ave, Sunnyside",
-   "description": "Mestizo Dance Company with guest singer María Escobar present Colombian Christmas traditions through folkloric music and dance.",
-   "discipline": "Dance",
-   "genre": "Colombian folkloric dance and music",
-   "url": "https://thaliatheatre.org/2026/10/25/navidad-en-colombia-2026/",
-   "notes": "schedule expanded from weekly pattern; Tickets $60, $55 students/seniors",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Joe Martin Quartet",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Bassist Joe Martin leads a quartet with Gilad Hekselman, Glenn Zaleski and JK Kim.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/joe-martin-nov-27-28-2026",
-   "notes": "Sets at 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-28-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:30 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:30 PM",
-   "title": "Rouvali Conducts Schubert's Great Symphony",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York Philharmonic",
-   "description": "New York Philharmonic concert led by Santtu-Matias Rouvali featuring Schubert's Great Symphony.",
-   "discipline": "Music",
-   "genre": "classical",
-   "url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-   "notes": "also listed by New York Philharmonic",
-   "free": false,
-   "also": [
-    "New York Philharmonic"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "7:30 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "Jim Kweskin's 'A Songster's Journey' Album Release",
-   "org": "Jalopy Theatre and School of Folk Music",
-   "location": "Jalopy Theatre",
-   "description": "Folk legend Jim Kweskin celebrates his new album with folk, western swing and early jazz material.",
-   "discipline": "Music",
-   "genre": "folk / western swing / early jazz",
-   "url": "https://www.viewcy.com/event/jim_kweskins_a_song",
-   "notes": "Doors 7:30 PM; tickets $25",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "Puccini's La Bohème",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "The Metropolitan Opera",
-   "description": "Metropolitan Opera performance of Puccini's La Bohème.",
-   "discipline": "Opera",
-   "genre": "opera",
-   "url": "https://www.metopera.org/season/2026-27-season/la-boheme/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "George Balanchine's The Nutcracker",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York City Ballet",
-   "description": "New York City Ballet's holiday staging of Balanchine's Nutcracker.",
-   "discipline": "Dance",
-   "genre": "ballet",
-   "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "also listed by New York City Ballet",
-   "free": false,
-   "also": [
-    "New York City Ballet"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:00 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Titan Cody Love",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "8:30 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "9:00 PM",
-   "title": "EEK is KEEN",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "A new hour of sketch comedy from EEK, sharing the bill with social media comedian Nina.",
-   "discipline": "Other",
-   "genre": "sketch comedy",
-   "url": "https://tickets.frigid.nyc/event/6897:1583",
-   "notes": "Pay-what-you-can option (minimum $7) plus service fee",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "9:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Late set with drummer Herlin Riley and friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21750",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "9:00 PM",
-   "title": "Joe Martin Quartet",
-   "org": "The Jazz Gallery",
-   "location": "The Jazz Gallery",
-   "description": "Bassist Joe Martin leads a quartet with Gilad Hekselman, Glenn Zaleski and JK Kim.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://jazzgallery.org/calendar/joe-martin-nov-27-28-2026",
-   "notes": "Sets at 7pm and 9pm ET",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "The Chou Speaks Back",
-   "org": "A.R.T./New York",
-   "location": "A.R.T./New York Theatres",
-   "description": "A surreal, absurd solo-written and performed piece by Dii Fu about a comedian's dreams and fears, presented by the New York Chinese Opera Society.",
-   "discipline": "Theater",
-   "genre": "new play / Chinese opera-influenced",
-   "url": "https://art-newyork.org/events/the-chou/",
-   "notes": "Run Nov 28–29, 2026; showtimes not stated. Presented by New York Chinese Opera Society (rental).; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "Planet of the Grapes - An Epic, Tabletop, Sci-Fi Adventure!",
-   "org": "FRIGID New York",
-   "location": "Under St Marks, 94 St Marks Pl, New York, NY 10009",
-   "description": "Peter Michael Marino's puppet-filled solo sci-fi comedy spoof about an astronaut stranded on a planet ruled by speaking grapes.",
-   "discipline": "Theater",
-   "genre": "comedy / puppetry",
-   "url": "https://tickets.frigid.nyc/event/6897:1409",
-   "notes": "start time not stated. Suggested ages 8+.",
-   "free": false
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "HOLE!",
-   "org": "Playwrights Horizons",
-   "location": "Playwrights Horizons, 416 West 42 Street",
-   "description": "A play praised by London critics as wild, bizarre and entertaining, coming to Playwrights Horizons.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/hole",
-   "notes": "Page says only 'Starts November 28'. No showtimes or end date given, so only the start date is listed. The date label's association with this show is inferred from the page layout.; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "10:30 AM",
-   "title": "Annie",
-   "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
-   "discipline": "Theater",
-   "genre": "musical",
-   "url": "https://www.92ny.org/event/annie",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "12:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "1:00 PM",
-   "title": "George Balanchine's The Nutcracker",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York City Ballet",
-   "description": "New York City Ballet's holiday staging of Balanchine's Nutcracker (afternoon).",
-   "discipline": "Dance",
-   "genre": "ballet",
-   "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "also listed by New York City Ballet",
-   "free": false,
-   "also": [
-    "New York City Ballet"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "time": "1:00 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Micah Fay Lupin; limited tickets",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "Bedlam's Othello",
-   "org": "Bedlam",
-   "location": "",
-   "description": "Eric Tucker directs a stripped-down Shakespeare tragedy in which four actors play all the roles without costume changes.",
-   "discipline": "Theater",
-   "genre": "Shakespeare",
-   "url": "https://ci.ovationtix.com/33875/production/1282155",
-   "notes": "Venue not stated on page; Listed as NOT AVAILABLE for ticketing",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "The Unbelievers",
-   "org": "Manhattan Theatre Club",
-   "location": "Manhattan Theatre Club",
-   "description": "Performance of The Unbelievers on MTC's season calendar.",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about Glasgow's Rose-Lynn chasing her Nashville dream.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "Fantasma",
-   "org": "Primary Stages",
-   "location": "59E59 Theaters, 59 East 59th St.",
-   "description": "Three generations of women make Guatemalan chuchitos on Christmas Eve while granddaughters try to document the recipe and uncover family history.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.primarystages.org/fantasma",
-   "notes": "Thanksgiving week schedule; bilingual English/Spanish production",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "The Fantasticks",
-   "org": "Second Stage Theater",
-   "location": "Hayes Theater, 240 West 44th Street",
-   "description": "Broadway revival of the classic musical about two mothers and a scheme to make their sons fall in love, directed and choreographed by Christopher Gattelli.",
-   "discipline": "Theater",
-   "genre": "Broadway musical",
-   "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "The Visitors",
-   "org": "Second Stage Theater",
-   "location": "The Irene Diamond Stage, The Pershing Square Signature Center, 480 W 42nd Street",
-   "description": "World premiere comedy-drama by Bryna Turner about a woman who asks her three siblings for a life-changing favor.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "Complexions Contemporary Ballet",
-   "org": "The Joyce Theater",
-   "location": "The Joyce Theater",
-   "description": "Complexions returns for its homecoming season under Dwight Rhoden and Desmond Richardson.",
-   "discipline": "Dance",
-   "genre": "contemporary ballet",
-   "url": "https://www.joyce.org/performances/complexions-contemporary-ballet-zb34",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "2:00 PM",
-   "title": "Ms. Blakk for President",
-   "org": "Vineyard Theatre",
-   "location": "Vineyard Theatre, 108 East 15th Street, New York, NY",
-   "description": "A new play with music by Tarell Alvin McCraney and Tina Landau, inspired by drag activist Terence Alan Smith's run for U.S. president in the early 90s. Runtime is 100 minutes with no intermission.",
-   "discipline": "Theater",
-   "genre": "new play with music",
-   "url": "https://vineyardtheatre.org/shows/msblakkforpresident/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "Annie",
-   "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
-   "discipline": "Theater",
-   "genre": "musical",
-   "url": "https://www.92ny.org/event/annie",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "La Distance",
-   "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Tiago Rodrigues's drama set in 2077, in which a daughter exiles herself to Mars and her father struggles to stay connected. Performed on a rotating stage.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://www.bam.org/theater/2026/la-distance",
-   "notes": "In French with English supertitles; Next Wave 2026; also listed by L'Alliance New York",
-   "free": false,
-   "also": [
-    "L'Alliance New York"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "The Good Thief",
-   "org": "Irish Repertory Theatre",
-   "location": "W. Scott McLucas Studio Theatre, Irish Repertory Theatre",
-   "description": "Studio Theatre production at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "The Hairy Ape",
-   "org": "Irish Repertory Theatre",
-   "location": "Francis J. Greenburger Mainstage, Irish Repertory Theatre",
-   "description": "Mainstage production of The Hairy Ape at Irish Rep.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "A Few Good Men",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater production of A Few Good Men (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/a-few-good-men/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "August Wilson's Seven Guitars",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Lincoln Center Theater",
-   "description": "Lincoln Center Theater staging of August Wilson's Seven Guitars (matinee).",
-   "discipline": "Theater",
-   "genre": "play",
-   "url": "https://lct.org/shows/seven-guitars/",
-   "notes": "also listed by Lincoln Center Theater",
-   "free": false,
-   "also": [
-    "Lincoln Center Theater"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:00 PM",
-   "title": "The Crone Barrier / Just Me",
-   "org": "New Federal Theatre",
-   "location": "NFT @ WP Theater, 2162 Broadway @ 76th Street",
-   "description": "Two solo shows: June Ballinger on aging and power, and Perri Gaffney's storytelling about love, loss and longing.",
-   "discipline": "Theater",
-   "genre": "solo plays",
-   "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "3:15 PM",
-   "title": "Natalie Tenenbaum",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Live music set by Natalie Tenenbaum on the Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/natalie-tenenbaum/",
-   "notes": "RSVP offered",
-   "free": true
-  },
-  {
-   "date": "2026-11-29",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "4:00 PM",
-   "title": "A Charlie Brown Christmas",
-   "org": "Lehman Center",
-   "location": "Lehman Center for the Performing Arts, Bronx",
-   "description": "Touring stage production of the Peanuts holiday story, with Charlie Brown and friends putting on a Christmas play, featuring Vince Guaraldi's music.",
-   "discipline": "Family/Education",
-   "genre": "family theater",
-   "url": "https://www.lehmancenter.org/events/charlie-brown-live",
-   "notes": "Family show; kids 10 and under $10 via box office",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "4:00 PM",
-   "title": "DO NOT TRY THIS AT HOME",
-   "org": "New 42",
-   "location": "New Victory Theater",
-   "description": "Family production for ages 7 and up, listed on the New Victory public calendar.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "",
-   "notes": "Venue not stated on page; ages 7+",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "4:00 PM",
-   "title": "Navidad en Colombia — Christmas in Colombia",
-   "org": "Thalia Spanish Theatre",
-   "location": "Thalia Spanish Theatre, 41-17 Greenpoint Ave, Sunnyside",
-   "description": "Mestizo Dance Company with guest singer María Escobar present Colombian Christmas traditions through folkloric music and dance.",
-   "discipline": "Dance",
-   "genre": "Colombian folkloric dance and music",
-   "url": "https://thaliatheatre.org/2026/10/25/navidad-en-colombia-2026/",
-   "notes": "schedule expanded from weekly pattern; Tickets $60, $55 students/seniors",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "5:00 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "5:00 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Early-evening set with drummer Herlin Riley and friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21751",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "5:00 PM",
-   "title": "George Balanchine's The Nutcracker",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "New York City Ballet",
-   "description": "New York City Ballet's holiday staging of Balanchine's Nutcracker (evening).",
-   "discipline": "Dance",
-   "genre": "ballet",
-   "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "also listed by New York City Ballet",
-   "free": false,
-   "also": [
-    "New York City Ballet"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "time": "5:00 PM",
-   "title": "Composers Concordance Presents Low Blow",
-   "org": "New Music USA",
-   "location": "53 Christopher Street, New York City",
-   "description": "Composers Concordance new music concert titled Low Blow.",
-   "discipline": "Music",
-   "genre": "new music",
-   "url": "https://newmusicusa.org/events/composers-concordance-presents-low-blow/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "5:00 PM",
-   "title": "Winter Lantern Festival",
-   "org": "Snug Harbor",
-   "location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island",
-   "description": "Outdoor festival of handcrafted illuminated Chinese lanterns; the ticket includes an acrobatic show with face-changing and stunts by performers from China.",
-   "discipline": "Multidisciplinary",
-   "genre": "lantern festival with acrobatics",
-   "url": "https://snug-harbor.org/event/winter-lantern-festival/?slot_id=25310",
-   "notes": "5-10 PM (last entry 9 PM); Acrobatic show time not stated separately; ticketed; from previous update",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "6:00 PM",
-   "title": "Natalie Tenenbaum",
-   "org": "PAC NYC",
-   "location": "Lobby Stage, PAC NYC",
-   "description": "Second live music set by Natalie Tenenbaum on the Lobby Stage.",
-   "discipline": "Music",
-   "genre": "",
-   "url": "https://pacnyc.org/whats-on/natalie-tenenbaum/",
-   "notes": "Calendar lists 6pm; the all-events page says 7pm",
-   "free": true
-  },
-  {
-   "date": "2026-11-29",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "7:00 PM",
-   "title": "A Christmas Carol",
-   "org": "PAC NYC",
-   "location": "Perelman Performing Arts Center, PAC NYC",
-   "description": "Holiday stage production of A Christmas Carol; run continues through Jan 3, 2027.",
-   "discipline": "Theater",
-   "genre": "holiday play",
-   "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
-   "notes": "Closed captioning; Tiny Tim played by Titan Cody Love",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "7:00 PM",
-   "title": "Rope",
-   "org": "The New Group",
-   "location": "The Theater at St. Clement's, 423 W 46th St, New York, NY 10036",
-   "description": "World premiere adaptation by Gordon Greenberg of Patrick Hamilton's thriller about two Princeton grad students who commit a murder, directed by Scott Elliott.",
-   "discipline": "Theater",
-   "genre": "new play",
-   "url": "https://thenewgroup.org/events/rope-2026-11-29-700-pm/seats",
-   "notes": "page lists only November dates individually; Tickets from $59",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "7:30 PM",
-   "title": "Herlin Riley and Friends",
-   "org": "Lincoln Center for the Performing Arts",
-   "location": "Jazz at Lincoln Center",
-   "description": "Late set with drummer Herlin Riley and friends.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://ticketing.jazz.org/21746/21752",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "7:30 PM",
-   "title": "Wild Rose",
-   "org": "New York Theatre Workshop",
-   "location": "New York Theatre Workshop, East 4th Street",
-   "description": "US premiere of a new country-music musical about Glasgow's Rose-Lynn chasing her Nashville dream.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "8:30 PM",
-   "title": "The Dead, 1904",
-   "org": "Irish Repertory Theatre",
-   "location": "The American Irish Historical Society",
-   "description": "Irish Rep production staged at the American Irish Historical Society.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "The Chou Speaks Back",
-   "org": "Asian American Arts Alliance (A4)",
-   "location": "Jeffrey and Paula Gural Theatre at the A.R.T./New York Theatres, 502 West 53rd Street",
-   "description": "A solo multidisciplinary play in which a comedian trained in Chinese Opera clown (Chou) meets Chaplin, Lucille Ball, Tati and Joan Rivers in a surreal inner world.",
-   "discipline": "Theater",
-   "genre": "solo play / physical comedy",
-   "url": "https://www.aaartsalliance.org/events/the-chou-speaks-back",
-   "notes": "Run listed Nov 28-29; showtime not stated on page",
-   "free": false
-  },
-  {
    "date": "2026-11-30",
    "time": "5:00 PM",
-   "title": "Fat Cat Open House + Jam!",
+   "title": "Fat Cats Open House + Jam!",
    "org": "Belongó",
    "location": "Gallery at El Barrio Artspace PS109, 215 E 99th St, First Floor, New York, NY 10029",
-   "description": "Public open rehearsal with The Fat Cats, Belongó's youth Afro Latin jazz combo, which turns into an open jam session at 6 PM for student musicians.",
+   "description": "Public open rehearsal by The Fat Cats, Belongó's youth Afro Latin jazz combo, which turns into an open jam session where student musicians can join in.",
    "discipline": "Music",
    "genre": "Afro Latin jazz",
-   "url": "https://www.afrolatinjazz.org/events/fat-cat-open-house-jam",
-   "notes": "Open rehearsal followed by open jam session; page lists an end time of 7:00 PM",
+   "url": "https://www.afrolatinjazz.org/events/fat-cats-open-house-jam",
+   "notes": "Open rehearsal followed by open jam session at 6 PM; page also lists a 7:00 PM time",
    "free": true
   },
   {
@@ -5082,19 +2405,6 @@ window.EVENTS = {
   {
    "date": "2026-11-30",
    "time": "7:00 PM",
-   "title": "Steve Earle, Christina Baker Kline, and Jana Prikryl: Muldoon's Picnic",
-   "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "Steve Earle joins writers Christina Baker Kline, Jana Prikryl and Paul Muldoon for a night of music, poetry and stories.",
-   "discipline": "Multidisciplinary",
-   "genre": "music and poetry",
-   "url": "https://www.92ny.org/event/muldoon-s-picnic-november",
-   "notes": "Mixed music and literary evening",
-   "free": false
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:00 PM",
    "title": "Catbus Collective Anime Big Band",
    "org": "Asian American Arts Alliance (A4)",
    "location": "The Cutting Room",
@@ -5102,7 +2412,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "anime big band / jazz",
    "url": "https://www.aaartsalliance.org/events/catbus-collective-anime-big-band",
-   "notes": "$25 food/beverage minimum; listed 7-10 PM; address not given on page",
+   "notes": "$25 food/beverage minimum; listed 7-10 PM; address not given on page; from previous update",
    "free": false
   },
   {
@@ -5115,7 +2425,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "variety / Spanglish open mic",
    "url": "https://tickets.frigid.nyc/event/6897:710",
-   "notes": "This edition has pre-set performers, no open slots",
+   "notes": "This edition has pre-set performers, no open slots; from previous update",
    "free": false
   },
   {
@@ -5128,7 +2438,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://ticketing.jazz.org/21753/21754",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5154,7 +2464,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "monologue competition",
    "url": "https://www.eventbrite.com/e/back-by-popular-demand-new-federal-theatres-2nd-annual-monologue-slam-tickets-2004651959976?aff=oddtdtcreator",
-   "notes": "Performer submissions closed Nov 22",
+   "notes": "Performer submissions closed Nov 22; from previous update",
    "free": false
   },
   {
@@ -5167,7 +2477,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://signaturetheatre.org/checkout/?dest=tickets&inst=9201",
-   "notes": "Tickets purchased in advance include one drink; door tickets do not",
+   "notes": "Tickets purchased in advance include one drink; door tickets do not; from previous update",
    "free": false
   },
   {
@@ -5180,7 +2490,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -5193,7 +2503,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo documentary theater",
    "url": "https://thetanknyc.org/calendar-1/stumblingstones",
-   "notes": "Listed 7:00–8:30 PM",
+   "notes": "Listed 7:00–8:30 PM; from previous update",
    "free": false
   },
   {
@@ -5206,7 +2516,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/jenufa/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5219,7 +2529,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.juilliard.edu/event/190151/composition-concert",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5232,7 +2542,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "new music",
    "url": "https://newmusicusa.org/events/music-mondays-presents-ruckus-keir-gogwilt-violin-and-fiona-gillespie-vocals/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5245,7 +2555,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "musical theater songwriters concert",
    "url": "https://www.lct.org/shows/benj-pasek-and-justin-paul/",
-   "notes": "One night only; includes some discussion",
+   "notes": "One night only; includes some discussion; from previous update",
    "free": false
   },
   {
@@ -5258,7 +2568,20 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://ticketing.jazz.org/21753/21755",
-   "notes": "",
+   "notes": "from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "title": "The Curious Incident of the Dog in the Night-Time",
+   "org": "A.R.T./New York",
+   "location": "A.R.T./New York Theatres",
+   "description": "EPIC Players stage Simon Stephens' adaptation of Mark Haddon's novel about a 15-year-old investigating a neighbor's dog's death.",
+   "discipline": "Theater",
+   "genre": "play",
+   "url": "https://art-newyork.org/events/curious-incident-epic/",
+   "notes": "Run continues through Dec 6, 2026; individual showtimes not stated on page. Listed as next occurrence in window. Rental venue; presented by EPIC Players.",
    "free": false
   },
   {
@@ -5271,7 +2594,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "poetry slam",
    "url": "https://www.nuyorican.org/slam",
-   "notes": "Page says every Monday with no start/end dates or time",
+   "notes": "Page says every Monday with no start/end dates or time; from previous update",
    "free": false
   },
   {
@@ -5284,7 +2607,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://vineyardtheatre.org/shows/theroadtojerusalem/",
-   "notes": "Start time not stated. Tickets for members from Oct 27, general public Oct 29.",
+   "notes": "Start time not stated. Tickets for members from Oct 27, general public Oct 29.; from previous update",
    "free": false
   },
   {
@@ -5297,7 +2620,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/153/la-breve-y-maravillosa-vida-de-oscar-wao",
-   "notes": "Weekday morning showtime; possibly a school matinee (not stated)",
+   "notes": "Weekday morning showtime; possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -5323,7 +2646,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.millertheatre.com/events/steven-beck-piano",
-   "notes": "Pop-Up Concert; doors 5:30 PM; onstage seating first-come, first-served; hour-long",
+   "notes": "Pop-Up Concert; doors 5:30 PM; onstage seating first-come, first-served; hour-long; from previous update",
    "free": true
   },
   {
@@ -5336,21 +2659,8 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/anton-kot-youngarts-at-pac-nyc/",
-   "notes": "RSVP offered; also Dec 9, 22, 29",
+   "notes": "RSVP offered; also Dec 9, 22, 29; from previous update",
    "free": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "7:00 PM",
-   "title": "Waiting for Lefty",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "Clifford Odets' 1935 drama of Depression-era taxi drivers, reimagined with original music and movement and staged like a union hall. Directed by Steven Pasquale.",
-   "discipline": "Theater",
-   "genre": "play with music",
-   "url": "https://www.classicstage.org/lefty/",
-   "notes": "Only dates listed as best availability are shown; Tickets from $59",
-   "free": false
   },
   {
    "date": "2026-12-01",
@@ -5362,7 +2672,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Opening night; listed as sold out",
+   "notes": "Opening night; listed as sold out; from previous update",
    "free": false
   },
   {
@@ -5375,7 +2685,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5388,7 +2698,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -5414,7 +2724,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged readings",
    "url": "https://www.eventbrite.com/e/new-federal-theatres-solo-performance-collective-readings-tickets-2004652784442?aff=oddtdtcreator",
-   "notes": "Page does not say which plays are read on which night",
+   "notes": "Page does not say which plays are read on which night; from previous update",
    "free": false
   },
   {
@@ -5427,7 +2737,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5440,7 +2750,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5453,7 +2763,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5466,7 +2776,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5479,7 +2789,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -5492,7 +2802,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -5501,24 +2811,11 @@ window.EVENTS = {
    "title": "Beethoven Piano Sonatas III",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Daniel and Joanna S. Rose Studio at CMS",
-   "description": "Piano recital in the Beethoven piano sonata cycle. Added as an extra date.",
+   "description": "Part of the Beethoven piano sonata cycle, performed in the Rose Studio. Added date.",
    "discipline": "Music",
    "genre": "classical",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iii",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iii",
    "notes": "New date added",
-   "free": false
-  },
-  {
-   "date": "2026-12-01",
-   "time": "7:30 PM",
-   "title": "Hannah Ishizaki, Chiori Miyagawa, and Mark Campbell: A Thousand Generations",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Presentation of a new one-act chamber opera based on the Japanese folk tale of the crane's gratitude, for three vocalists, chamber ensemble and electronics.",
-   "discipline": "Opera",
-   "genre": "new chamber opera",
-   "url": "https://www.nationalsawdust.org/event/hannah-ishizaki-chiori-miyagawa-and-mark-campbell-a-thousand-generations",
-   "notes": "Opera is described as being in the writing stage; exact format of the presentation not stated",
    "free": false
   },
   {
@@ -5544,7 +2841,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.taleaensemble.org/event-details/talea-synchronisms-ii",
-   "notes": "Tickets $20 general, $10 seniors, students write a price",
+   "notes": "Tickets $20 general, $10 seniors, students write a price; from previous update",
    "free": false
   },
   {
@@ -5557,7 +2854,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5570,7 +2867,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5583,7 +2880,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://roulette.org/event/amelia-heintzelman-how-dogs-play/",
-   "notes": "Tickets $25",
+   "notes": "Tickets $25; from previous update",
    "free": false
   },
   {
@@ -5596,7 +2893,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "musical theater concert",
    "url": "https://www.aaartsalliance.org/events/performing-filipina-a-new-musical-with-an-all-star-filipina-cast",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5609,7 +2906,33 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "open mic / variety",
    "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
+   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-01",
+   "time": "",
+   "title": "Weekly Live Jazz at The Pocket",
+   "org": "Belongó",
+   "location": "The Pocket, 130 W 46th St, New York, NY 10036",
+   "description": "Arturo O'Farrill & The Afro Latin Jazz Orchestra in a Tuesday residency at the new jazz club The Pocket.",
+   "discipline": "Music",
+   "genre": "Afro Latin jazz",
+   "url": "https://www.afrolatinjazz.org/events/weekly-live-jazz-at-the-pocket",
+   "notes": "Recurring every Tuesday since June 2, 2026 with no end date given, so only the next occurrence is listed. Start time not stated on page; see ticket link.",
+   "free": false
+  },
+  {
+   "date": "2026-12-01",
+   "time": "",
+   "title": "Hannah Ishizaki, Chiori Miyagawa, and Mark Campbell: A Thousand Generations",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Presentation of a new one-act chamber opera based on the Japanese folk tale of the crane's gratitude, for three vocalists, chamber ensemble and electronics.",
+   "discipline": "Opera",
+   "genre": "new chamber opera",
+   "url": "https://www.nationalsawdust.org/event/hannah-ishizaki-chiori-miyagawa-and-mark-campbell-a-thousand-generations",
+   "notes": "Opera is described as being in the writing stage; exact format of the presentation not stated.",
    "free": false
   },
   {
@@ -5622,7 +2945,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "forum theater / new play",
    "url": "https://pregonesprtt.org/doomscroll-2026-27/",
-   "notes": "Run is Dec 1–12, 2026; page gives no specific show days or times, so only the first date is listed. Free RSVP required; seating limited.",
+   "notes": "Run is Dec 1–12, 2026; page gives no specific show days or times, so only the first date is listed. Free RSVP required; seating limited.; from previous update",
    "free": true
   },
   {
@@ -5648,20 +2971,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "classic play",
    "url": "https://repertorio.nyc/show/684/la-casa-de-bernarda-alba",
-   "notes": "Weekday morning showtime; possibly a school matinee (not stated)",
-   "free": false
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2:00 PM",
-   "title": "Waiting for Lefty",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "Clifford Odets' 1935 drama of Depression-era taxi drivers, reimagined with original music and movement and staged like a union hall. Directed by Steven Pasquale.",
-   "discipline": "Theater",
-   "genre": "play with music",
-   "url": "https://www.classicstage.org/lefty/",
-   "notes": "Only dates listed as best availability are shown; Tickets from $59",
+   "notes": "Weekday morning showtime; possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -5674,7 +2984,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -5687,7 +2997,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5700,7 +3010,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5713,7 +3023,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -5726,7 +3036,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5739,7 +3049,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5752,7 +3062,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -5765,7 +3075,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/baba-israel-and-the-lift-up-2/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
@@ -5791,33 +3101,20 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/baba-israel-and-the-lift-up-2/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
    "date": "2026-12-02",
-   "time": "6:30 PM",
-   "title": "Ailey at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater opens its holiday season with an excerpt of Hymn and the world premiere of Power of Love.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-12226",
-   "notes": "Billed as Opening Night Gala / Premiere Night; ticketed",
-   "free": false
-  },
-  {
-   "date": "2026-12-02",
    "time": "7:00 PM",
-   "title": "Aruna Quartet: felt felt felt felt",
+   "title": "@CPR | Aruna Quartet: felt felt felt felt",
    "org": "Center for Performance Research",
-   "location": "CPR – Center for Performance Research",
-   "description": "An @CPR presentation by Aruna Quartet. The listing gives no further description.",
-   "discipline": "Music",
+   "location": "Center for Performance Research",
+   "description": "An evening presented at CPR by Aruna Quartet under the title \"felt felt felt felt\". The listing gives no further description.",
+   "discipline": "Other",
    "genre": "",
    "url": "https://www.cprnyc.org/events/aruna-quartet-felt",
-   "notes": "Only listing-page details available; price not stated; Ends 8:30 PM",
+   "notes": "Only date/time/title on the listing; no description or price stated; Listed end time 8:30 PM",
    "free": false
   },
   {
@@ -5826,24 +3123,11 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
-   "notes": "Preview performance (previews begin Dec 2)",
-   "free": false
-  },
-  {
-   "date": "2026-12-02",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "Preview performance",
    "free": false
   },
   {
@@ -5856,7 +3140,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -5869,7 +3153,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -5882,7 +3166,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5895,7 +3179,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5908,7 +3192,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5921,7 +3205,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5934,7 +3218,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5947,7 +3231,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5960,7 +3244,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading",
    "url": "https://www.symphonyspace.org/events/at-play-his-girl-friday",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -5973,7 +3257,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -5986,7 +3270,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/the-trap-music-orchestra-12-02",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -5999,7 +3283,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -6012,20 +3296,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "puppetry satire",
    "url": "https://thetanknyc.org/calendar-1/puppetsofwar",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
    "date": "2026-12-02",
    "time": "7:30 PM",
-   "title": "\"HUMAN\"",
+   "title": "“HUMAN”",
    "org": "Brooklyn Academy of Music",
    "location": "BAM Fisher, Fishman Space",
-   "description": "Puppetry-driven piece by Nehprii Amenii set at the ocean floor, following a young seahorse who seeks to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
+   "description": "Puppetry-driven Next Wave piece set at the bottom of the ocean, following a young seahorse who wants to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
    "discipline": "Theater",
-   "genre": "puppetry",
+   "genre": "puppetry theater",
    "url": "https://www.bam.org/theater/2026/human",
-   "notes": "Ages 6+; Next Wave 2026",
+   "notes": "Ages 6+; Free pre-show puppet-making drop-in for ticket holders is separate",
    "free": false
   },
   {
@@ -6034,9 +3318,9 @@ window.EVENTS = {
    "title": "Karim Sulayman, Tenor / Tom Poster, Piano",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "Tenor Karim Sulayman joins pianist Tom Poster for a vocal recital.",
+   "description": "Tenor Karim Sulayman and pianist Tom Poster in recital.",
    "discipline": "Music",
-   "genre": "vocal recital",
+   "genre": "classical vocal recital",
    "url": "https://www.carnegiehall.org/calendar/2026/12/02/karim-sulayman-tenor-tom-poster-piano-0730pm",
    "notes": "",
    "free": false
@@ -6047,10 +3331,10 @@ window.EVENTS = {
    "title": "Beethoven Piano Sonatas III",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Daniel and Joanna S. Rose Studio at CMS",
-   "description": "Piano recital in the Beethoven piano sonata cycle. Added as an extra date.",
+   "description": "Part of the Beethoven piano sonata cycle, performed in the Rose Studio. Added date.",
    "discipline": "Music",
    "genre": "classical",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iii",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iii",
    "notes": "New date added",
    "free": false
   },
@@ -6064,7 +3348,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6077,7 +3361,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "classical tragedy adaptation",
    "url": "https://tfana.org/events/elektra-2026-11-24-730-pm",
-   "notes": "Venue taken from a news post on the homepage",
+   "notes": "Venue taken from a news post on the homepage; from previous update",
    "free": false
   },
   {
@@ -6103,7 +3387,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6116,7 +3400,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -6129,7 +3413,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://roulette.org/event/amelia-heintzelman-how-dogs-play-2/",
-   "notes": "Tickets $25",
+   "notes": "Tickets $25; from previous update",
    "free": false
   },
   {
@@ -6142,7 +3426,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "orchestral",
    "url": "https://tickets.nyu.edu/nyusymphonyorchestra2026",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -6155,7 +3439,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / roots festival",
    "url": "https://www.viewcy.com/event/12th_annual_roots_n",
-   "notes": "Seating first come, first served; RSVP doesn't guarantee seats; Expanded from 4-day festival Wed-Sat starting Dec 2",
+   "notes": "Seating first come, first served; RSVP doesn't guarantee seats; Expanded from 4-day festival Wed-Sat starting Dec 2; from previous update",
    "free": true
   },
   {
@@ -6168,7 +3452,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/loosetooth",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -6181,7 +3465,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "open mic / poetry",
    "url": "https://www.nuyorican.org/openmics",
-   "notes": "First Wednesday of each month; tickets listed at $10; time not stated. Only next occurrence listed.",
+   "notes": "First Wednesday of each month; tickets listed at $10; time not stated. Only next occurrence listed.; from previous update",
    "free": false
   },
   {
@@ -6194,7 +3478,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.tdf.org/shows/23267/alvin-ailey-american-dance-theater/",
-   "notes": "also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; from previous update; also listed by New York City Center",
+   "notes": "also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; also listed by New York City Center; from previous update; also listed by New York City Center",
    "free": false,
    "also": [
     "New York City Center"
@@ -6236,7 +3520,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -6262,7 +3546,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Haitian roots / rasin, Vodou jazz",
    "url": "https://haiticulturalx.org/event/mizik-ayiti-residency-late-fall-series-bonga-sanba-kebyesou-danle/",
-   "notes": "Doors at 6 PM; 45-minute sets at 6:30 and a second set at 7:45; Ticketed (includes a complimentary beverage); limited capacity, RSVP recommended",
+   "notes": "Doors at 6 PM; 45-minute sets at 6:30 and a second set at 7:45; Ticketed (includes a complimentary beverage); limited capacity, RSVP recommended; from previous update",
    "free": false
   },
   {
@@ -6281,14 +3565,14 @@ window.EVENTS = {
   {
    "date": "2026-12-03",
    "time": "7:00 PM",
-   "title": "Waiting for Lefty",
+   "title": "Lefty",
    "org": "Classic Stage Company",
    "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "Clifford Odets' 1935 drama of Depression-era taxi drivers, reimagined with original music and movement and staged like a union hall. Directed by Steven Pasquale.",
+   "description": "Steven Pasquale's directing debut reimagines Clifford Odets' 1935 taxi-drivers' union play with original music and choreography, set in a union hall.",
    "discipline": "Theater",
    "genre": "play with music",
    "url": "https://www.classicstage.org/lefty/",
-   "notes": "Only dates listed as best availability are shown; Tickets from $59",
+   "notes": "Tickets from $59",
    "free": false
   },
   {
@@ -6297,7 +3581,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -6307,27 +3591,14 @@ window.EVENTS = {
   {
    "date": "2026-12-03",
    "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-12-03",
-   "time": "7:00 PM",
    "title": "Big City Folk Song Club",
    "org": "Irish Arts Center",
-   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue, New York, NY 10019",
-   "description": "Niall Connolly hosts his songwriter showcase; the December 3 lineup features Sean Kiely.",
+   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue",
+   "description": "Niall Connolly hosts his songwriter concert series for new songs; this night features Sean Kiely.",
    "discipline": "Music",
    "genre": "folk / singer-songwriter",
    "url": "https://irishartscenter.org/event/big-city-folk-song-club-fall-2026-spring-2027",
-   "notes": "Recurring concert series; featured artist Sean Kiely; Page lists 7:00pm-10:00pm",
+   "notes": "Recurring concert series; listed 7:00-10:00pm; Featured artist Sean Kiely",
    "free": true
   },
   {
@@ -6340,7 +3611,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6353,7 +3624,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out; calendar shows a Greenseats Night tag on this date",
+   "notes": "Listed as sold out; calendar shows a Greenseats Night tag on this date; from previous update",
    "free": false
   },
   {
@@ -6366,7 +3637,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6379,7 +3650,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://kupferbergcenter.org/event/sensations/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6388,11 +3659,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St Ann's Warehouse, 45 Water St, Brooklyn, NY 11201",
-   "description": "Caroline Guiela Nguyen's ensemble theater piece set in a restaurant, moving between 1990s France and 1950s Vietnam. It follows people rebuilding their lives across generations and continents.",
+   "description": "Caroline Guiela Nguyen's ensemble drama set in a restaurant spanning 1990s France and 1950s Vietnam, tracing migration, memory and rebuilding lives. US premiere.",
    "discipline": "Theater",
    "genre": "contemporary theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "Crossing The Line festival; US premiere; in French and Vietnamese with English surtitles; page has a 'Show All Times' toggle, only these three dates were visible",
+   "notes": "Crossing The Line festival; presented by St; Ann's Warehouse with National Theatre of Strasbourg; In French and Vietnamese with English surtitles; Page has a 'Show All Times' toggle, so further dates may exist; only the three shown are listed; Tickets start at $25",
    "free": false
   },
   {
@@ -6405,7 +3676,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6418,7 +3689,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -6431,7 +3702,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6444,7 +3715,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Afterwords panel discussion is marked for this date",
+   "notes": "Afterwords panel discussion is marked for this date; from previous update",
    "free": false
   },
   {
@@ -6457,7 +3728,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6470,7 +3741,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6483,7 +3754,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6496,7 +3767,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "contemporary performance",
    "url": "https://chocolatefactorytheater.org/findlay-sandsmark-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6509,7 +3780,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz",
    "url": "https://jazzgallery.org/calendar/rhbb-dec-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -6522,7 +3793,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/12/3/the-game",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -6535,7 +3806,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short play competition",
    "url": "https://thetanknyc.org/calendar-1/serialsdec",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -6543,8 +3814,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs during its annual December residence at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12326",
@@ -6554,14 +3825,14 @@ window.EVENTS = {
   {
    "date": "2026-12-03",
    "time": "7:30 PM",
-   "title": "\"HUMAN\"",
+   "title": "“HUMAN”",
    "org": "Brooklyn Academy of Music",
    "location": "BAM Fisher, Fishman Space",
-   "description": "Puppetry-driven piece by Nehprii Amenii set at the ocean floor, following a young seahorse who seeks to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
+   "description": "Puppetry-driven Next Wave piece set at the bottom of the ocean, following a young seahorse who wants to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
    "discipline": "Theater",
-   "genre": "puppetry",
+   "genre": "puppetry theater",
    "url": "https://www.bam.org/theater/2026/human",
-   "notes": "Ages 6+; Next Wave 2026",
+   "notes": "Ages 6+",
    "free": false
   },
   {
@@ -6574,7 +3845,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "early music / choral",
    "url": "https://www.millertheatre.com/events/tallis-scholars-hail-mary",
-   "notes": "Tickets starting at $55",
+   "notes": "Tickets starting at $55; from previous update",
    "free": false
   },
   {
@@ -6587,7 +3858,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://newyorklivearts.org/event/zvidance-presents-an-evening-of-two-works/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6613,7 +3884,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6626,7 +3897,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "",
    "url": "https://thewildproject.org/performances/soundstage-december-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6635,9 +3906,9 @@ window.EVENTS = {
    "title": "Renée Fleming with Béla Fleck: The Fiddle and the Drum",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "Soprano Renée Fleming and banjoist Béla Fleck perform together in a program titled The Fiddle and the Drum.",
+   "description": "Soprano Renée Fleming joins banjo master Béla Fleck for a program titled The Fiddle and the Drum.",
    "discipline": "Music",
-   "genre": "classical / crossover",
+   "genre": "classical/crossover",
    "url": "https://www.carnegiehall.org/calendar/2026/12/03/renee-fleming-with-bela-fleck-0800pm",
    "notes": "",
    "free": false
@@ -6652,7 +3923,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "devised theater / bouffon",
    "url": "https://events.humanitix.com/the-8th",
-   "notes": "Part of New Works Festival; ends 9pm",
+   "notes": "Part of New Works Festival; ends 9pm; from previous update",
    "free": false
   },
   {
@@ -6665,7 +3936,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "experimental / improvised",
    "url": "https://roulette.org/event/hemingway-andonovska-howard-motl-wallace-neuburg/",
-   "notes": "Tickets $20",
+   "notes": "Tickets $20; from previous update",
    "free": false
   },
   {
@@ -6678,7 +3949,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Broadway orchestra",
    "url": "https://tickets.nyu.edu/nyubroadway2026",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -6691,7 +3962,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance-theater",
    "url": "https://www.triskelionarts.org/fall-2026-performances/split-bill-49",
-   "notes": "Doors 7:30 PM; general admission; tickets required",
+   "notes": "Doors 7:30 PM; general admission; tickets required; from previous update",
    "free": false
   },
   {
@@ -6704,7 +3975,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / roots festival",
    "url": "https://www.viewcy.com/event/12th_annual_roots_n",
-   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2",
+   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2; from previous update",
    "free": true
   },
   {
@@ -6717,7 +3988,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -6730,7 +4001,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "shadow puppetry",
    "url": "https://lamama.org/husks-from-iran/",
-   "notes": "Puppet Festival 2026; run Dec 3-6; individual showtimes not stated",
+   "notes": "Puppet Festival 2026; run Dec 3-6; individual showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -6743,33 +4014,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "object theatre",
    "url": "https://lamama.org/en-mer-avec-louise-bourgeois/",
-   "notes": "Puppet Festival 2026; run Dec 3-6; individual showtimes not stated",
-   "free": false
-  },
-  {
-   "date": "2026-12-04",
-   "time": "12:00 PM",
-   "title": "40 Years - Young at Heart",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "Senior theater troupe STAR presents a revue of six short comic and dramatic scenes, each followed by a related song from the STAR Singers.",
-   "discipline": "Theater",
-   "genre": "senior theater revue",
-   "url": "https://www.flushingtownhall.org/show-details/senior-theater-acting-repertory-star-presents-40-years-young-at-heart",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-04",
-   "time": "1:00 PM",
-   "title": "Raising Our Voices",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "A Queens-wide celebration exploring how dance and poetry connect communities, words and movement.",
-   "discipline": "Multidisciplinary",
-   "genre": "dance and poetry",
-   "url": "https://www.flushingtownhall.org/show-details/raising-our-voices-building-bridges-through-words-movement",
-   "notes": "",
+   "notes": "Puppet Festival 2026; run Dec 3-6; individual showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -6795,7 +4040,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -6816,12 +4061,12 @@ window.EVENTS = {
    "time": "6:00 PM",
    "title": "Traditional Irish Sessions in the Café: Slow Session",
    "org": "Irish Arts Center",
-   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue, New York, NY 10019",
-   "description": "Beginner-friendly traditional Irish music session for musicians building their repertoire; audience members can join any time.",
+   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue",
+   "description": "Beginner-friendly session of traditional Irish music for developing players; audience members can join any time.",
    "discipline": "Music",
    "genre": "traditional Irish",
    "url": "https://irishartscenter.org/event/traditional-irish-sessions-fall-2026-spring-2027",
-   "notes": "Slow session, 6pm-7:30pm; community music session",
+   "notes": "Slow session, 6:00-7:30pm; music session open to public",
    "free": true
   },
   {
@@ -6834,16 +4079,16 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.92ny.org/event/doug-varone-and-dancers",
-   "notes": "40th Anniversary Celebration",
+   "notes": "Sold out; wait list available",
    "free": false
   },
   {
    "date": "2026-12-04",
    "time": "7:00 PM",
-   "title": "OPEN STAGE | Fall Movement: Starla Edwards, Angel Glasby & Thalia Sablon, Sierra Hendrix, jolie PADILLA, and Lu Yim",
+   "title": "OPEN STAGE | Fall Movement: Starla Edwards, Sierra Hendrix, jolie PADILLA, and Lu Yim",
    "org": "Center for Performance Research",
    "location": "CPR – Center for Performance Research, 361 Manhattan Avenue, Brooklyn, NY 11211",
-   "description": "A shared program of five short new works in dance, performance and time-based art, selected through an open call. It includes an excerpt from the play Dirty.",
+   "description": "A shared program of new short works in dance and performance by four artists selected through an open call: Edwards, Hendrix, PADILLA and Yim.",
    "discipline": "Dance",
    "genre": "contemporary dance / performance",
    "url": "https://www.cprnyc.org/events/fallmovement-2026-dec-4",
@@ -6856,7 +4101,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -6866,28 +4111,15 @@ window.EVENTS = {
   {
    "date": "2026-12-04",
    "time": "7:00 PM",
-   "title": "Studio Works: WE ARE DOING GREAT – A duet by Antonin Rioche",
+   "title": "Studio Works: WE ARE DOING GREAT",
    "org": "Gibney Dance",
    "location": "Gibney: Agnes Varis Performing Arts Center, 280 Broadway (entrance at 53A Chambers Street), New York, NY 10007",
-   "description": "A cinematic dance-theater duet by Antonin Rioche about the last moment of a relationship before goodbye. About 55 minutes, with a reception afterward.",
+   "description": "A 55-minute duet by Antonin Rioche blending dance and theater, about the last moment of a relationship before goodbye. Reception follows.",
    "discipline": "Dance",
    "genre": "contemporary dance-theater",
    "url": "https://gibneydance.org/event/studio-works-we-are-doing-great/",
    "notes": "RSVP required; space limited; reception to follow",
    "free": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
   },
   {
    "date": "2026-12-04",
@@ -6899,7 +4131,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -6912,7 +4144,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -6925,7 +4157,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6938,11 +4170,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://kupferbergcenter.org/event/nutcracker/",
-   "notes": "also listed by New York Theatre Ballet",
-   "free": false,
-   "also": [
-    "New York Theatre Ballet"
-   ]
+   "notes": "also listed by New York Theatre Ballet; from previous update",
+   "free": false
   },
   {
    "date": "2026-12-04",
@@ -6954,7 +4183,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://kupferbergcenter.org/event/sensations/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6963,11 +4192,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St Ann's Warehouse, 45 Water St, Brooklyn, NY 11201",
-   "description": "Caroline Guiela Nguyen's ensemble theater piece set in a restaurant, moving between 1990s France and 1950s Vietnam. It follows people rebuilding their lives across generations and continents.",
+   "description": "Caroline Guiela Nguyen's ensemble drama set in a restaurant spanning 1990s France and 1950s Vietnam, tracing migration, memory and rebuilding lives. US premiere.",
    "discipline": "Theater",
    "genre": "contemporary theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "Crossing The Line festival; US premiere; in French and Vietnamese with English surtitles; page has a 'Show All Times' toggle, only these three dates were visible",
+   "notes": "Crossing The Line festival; presented by St; Ann's Warehouse with National Theatre of Strasbourg; In French and Vietnamese with English surtitles; Page has a 'Show All Times' toggle, so further dates may exist; only the three shown are listed; Tickets start at $25",
    "free": false
   },
   {
@@ -6980,7 +4209,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -6993,7 +4222,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -7006,7 +4235,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -7019,7 +4248,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "new music / string quartet",
    "url": "https://newmusicusa.org/events/composers-concordance-presents-string-quartet-2/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7032,7 +4261,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7045,7 +4274,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/allison-strong/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
@@ -7058,7 +4287,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "variety showcase / party",
    "url": "https://performancespacenewyork.org/shows/holiday-party-art-workers/",
-   "notes": "Ticketed; organized by Technical Director Andy Sowers",
+   "notes": "Ticketed; organized by Technical Director Andy Sowers; from previous update",
    "free": false
   },
   {
@@ -7071,7 +4300,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7084,7 +4313,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7097,7 +4326,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7110,7 +4339,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English; Mini singing class with Pablo Zinger follows this performance",
+   "notes": "Songs in Spanish, narration in English; Mini singing class with Pablo Zinger follows this performance; from previous update",
    "free": false
   },
   {
@@ -7136,7 +4365,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "contemporary performance",
    "url": "https://chocolatefactorytheater.org/findlay-sandsmark-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7162,7 +4391,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/simon-moullier-dec-4",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -7175,7 +4404,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/loosetooth",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -7183,25 +4412,25 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Hymn and Power of Love.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs during its annual December residence at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12426",
-   "notes": "Premiere Night; All New Works program",
+   "notes": "Tagged Premiere Night, All New Works",
    "free": false
   },
   {
    "date": "2026-12-04",
    "time": "7:30 PM",
-   "title": "\"HUMAN\"",
+   "title": "“HUMAN”",
    "org": "Brooklyn Academy of Music",
    "location": "BAM Fisher, Fishman Space",
-   "description": "Puppetry-driven piece by Nehprii Amenii set at the ocean floor, following a young seahorse who seeks to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
+   "description": "Puppetry-driven Next Wave piece set at the bottom of the ocean, following a young seahorse who wants to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
    "discipline": "Theater",
-   "genre": "puppetry",
+   "genre": "puppetry theater",
    "url": "https://www.bam.org/theater/2026/human",
-   "notes": "Ages 6+; Next Wave 2026",
+   "notes": "Ages 6+",
    "free": false
   },
   {
@@ -7209,10 +4438,10 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Minor Music at the End of the World",
    "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa, directed by Sarah Benson.",
-   "discipline": "Theater",
-   "genre": "multidisciplinary performance",
+   "location": "BAM Strong, Harvey Theater",
+   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, directed by Sarah Benson, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa.",
+   "discipline": "Multidisciplinary",
+   "genre": "multidisciplinary theater",
    "url": "https://www.bam.org/theater/2026/minor-music",
    "notes": "Next Wave 2026",
    "free": false
@@ -7227,7 +4456,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://newmusicusa.org/events/from-the-sea-to-the-stars-sounds-of-the-world/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7240,7 +4469,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://newyorklivearts.org/event/zvidance-presents-an-evening-of-two-works/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7253,7 +4482,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7266,7 +4495,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -7279,7 +4508,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "devised theater / bouffon",
    "url": "https://events.humanitix.com/the-8th",
-   "notes": "Part of New Works Festival; ends 9pm",
+   "notes": "Part of New Works Festival; ends 9pm; from previous update",
    "free": false
   },
   {
@@ -7292,7 +4521,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.culturelablic.org/sunset-jazz",
-   "notes": "Held every Friday at 8pm",
+   "notes": "Held every Friday at 8pm; from previous update",
    "free": true
   },
   {
@@ -7300,12 +4529,12 @@ window.EVENTS = {
    "time": "8:00 PM",
    "title": "Traditional Irish Sessions in the Café: Traditional Session",
    "org": "Irish Arts Center",
-   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue, New York, NY 10019",
-   "description": "Session for practiced musicians playing traditional Irish music together; audience welcome.",
+   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue",
+   "description": "Session for practiced musicians playing traditional Irish music together; audience can join at any time.",
    "discipline": "Music",
    "genre": "traditional Irish",
    "url": "https://irishartscenter.org/event/traditional-irish-sessions-fall-2026-spring-2027",
-   "notes": "Traditional session, 8pm-11pm; community music session",
+   "notes": "Traditional session, 8:00-11:00pm; music session open to public",
    "free": true
   },
   {
@@ -7318,7 +4547,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / roots festival",
    "url": "https://www.viewcy.com/event/12th_annual_roots_n",
-   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2",
+   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2; from previous update",
    "free": true
   },
   {
@@ -7331,7 +4560,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7344,7 +4573,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "DJ set",
    "url": "https://pacnyc.org/whats-on/dj-cory-giles/",
-   "notes": "",
+   "notes": "from previous update",
    "free": true
   },
   {
@@ -7357,7 +4586,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary percussion",
    "url": "https://www.armoryonpark.org/season-events/2026-season/recital-series/steven-schick-tyshawn-sorey/",
-   "notes": "Recital Series; world premiere; page lists Dec 4-5",
+   "notes": "Recital Series; world premiere; page lists Dec 4-5; from previous update",
    "free": false
   },
   {
@@ -7370,7 +4599,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://roulette.org/event/matthew-shipp-william-parker-duo-a-whole-system-of/",
-   "notes": "Tickets $25",
+   "notes": "Tickets $25; from previous update",
    "free": false
   },
   {
@@ -7383,7 +4612,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance-theater",
    "url": "https://www.triskelionarts.org/fall-2026-performances/split-bill-49",
-   "notes": "Doors 7:30 PM; general admission; tickets required",
+   "notes": "Doors 7:30 PM; general admission; tickets required; from previous update",
    "free": false
   },
   {
@@ -7396,7 +4625,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/simon-moullier-dec-4",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -7409,7 +4638,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -7422,7 +4651,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short play competition",
    "url": "https://thetanknyc.org/calendar-1/serialsdec",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -7435,7 +4664,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "Caribbean Christmas concert and parade",
    "url": "https://www.braataproductions.org/upcoming-events/christmas-grand-market-2026-queens",
-   "notes": "Ticketed; start time not stated on page.",
+   "notes": "Ticketed; start time not stated on page.; from previous update",
    "free": false
   },
   {
@@ -7448,7 +4677,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new theater",
    "url": "https://lamama.org/to-the-playground/",
-   "notes": "Run Dec 4-20, 2026; individual showtimes not stated",
+   "notes": "Run Dec 4-20, 2026; individual showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -7461,7 +4690,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://pregonesprtt.org/maybe-next-time-2026-27/",
-   "notes": "Run is Dec 4–20, 2026; page gives no specific show days or times, so only the first date is listed. Tickets start at $35.",
+   "notes": "Run is Dec 4–20, 2026; page gives no specific show days or times, so only the first date is listed. Tickets start at $35.; from previous update",
    "free": false
   },
   {
@@ -7474,24 +4703,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "dance",
    "url": "https://www.queenstheatre.org/events/clara-s-dream-mini-show-f8sq",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
-  },
-  {
-   "date": "2026-12-05",
-   "time": "12:00 PM",
-   "title": "2026 Native American Market & Social",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "Afternoon community gathering around Native American traditions with artwork, dancing, drumming, singing and stories, plus guest singer Josie Tourrant.",
-   "discipline": "Multidisciplinary",
-   "genre": "Native American music and dance",
-   "url": "https://www.flushingtownhall.org/show-details/2026-native-american-market-social",
-   "notes": "RSVP link offered; price not stated; Includes a market/social component; also listed by Braata Productions",
-   "free": false,
-   "also": [
-    "Braata Productions"
-   ]
   },
   {
    "date": "2026-12-05",
@@ -7503,7 +4716,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -7529,7 +4742,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7542,11 +4755,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-05",
@@ -7558,7 +4768,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "dance",
    "url": "https://www.queenstheatre.org/events/clara-s-dream-zwy4",
-   "notes": "Visiting presenter; Listed as Dec 5-6",
+   "notes": "Visiting presenter; Listed as Dec 5-6; from previous update",
    "free": false
   },
   {
@@ -7566,8 +4776,8 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Family matinee with Hymn, A Song For You and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee in its City Center residence.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12526-mat",
@@ -7577,14 +4787,14 @@ window.EVENTS = {
   {
    "date": "2026-12-05",
    "time": "2:00 PM",
-   "title": "\"HUMAN\"",
+   "title": "“HUMAN”",
    "org": "Brooklyn Academy of Music",
    "location": "BAM Fisher, Fishman Space",
-   "description": "Puppetry-driven piece by Nehprii Amenii set at the ocean floor, following a young seahorse who seeks to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
+   "description": "Puppetry-driven Next Wave piece set at the bottom of the ocean, following a young seahorse who wants to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
    "discipline": "Theater",
-   "genre": "puppetry",
+   "genre": "puppetry theater",
    "url": "https://www.bam.org/theater/2026/human",
-   "notes": "Ages 6+; Next Wave 2026",
+   "notes": "Ages 6+",
    "free": false
   },
   {
@@ -7593,11 +4803,24 @@ window.EVENTS = {
    "title": "Meet the Music! Inspector Pulse in a Good Mode",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Alice Tully Hall",
-   "description": "Family concert for ages 7 and up in the Meet the Music! series.",
+   "description": "Family concert in the Meet the Music! series for ages 7 and up.",
    "discipline": "Family/Education",
-   "genre": "family classical",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/family-programs/26-27/inspector-pulse-in-a-good-mode",
+   "genre": "family concert",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/family-programs/26-27/inspector-pulse-in-a-good-mode",
    "notes": "For ages 7+",
+   "free": false
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2:00 PM",
+   "title": "Lefty",
+   "org": "Classic Stage Company",
+   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
+   "description": "Steven Pasquale's directing debut reimagines Clifford Odets' 1935 taxi-drivers' union play with original music and choreography, set in a union hall.",
+   "discipline": "Theater",
+   "genre": "play with music",
+   "url": "https://www.classicstage.org/lefty/",
+   "notes": "Tickets from $59",
    "free": false
   },
   {
@@ -7610,7 +4833,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -7623,7 +4846,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7636,7 +4859,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -7649,7 +4872,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7662,7 +4885,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://newyorklivearts.org/event/zvidance-presents-an-evening-of-two-works/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7675,7 +4898,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7688,7 +4911,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7701,7 +4924,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7714,7 +4937,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7727,7 +4950,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code",
+   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code; from previous update",
    "free": false
   },
   {
@@ -7753,7 +4976,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7766,11 +4989,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-05",
@@ -7782,7 +5002,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -7808,7 +5028,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -7821,7 +5041,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/ontime",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -7834,23 +5054,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
    "free": false
   },
   {
@@ -7863,7 +5067,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "dance",
    "url": "https://www.queenstheatre.org/events/clara-s-dream-zwy4",
-   "notes": "Visiting presenter; Listed as Dec 5-6",
+   "notes": "Visiting presenter; Listed as Dec 5-6; from previous update",
    "free": false
   },
   {
@@ -7876,7 +5080,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "holiday / light classical brass",
    "url": "https://harlemchamberplayers.org/event/holiday-on-the-hudson-2026",
-   "notes": "Runs 4:30-6:00 PM; tree lighting at 5:30 PM; Seating limited, first-come first-served; Rain date Sunday, December 6; No restrooms on premises",
+   "notes": "Runs 4:30-6:00 PM; tree lighting at 5:30 PM; Seating limited, first-come first-served; Rain date Sunday, December 6; No restrooms on premises; from previous update",
    "free": true
   },
   {
@@ -7889,7 +5093,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -7902,7 +5106,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -7928,7 +5132,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://newmusicusa.org/events/triple-charm-live/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -7941,16 +5145,16 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.92ny.org/event/doug-varone-and-dancers",
-   "notes": "40th Anniversary Celebration",
+   "notes": "",
    "free": false
   },
   {
    "date": "2026-12-05",
    "time": "7:00 PM",
-   "title": "OPEN STAGE | Fall Movement: Starla Edwards, Angel Glasby & Thalia Sablon, Sierra Hendrix, jolie PADILLA, and Lu Yim",
+   "title": "OPEN STAGE | Fall Movement: Starla Edwards, Sierra Hendrix, jolie PADILLA, and Lu Yim",
    "org": "Center for Performance Research",
    "location": "CPR – Center for Performance Research, 361 Manhattan Avenue, Brooklyn, NY 11211",
-   "description": "A shared program of five short new works in dance, performance and time-based art, selected through an open call. It includes an excerpt from the play Dirty.",
+   "description": "A shared program of new short works in dance and performance by four artists selected through an open call: Edwards, Hendrix, PADILLA and Yim.",
    "discipline": "Dance",
    "genre": "contemporary dance / performance",
    "url": "https://www.cprnyc.org/events/fallmovement-2026-dec-5",
@@ -7963,24 +5167,24 @@ window.EVENTS = {
    "title": "Jake Shulman-Ment, Alicia Svigals & Pete Rushefsky - Hanukkah Concert & Party",
    "org": "Center for Traditional Music and Dance",
    "location": "Old Broadway Synagogue",
-   "description": "Hanukkah klezmer concert and party with violinist Jake Shulman-Ment, Alicia Svigals and Pete Rushefsky, presented with the Sholem Aleichem Cultural Center.",
+   "description": "Hanukkah klezmer concert and party with violinists Jake Shulman-Ment and Alicia Svigals and tsimbl player Pete Rushefsky, part of the Yiddish New York series.",
    "discipline": "Music",
    "genre": "klezmer",
    "url": "https://ctmd.org/events/6491/",
-   "notes": "Part of Yiddish New York; Listed time 7:00-9:00 pm",
+   "notes": "Listed as 7:00-9:00 pm; price not stated",
    "free": false
   },
   {
    "date": "2026-12-05",
    "time": "7:00 PM",
-   "title": "Waiting for Lefty",
+   "title": "Lefty",
    "org": "Classic Stage Company",
    "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "Clifford Odets' 1935 drama of Depression-era taxi drivers, reimagined with original music and movement and staged like a union hall. Directed by Steven Pasquale.",
+   "description": "Steven Pasquale's directing debut reimagines Clifford Odets' 1935 taxi-drivers' union play with original music and choreography, set in a union hall.",
    "discipline": "Theater",
    "genre": "play with music",
    "url": "https://www.classicstage.org/lefty/",
-   "notes": "Only dates listed as best availability are shown; Tickets from $59",
+   "notes": "Tickets from $59",
    "free": false
   },
   {
@@ -7989,24 +5193,11 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "Preview performance",
-   "free": false
-  },
-  {
-   "date": "2026-12-05",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -8019,7 +5210,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -8032,7 +5223,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://kupferbergcenter.org/event/sensations/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8041,11 +5232,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St Ann's Warehouse, 45 Water St, Brooklyn, NY 11201",
-   "description": "Caroline Guiela Nguyen's ensemble theater piece set in a restaurant, moving between 1990s France and 1950s Vietnam. It follows people rebuilding their lives across generations and continents.",
+   "description": "Caroline Guiela Nguyen's ensemble drama set in a restaurant spanning 1990s France and 1950s Vietnam, tracing migration, memory and rebuilding lives. US premiere.",
    "discipline": "Theater",
    "genre": "contemporary theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "Crossing The Line festival; US premiere; in French and Vietnamese with English surtitles; page has a 'Show All Times' toggle, only these three dates were visible",
+   "notes": "Crossing The Line festival; presented by St; Ann's Warehouse with National Theatre of Strasbourg; In French and Vietnamese with English surtitles; Page has a 'Show All Times' toggle, so further dates may exist; only the three shown are listed; Tickets start at $25",
    "free": false
   },
   {
@@ -8058,7 +5249,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "dance-theater duet",
    "url": "https://www.maboumines.org/production/ghostwalks/",
-   "notes": "Listed as a showing",
+   "notes": "Listed as a showing; from previous update",
    "free": true
   },
   {
@@ -8071,7 +5262,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "Followed by Latine Community Night talkback with Eduardo Machado",
+   "notes": "Followed by Latine Community Night talkback with Eduardo Machado; from previous update",
    "free": false
   },
   {
@@ -8084,7 +5275,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/1792/la-ternura",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8097,7 +5288,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8110,7 +5301,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8123,7 +5314,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "stand-up comedy",
    "url": "https://www.symphonyspace.org/events/gary-gulmans-all-i-want-for-hanukkah-is-christmas",
-   "notes": "Venue assumed from Symphony Space event listing; page lists no further details",
+   "notes": "Venue assumed from Symphony Space event listing; page lists no further details; from previous update",
    "free": false
   },
   {
@@ -8136,7 +5327,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code",
+   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code; from previous update",
    "free": false
   },
   {
@@ -8162,7 +5353,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "contemporary performance",
    "url": "https://chocolatefactorytheater.org/findlay-sandsmark-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8175,7 +5366,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/simon-moullier-dec-4",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -8188,7 +5379,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "puppetry satire",
    "url": "https://thetanknyc.org/calendar-1/puppetsofwar",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -8201,7 +5392,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/12/3/the-game",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -8209,8 +5400,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12526-eve",
@@ -8220,14 +5411,14 @@ window.EVENTS = {
   {
    "date": "2026-12-05",
    "time": "7:30 PM",
-   "title": "\"HUMAN\"",
+   "title": "“HUMAN”",
    "org": "Brooklyn Academy of Music",
    "location": "BAM Fisher, Fishman Space",
-   "description": "Puppetry-driven piece by Nehprii Amenii set at the ocean floor, following a young seahorse who seeks to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
+   "description": "Puppetry-driven Next Wave piece set at the bottom of the ocean, following a young seahorse who wants to bring humans back. Original music by Martha Redbone and Aaron Whitby.",
    "discipline": "Theater",
-   "genre": "puppetry",
+   "genre": "puppetry theater",
    "url": "https://www.bam.org/theater/2026/human",
-   "notes": "Ages 6+; Next Wave 2026",
+   "notes": "Ages 6+",
    "free": false
   },
   {
@@ -8235,10 +5426,10 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Minor Music at the End of the World",
    "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa, directed by Sarah Benson.",
-   "discipline": "Theater",
-   "genre": "multidisciplinary performance",
+   "location": "BAM Strong, Harvey Theater",
+   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, directed by Sarah Benson, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa.",
+   "discipline": "Multidisciplinary",
+   "genre": "multidisciplinary theater",
    "url": "https://www.bam.org/theater/2026/minor-music",
    "notes": "Next Wave 2026",
    "free": false
@@ -8249,11 +5440,11 @@ window.EVENTS = {
    "title": "Kou Records Presents: Eric Wubbels' Altarpiece H. af K. / Ben Greenberg",
    "org": "ISSUE Project Room",
    "location": "ISSUE Project Room, 22 Boerum Place, Brooklyn 11201",
-   "description": "New York premiere of Eric Wubbels' Altarpiece H. af K. for bassoon trio, performed by Dana Jessen, Ben Roidl-Ward and Katherine Young. Ben Greenberg opens.",
+   "description": "New York premiere of Wubbels' Altarpiece H. af K. for bassoon trio, played by Dana Jessen, Ben Roidl-Ward and Katherine Young. Ben Greenberg opens; Nate Wooley leads a conversation with Wubbels.",
    "discipline": "Music",
-   "genre": "experimental / new music",
+   "genre": "new music / experimental",
    "url": "https://issueprojectroom.org/event/kou-records-presents-eric-wubbels-altarpiece-h-af-k-ben-greenberg",
-   "notes": "New York premiere",
+   "notes": "Includes a conversation with the composer; price not stated on listing page",
    "free": false
   },
   {
@@ -8266,7 +5457,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.millertheatre.com/events/anthony-hervey-septet",
-   "notes": "Tickets starting at $25",
+   "notes": "Tickets starting at $25; from previous update",
    "free": false
   },
   {
@@ -8279,7 +5470,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://newyorklivearts.org/event/zvidance-presents-an-evening-of-two-works/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8305,7 +5496,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8318,7 +5509,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8331,7 +5522,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -8339,12 +5530,12 @@ window.EVENTS = {
    "time": "8:00 PM",
    "title": "A Night of Inspiration",
    "org": "American Composers Orchestra",
-   "location": "Stern Auditorium/Perelman Stage, Carnegie Hall, New York",
-   "description": "Ray Chew leads an evening of music, dance and spoken word with gospel and other artists, joined for the first time by the American Composers Orchestra. It includes a tribute to Richard Smallwood.",
+   "location": "Stern Auditorium/Perelman Stage, Carnegie Hall",
+   "description": "Ray Chew leads an evening of music, dance and spoken word with gospel and other artists, including a tribute to Richard Smallwood. The American Composers Orchestra joins for the first time.",
    "discipline": "Music",
-   "genre": "gospel / multi-genre",
+   "genre": "gospel / multi-tradition",
    "url": "https://www.americancomposers.org/performances-events/a-night-of-inspiration",
-   "notes": "Presented by Carnegie Hall; co-produced by Vivian Scott Chew; includes presentation of the Agape Award to Pastor Shirley Caesar; also listed by Carnegie Hall",
+   "notes": "Presented by Carnegie Hall; co-produced by Vivian Scott Chew; Featured artists include Regina Belle, Jekalyn Carr, Donald Lawrence and others; also listed by Carnegie Hall",
    "free": false,
    "also": [
     "Carnegie Hall"
@@ -8360,7 +5551,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "devised theater / bouffon",
    "url": "https://events.humanitix.com/the-8th",
-   "notes": "Part of New Works Festival; ends 9pm",
+   "notes": "Part of New Works Festival; ends 9pm; from previous update",
    "free": false
   },
   {
@@ -8373,7 +5564,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / roots festival",
    "url": "https://www.viewcy.com/event/12th_annual_roots_n",
-   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2",
+   "notes": "Seating first come, first served; Expanded from 4-day festival Wed-Sat starting Dec 2; from previous update",
    "free": true
   },
   {
@@ -8386,7 +5577,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8399,20 +5590,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
-   "free": false
-  },
-  {
-   "date": "2026-12-05",
-   "time": "8:00 PM",
-   "title": "Handel + Hendrix with Dither, R.B. Schlather, and Ruckus",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Electric guitar quartet Dither play new Hendrix-inspired commissions, followed by a chamber-scale staging of Handel's Deidamia by Ruckus, directed by R.B. Schlather.",
-   "discipline": "Opera",
-   "genre": "early music / experimental guitar",
-   "url": "https://www.nationalsawdust.org/event/handel-hendrix-with-dither-r-b-schlather-and-ruckus-12-5-26",
-   "notes": "",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -8425,7 +5603,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8438,7 +5616,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance-theater",
    "url": "https://www.triskelionarts.org/fall-2026-performances/split-bill-49",
-   "notes": "Doors 7:30 PM; general admission; tickets required",
+   "notes": "Doors 7:30 PM; general admission; tickets required; from previous update",
    "free": false
   },
   {
@@ -8451,7 +5629,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -8464,7 +5642,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/simon-moullier-dec-4",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -8477,7 +5655,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -8490,7 +5668,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short play competition",
    "url": "https://thetanknyc.org/calendar-1/serialsdec",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-05",
+   "time": "",
+   "title": "2026 Native American Market & Social",
+   "org": "Flushing Town Hall",
+   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
+   "description": "Afternoon community gathering around Native American traditions with artwork, dancing, drumming, singing and shared stories, featuring guest singer Josie Tourrant.",
+   "discipline": "Multidisciplinary",
+   "genre": "Native American music and dance",
+   "url": "https://www.flushingtownhall.org/show-details/2026-native-american-market-social",
+   "notes": "RSVP link provided; price not stated. Start time not stated on listing page.",
    "free": false
   },
   {
@@ -8509,6 +5700,19 @@ window.EVENTS = {
   {
    "date": "2026-12-05",
    "time": "",
+   "title": "Handel + Hendrix with Dither, R.B. Schlather, and Ruckus",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Electric guitar quartet Dither play new Hendrix-inspired commissions, followed by a chamber-scale staging of Handel's Deidamia by Ruckus, directed by R.B. Schlather.",
+   "discipline": "Opera",
+   "genre": "early music / experimental guitar",
+   "url": "https://www.nationalsawdust.org/event/handel-hendrix-with-dither-r-b-schlather-and-ruckus-12-5-26",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2026-12-05",
+   "time": "",
    "title": "Steven Schick & Tyshawn Sorey",
    "org": "Park Avenue Armory",
    "location": "Park Avenue Armory, Veterans Room",
@@ -8516,7 +5720,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary percussion",
    "url": "https://www.armoryonpark.org/season-events/2026-season/recital-series/steven-schick-tyshawn-sorey/",
-   "notes": "Recital Series; world premiere; tickets $85 including fees. Start time not stated; page lists Dec 4-5.",
+   "notes": "Recital Series; world premiere; tickets $85 including fees. Start time not stated; page lists Dec 4-5.; from previous update",
    "free": false
   },
   {
@@ -8542,7 +5746,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "dance",
    "url": "https://www.queenstheatre.org/events/clara-s-dream-mini-show-f8sq",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8550,12 +5754,12 @@ window.EVENTS = {
    "time": "10:30 AM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -8568,11 +5772,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-06",
@@ -8584,7 +5785,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -8597,7 +5798,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Mexican folkloric dance",
    "url": "https://31175.danceticketing.com/r/4692/62834",
-   "notes": "Calendar lists it as 'Calpulli Community Year-End Recital', 1:00-3:00 PM; Tickets via ticketing link",
+   "notes": "Calendar lists it as 'Calpulli Community Year-End Recital', 1:00-3:00 PM; Tickets via ticketing link; from previous update",
    "free": false
   },
   {
@@ -8610,11 +5811,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-06",
@@ -8626,7 +5824,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8639,7 +5837,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "dance",
    "url": "https://www.queenstheatre.org/events/clara-s-dream-zwy4",
-   "notes": "Visiting presenter; Listed as Dec 5-6",
+   "notes": "Visiting presenter; Listed as Dec 5-6; from previous update",
    "free": false
   },
   {
@@ -8647,12 +5845,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Richard Goode, piano",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
+   "location": "92NY, Lexington Avenue at 92nd St",
    "description": "Pianist Richard Goode performs works by Mozart, Brahms and Schumann.",
    "discipline": "Music",
-   "genre": "classical piano recital",
+   "genre": "classical piano",
    "url": "https://www.92ny.org/event/richard-goode",
-   "notes": "Also streamed",
+   "notes": "Also streamed at 2 PM ET",
    "free": false
   },
   {
@@ -8660,8 +5858,8 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12626-mat",
@@ -8676,9 +5874,22 @@ window.EVENTS = {
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
    "description": "Orchestral concert by the Chamber Orchestra of Europe.",
    "discipline": "Music",
-   "genre": "orchestral",
+   "genre": "classical orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/06/chamber-orchestra-of-europe-0200pm",
    "notes": "",
+   "free": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "2:00 PM",
+   "title": "Lefty",
+   "org": "Classic Stage Company",
+   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
+   "description": "Steven Pasquale's directing debut reimagines Clifford Odets' 1935 taxi-drivers' union play with original music and choreography, set in a union hall.",
+   "discipline": "Theater",
+   "genre": "play with music",
+   "url": "https://www.classicstage.org/lefty/",
+   "notes": "Tickets from $59",
    "free": false
   },
   {
@@ -8687,11 +5898,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -8704,7 +5915,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8717,7 +5928,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "Latine Community Performance with talkback in collaboration with LatinX Playwrights Circle",
+   "notes": "Latine Community Performance with talkback in collaboration with LatinX Playwrights Circle; from previous update",
    "free": false
   },
   {
@@ -8730,7 +5941,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8743,7 +5954,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://2st.com/shows/the-visitors",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8756,7 +5967,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English",
+   "notes": "Songs in Spanish, narration in English; from previous update",
    "free": false
   },
   {
@@ -8769,7 +5980,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "swing / holiday",
    "url": "https://www.joyce.org/performances/a-very-sw-ng-out-holiday-mqyx",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8782,11 +5993,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-06",
@@ -8798,7 +6006,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "holiday jazz",
    "url": "https://www.viewcy.com/event/a_charlie_brown_chris_4",
-   "notes": "Family-friendly afternoon show; doors 2:00 PM",
+   "notes": "Family-friendly afternoon show; doors 2:00 PM; from previous update",
    "free": false
   },
   {
@@ -8806,12 +6014,12 @@ window.EVENTS = {
    "time": "3:00 PM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -8819,10 +6027,10 @@ window.EVENTS = {
    "time": "3:00 PM",
    "title": "Minor Music at the End of the World",
    "org": "Brooklyn Academy of Music",
-   "location": "BAM Harvey Theater (BAM Strong)",
-   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa, directed by Sarah Benson.",
-   "discipline": "Theater",
-   "genre": "multidisciplinary performance",
+   "location": "BAM Strong, Harvey Theater",
+   "description": "Multidisciplinary performance in three movements based on Saidiya Hartman's writing, directed by Sarah Benson, with André Holland, Okwui Okpokwasili and a film by Arthur Jafa.",
+   "discipline": "Multidisciplinary",
+   "genre": "multidisciplinary theater",
    "url": "https://www.bam.org/theater/2026/minor-music",
    "notes": "Next Wave 2026",
    "free": false
@@ -8833,11 +6041,11 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
-   "notes": "Opening night is listed as December 6th",
+   "notes": "Opening night per the company page",
    "free": false
   },
   {
@@ -8850,7 +6058,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -8863,7 +6071,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-hairy-ape",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8876,7 +6084,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://kupferbergcenter.org/event/sensations/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8889,7 +6097,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8902,7 +6110,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -8915,7 +6123,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -8941,7 +6149,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/1792/la-ternura",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -8954,7 +6162,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -8967,20 +6175,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/loosetooth",
-   "notes": "first date listed only since individual days aren't stated",
-   "free": false
-  },
-  {
-   "date": "2026-12-06",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9002,10 +6197,10 @@ window.EVENTS = {
    "title": "Baroque Wind Concertos",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Alice Tully Hall",
-   "description": "Baroque Festival concert featuring concertos for wind instruments.",
+   "description": "Baroque Festival concert of concertos featuring wind instruments.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/baroque-wind-concertos",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/baroque-wind-concertos",
    "notes": "Baroque Festival",
    "free": false
   },
@@ -9019,7 +6214,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -9032,7 +6227,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -9045,7 +6240,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9071,7 +6266,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "holiday jazz",
    "url": "https://www.viewcy.com/event/a_charlie_brown_chris_5",
-   "notes": "Doors 6 PM; musicians TBD",
+   "notes": "Doors 6 PM; musicians TBD; from previous update",
    "free": false
   },
   {
@@ -9079,25 +6274,12 @@ window.EVENTS = {
    "time": "7:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Hymn, A Song For You and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12626-eve",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-06",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -9110,11 +6292,8 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Yiddish/Jewish concert",
    "url": "https://nytf.org/gala/",
-   "notes": "Part of the NYTF gala; the 5PM cocktail dinner reception is a fundraiser and not listed; Concert-only tickets are sold separately; also listed by Skirball Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Skirball Center for the Performing Arts"
-   ]
+   "notes": "Part of the NYTF gala; the 5PM cocktail dinner reception is a fundraiser and not listed; Concert-only tickets are sold separately; also listed by Skirball Center for the Performing Arts; from previous update",
+   "free": false
   },
   {
    "date": "2026-12-06",
@@ -9126,7 +6305,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/circ",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9139,7 +6318,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/ontime",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9152,20 +6331,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "puppetry",
    "url": "https://thewildproject.org/performances/wild-works-december-2026/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-06",
-   "time": "7:30 PM",
-   "title": "LPR Presents: S. Carey",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Concert by singer-songwriter and multi-instrumentalist S. Carey (Sean Carey of Bon Iver), drawing on his latest release Watercress.",
-   "discipline": "Music",
-   "genre": "indie / singer-songwriter",
-   "url": "https://www.nationalsawdust.org/event/lpr-presents-s-carey",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9178,7 +6344,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9191,7 +6357,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://thepeoplestheatre.org/events/new-horizons-play-reading-festival/",
-   "notes": "Advance ticket reservations required",
+   "notes": "Advance ticket reservations required; from previous update",
    "free": true
   },
   {
@@ -9204,7 +6370,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "devised theater / bouffon",
    "url": "https://events.humanitix.com/the-8th",
-   "notes": "Part of New Works Festival; ends 9pm",
+   "notes": "Part of New Works Festival; ends 9pm; from previous update",
    "free": false
   },
   {
@@ -9217,11 +6383,8 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://newmusicusa.org/events/laura-itandehui-3/",
-   "notes": "also listed by World Music Institute",
-   "free": false,
-   "also": [
-    "World Music Institute"
-   ]
+   "notes": "also listed by World Music Institute; from previous update",
+   "free": false
   },
   {
    "date": "2026-12-06",
@@ -9233,7 +6396,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://newmusicusa.org/events/soup-sound-presents-loometone-x-marin-griffith/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9246,20 +6409,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-06",
-   "time": "8:30 PM",
-   "title": "Nobody's Coming: Or what your friends without kids worry about at night",
-   "org": "The Clemente",
-   "location": "The Clemente Center, Flamboyán Theater, 107 Suffolk Street",
-   "description": "A stage work at the Clemente's Flamboyán Theater, listed as running Dec 4 to Dec 6. The page gives no further details.",
-   "discipline": "Theater",
-   "genre": "",
-   "url": "https://www.theclementecenter.org/calendar/nobodys-coming-or-what-your-friends-without-kids-worry-about-at-night",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9272,7 +6422,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "Caribbean Christmas concert and parade",
    "url": "https://www.braataproductions.org/upcoming-events/christmas-grand-market-2026-bronx",
-   "notes": "Ticketed; start time not stated on page.",
+   "notes": "Ticketed; start time not stated on page.; from previous update",
    "free": false
   },
   {
@@ -9285,7 +6435,20 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "family jazz",
    "url": "https://jazz.org/concert/webop-family-jazz-party-a-holiday-jazz-jam/",
-   "notes": "Family event; general admission; time not stated.",
+   "notes": "Family event; general admission; time not stated.; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "",
+   "title": "LPR Presents: S. Carey",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Concert by singer-songwriter and multi-instrumentalist S. Carey (Sean Carey of Bon Iver), drawing on his latest release Watercress.",
+   "discipline": "Music",
+   "genre": "indie / singer-songwriter",
+   "url": "https://www.nationalsawdust.org/event/lpr-presents-s-carey",
+   "notes": "",
    "free": false
   },
   {
@@ -9299,6 +6462,19 @@ window.EVENTS = {
    "genre": "jazz flamenco",
    "url": "https://ci.ovationtix.com/27335",
    "notes": "Time and venue not stated.",
+   "free": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "",
+   "title": "Nobody's Coming: Or what your friends without kids worry about at night",
+   "org": "The Clemente",
+   "location": "The Clemente Center, Flamboyán Theater, 107 Suffolk Street",
+   "description": "A stage work at the Clemente's Flamboyán Theater, listed as running Dec 4 to Dec 6. The page gives no further details.",
+   "discipline": "Theater",
+   "genre": "",
+   "url": "https://www.theclementecenter.org/calendar/nobodys-coming-or-what-your-friends-without-kids-worry-about-at-night",
+   "notes": "",
    "free": false
   },
   {
@@ -9324,7 +6500,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.lct.org/shows/blood-sisters/",
-   "notes": "One night only; RSVP required",
+   "notes": "One night only; RSVP required; from previous update",
    "free": true
   },
   {
@@ -9337,7 +6513,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "literary reading",
    "url": "https://performancespacenewyork.org/shows/material/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9350,7 +6526,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "gospel",
    "url": "https://tickets.nyu.edu/joyresounding",
-   "notes": "Skirball Access event",
+   "notes": "Skirball Access event; from previous update",
    "free": false
   },
   {
@@ -9363,7 +6539,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -9376,7 +6552,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/ontime",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9402,7 +6578,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9415,7 +6591,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway / musical theater",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/i-could-have-danced-all-night-broadway-in-the-50s/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9428,7 +6604,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "vocal ensemble",
    "url": "https://newmusicusa.org/events/music-mondays-presents-cantus/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9437,9 +6613,9 @@ window.EVENTS = {
    "title": "Leslie Odom, Jr.: The Christmas Tour 2026",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "Leslie Odom, Jr. performs a holiday concert as part of his Christmas tour.",
+   "description": "Leslie Odom, Jr. performs a holiday concert as part of his Christmas Tour.",
    "discipline": "Music",
-   "genre": "holiday / vocal",
+   "genre": "holiday/vocal",
    "url": "https://www.carnegiehall.org/calendar/2026/12/07/leslie-odom-jr-0800pm",
    "notes": "",
    "free": false
@@ -9454,7 +6630,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "new vaudeville / holiday",
    "url": "https://www.viewcy.com/event/jay_braggs_christma",
-   "notes": "Doors 7:30 PM; $20 advance / $25 day of show",
+   "notes": "Doors 7:30 PM; $20 advance / $25 day of show; from previous update",
    "free": false
   },
   {
@@ -9467,7 +6643,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "percussion",
    "url": "https://tickets.nyu.edu/nyupercussionensemble2026",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -9480,7 +6656,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/08/the-carnival-of-the-animals-10am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -9493,7 +6669,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -9506,7 +6682,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/08/the-carnival-of-the-animals-2-11am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -9519,7 +6695,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/william-suh-cello/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9545,7 +6721,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "variety / circus",
    "url": "https://bindlestiff.org/event/open-stage-variety-show-16/",
-   "notes": "Date taken from the page's 'Upcoming Shows' list; $15 suggested donation; Also streamed live on Facebook and YouTube",
+   "notes": "Date taken from the page's 'Upcoming Shows' list; $15 suggested donation; Also streamed live on Facebook and YouTube; from previous update",
    "free": false
   },
   {
@@ -9554,7 +6730,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -9571,7 +6747,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -9580,11 +6756,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -9597,7 +6773,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9610,7 +6786,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -9623,7 +6799,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged readings",
    "url": "https://www.eventbrite.com/e/new-federal-theatres-solo-performance-collective-readings-tickets-2004652784442?aff=oddtdtcreator",
-   "notes": "Page does not say which plays are read on which night",
+   "notes": "Page does not say which plays are read on which night; from previous update",
    "free": false
   },
   {
@@ -9636,7 +6812,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9649,7 +6825,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Afterwords panel discussion is marked for this date",
+   "notes": "Afterwords panel discussion is marked for this date; from previous update",
    "free": false
   },
   {
@@ -9662,7 +6838,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; North American premiere",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; North American premiere; from previous update",
    "free": false
   },
   {
@@ -9675,7 +6851,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9688,7 +6864,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9701,7 +6877,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / clown / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -9714,7 +6890,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/12/3/the-game",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9727,7 +6903,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/ontime",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9740,7 +6916,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9748,8 +6924,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12826",
@@ -9762,7 +6938,7 @@ window.EVENTS = {
    "title": "Ariel Quartet",
    "org": "Carnegie Hall",
    "location": "Weill Recital Hall, Carnegie Hall",
-   "description": "Chamber music concert by the Ariel Quartet.",
+   "description": "String quartet concert by the Ariel Quartet.",
    "discipline": "Music",
    "genre": "chamber music",
    "url": "https://www.carnegiehall.org/calendar/2026/12/08/ariel-quartet-0730pm",
@@ -9775,10 +6951,10 @@ window.EVENTS = {
    "title": "Baroque Wind Concertos",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Alice Tully Hall",
-   "description": "Baroque Festival concert featuring concertos for wind instruments.",
+   "description": "Baroque Festival concert of concertos featuring wind instruments.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/baroque-wind-concertos",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/baroque-wind-concertos",
    "notes": "Baroque Festival",
    "free": false
   },
@@ -9805,7 +6981,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9818,7 +6994,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -9831,7 +7007,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "open mic / variety",
    "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
+   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page; from previous update",
    "free": false
   },
   {
@@ -9844,7 +7020,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dance-theater",
    "url": "https://thetanknyc.org/calendar-1/echo",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9857,7 +7033,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "interactive comedy",
    "url": "https://thetanknyc.org/calendar-1/christmasparty",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -9909,7 +7085,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/09/the-carnival-of-the-animals-3-10am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -9922,7 +7098,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -9935,7 +7111,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/09/the-carnival-of-the-animals-6-11am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -9948,7 +7124,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -9957,7 +7133,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -9974,7 +7150,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -9987,7 +7163,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10000,7 +7176,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10013,7 +7189,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10026,7 +7202,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -10052,7 +7228,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/anton-kot-youngarts-at-pac-nyc/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
@@ -10061,7 +7237,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -10084,32 +7260,6 @@ window.EVENTS = {
   {
    "date": "2026-12-09",
    "time": "7:00 PM",
-   "title": "Monthly Jazz Jam: Celebrating Jewish Composers of Christmas Music & Their Songs",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "Open jazz jam led by Carol Sudhalter focusing on holiday classics by Jewish composers; musicians can play and others can listen.",
-   "discipline": "Music",
-   "genre": "jazz jam",
-   "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-celebrating-jewish-composers-of-christmas-music-their-songs",
-   "notes": "Open jam session; tickets link provided",
-   "free": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "7:00 PM",
    "title": "The Dead, 1904",
    "org": "Irish Repertory Theatre",
    "location": "The American Irish Historical Society",
@@ -10117,7 +7267,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -10130,7 +7280,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -10139,11 +7289,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -10156,7 +7306,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -10169,7 +7319,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10195,7 +7345,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Repeat Defenders (member) night with a pre-show event",
+   "notes": "Repeat Defenders (member) night with a pre-show event; from previous update",
    "free": false
   },
   {
@@ -10208,7 +7358,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "baroque",
    "url": "https://oslmusic.org/calendar/2026/12/09/a-venetian-christmas-7pm/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10221,7 +7371,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10234,7 +7384,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10247,7 +7397,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "literary readings",
    "url": "https://www.symphonyspace.org/events/selected-shorts-objects-with-roz-chast",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10260,7 +7410,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://www.thebushwickstarr.org/starr-reading-series",
-   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page",
+   "notes": "Starr Reading Series; tickets available at the door; Venue address not stated on page; from previous update",
    "free": true
   },
   {
@@ -10273,7 +7423,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/hannah-marks-dec-9-10-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -10286,7 +7436,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "puppetry satire",
    "url": "https://thetanknyc.org/calendar-1/puppetsofwar",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -10299,7 +7449,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "political comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/9/29/cherubspring",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -10312,7 +7462,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10320,12 +7470,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "An all-Ailey program: Memoria, Pas de Duke, Cry and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-12926",
-   "notes": "All Ailey; Premiere Night",
+   "notes": "Tagged All Ailey, Premiere Night",
    "free": false
   },
   {
@@ -10338,7 +7488,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral / world folk",
    "url": "https://www.viewcy.com/event/jalopy_chorus_5",
-   "notes": "Doors 7 PM; suggested $15, no one turned away",
+   "notes": "Doors 7 PM; suggested $15, no one turned away; from previous update",
    "free": false
   },
   {
@@ -10351,7 +7501,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10377,7 +7527,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10390,7 +7540,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10403,7 +7553,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/hannah-marks-dec-9-10-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -10416,7 +7566,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -10429,7 +7579,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "interactive comedy",
    "url": "https://thetanknyc.org/calendar-1/christmasparty",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "",
+   "title": "Monthly Jazz Jam: Celebrating Jewish Composers of Christmas Music & Their Songs",
+   "org": "Flushing Town Hall",
+   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
+   "description": "Open jazz jam led by Carol Sudhalter focusing on holiday songs by Jewish composers. Musicians can join in and listeners are welcome.",
+   "discipline": "Music",
+   "genre": "jazz",
+   "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-celebrating-jewish-composers-of-christmas-music-their-songs",
+   "notes": "Open jam session; tickets link provided. Start time not stated.",
    "free": false
   },
   {
@@ -10481,7 +7644,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "clown / preview",
    "url": "https://www.lincolncenter.org/series/lincoln-center-presents/deliadelia-the-flat-chested-witch-272",
-   "notes": "Start time and exact Lincoln Center venue not stated on the page.",
+   "notes": "Start time and exact Lincoln Center venue not stated on the page.; from previous update",
    "free": true
   },
   {
@@ -10494,7 +7657,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "waacking dance concert",
    "url": "",
-   "notes": "Start time not stated on page; listed as Wed and Thurs, December 9 and 10.",
+   "notes": "Start time not stated on page; listed as Wed and Thurs, December 9 and 10.; from previous update",
    "free": false
   },
   {
@@ -10507,7 +7670,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/10/the-carnival-of-the-animals-4-10am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -10533,7 +7696,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "classic adaptation",
    "url": "https://repertorio.nyc/show/293/el-quijote",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -10546,7 +7709,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "classical",
    "url": "https://oslmusic.org/calendar/2026/12/10/the-carnival-of-the-animals-5-11am/",
-   "notes": "Morning daytime show; page does not say whether it is a school or public performance",
+   "notes": "Morning daytime show; page does not say whether it is a school or public performance; from previous update",
    "free": false
   },
   {
@@ -10559,7 +7722,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -10568,11 +7731,11 @@ window.EVENTS = {
    "title": "First Light: things we burn for love by Marcus Yi",
    "org": "Ensemble Studio Theatre",
    "location": "Ensemble Studio Theatre, 2nd Floor, 545 W 52nd Street",
-   "description": "A reading of Marcus Yi's new play about a Chinatown joss paper maker who fakes dementia to keep her son close, until a mysterious child haunts her shop.",
+   "description": "A staged reading of a new play about a Chinatown joss paper maker who fakes dementia to keep her son close, until a mysterious child haunts her shop. Part of the EST/Sloan First Light reading series.",
    "discipline": "Theater",
    "genre": "new play reading",
    "url": "https://www.ensemblestudiotheatre.org/show-details/first-light-things-we-burn-for-love-by-marcus-yi",
-   "notes": "Part of the EST/Sloan Project First Light reading series; RSVP offered",
+   "notes": "Reading; RSVP listed",
    "free": true
   },
   {
@@ -10598,7 +7761,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "performance art",
    "url": "https://www.bronxriverart.org/gallery.cfm",
-   "notes": "Part of exhibition opening reception; RSVP via Eventbrite; price not stated",
+   "notes": "Part of exhibition opening reception; RSVP via Eventbrite; price not stated; from previous update",
    "free": false
   },
   {
@@ -10611,20 +7774,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Haitian roots / rasin, Vodou jazz",
    "url": "https://haiticulturalx.org/event/mizik-ayiti-residency-late-fall-series-bonga-sanba-kebyesou-danle/",
-   "notes": "Doors at 6 PM; 45-minute sets at 6:30 and a second set at 7:45; Ticketed (includes a complimentary beverage); limited capacity, RSVP recommended",
-   "free": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
+   "notes": "Doors at 6 PM; 45-minute sets at 6:30 and a second set at 7:45; Ticketed (includes a complimentary beverage); limited capacity, RSVP recommended; from previous update",
    "free": false
   },
   {
@@ -10633,24 +7783,11 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -10663,7 +7800,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -10676,7 +7813,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -10685,11 +7822,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -10702,7 +7839,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "classical ballet",
    "url": "https://www.lehmancenter.org/events/swan-lake",
-   "notes": "VIP reception at 5:30 PM for Orchestra Rows A-J; kids 10 and under $10 via box office",
+   "notes": "VIP reception at 5:30 PM for Orchestra Rows A-J; kids 10 and under $10 via box office; from previous update",
    "free": false
   },
   {
@@ -10715,7 +7852,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10728,7 +7865,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -10741,7 +7878,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10767,7 +7904,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Open Salon (registration required) and member wine & cheese reception also listed",
+   "notes": "Open Salon (registration required) and member wine & cheese reception also listed; from previous update",
    "free": false
   },
   {
@@ -10780,7 +7917,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "DJ set",
    "url": "https://pacnyc.org/whats-on/dj-so-money/",
-   "notes": "",
+   "notes": "from previous update",
    "free": true
   },
   {
@@ -10793,7 +7930,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -10806,7 +7943,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10819,7 +7956,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10832,7 +7969,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "swing / jazz",
    "url": "https://www.symphonyspace.org/events/the-hot-sardines-holiday-stomp",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10845,7 +7982,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/hannah-marks-dec-9-10-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -10858,7 +7995,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short plays",
    "url": "https://thetanknyc.org/calendar-1/2026/10/13/boundtodesire",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -10871,7 +8008,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -10884,7 +8021,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10892,16 +8029,13 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Grace, A Matter of Time and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121026",
-   "notes": "Premiere Night; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
+   "notes": "Tagged Premiere Night",
+   "free": false
   },
   {
    "date": "2026-12-10",
@@ -10909,24 +8043,24 @@ window.EVENTS = {
    "title": "Bria Bacon + Annie MingHao Wang (Open Dress Rehearsal)",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "Public open dress rehearsal for a shared evening of new dance works by Bria Bacon and Annie MingHao Wang.",
+   "description": "Open dress rehearsal for a shared evening of new works by dance artists Bria Bacon and Annie MingHao Wang.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://danspaceproject.org/calendar/fw2026-bacon-wang/",
-   "notes": "Open dress rehearsal with RSVP; mask required, limited capacity, first-come-first-served; Page text calls the rehearsal free with RSVP but refers to 'Tuesday' while listing Thursday, Dec 10, so price is unclear",
-   "free": false
+   "notes": "Open dress rehearsal, limited capacity, RSVP required, masks required, first-come-first-served; Page text calls it 'Tuesday evening' but lists Thursday, Dec 10",
+   "free": true
   },
   {
    "date": "2026-12-10",
    "time": "7:30 PM",
    "title": "An Exercise In Vulnerability",
    "org": "JACK Arts",
-   "location": "JACK, Brooklyn",
-   "description": "Brandon JonesMooney's solo work about a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
+   "location": "JACK, 20 Putnam Ave, Brooklyn, NY 11238",
+   "description": "Brandon JonesMooney's solo piece follows a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.jackny.org/brandonjonesmooney-anexerciseinvulnerability",
-   "notes": "Resident artist series; The detail page lists Thursday as 'December 12th' (apparent typo); the season page gives Dec 10-13, so Dec 10 is used",
+   "notes": "Resident artist series",
    "free": false
   },
   {
@@ -10939,20 +8073,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "roots / blues / folk",
    "url": "https://www.viewcy.com/event/jalopys_20th_anniver",
-   "notes": "Offsite show; doors 7 PM; sliding scale from $25; Page does not give hall address or borough",
-   "free": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "7:30 PM",
-   "title": "Hildegard Commission Concert 2026",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Premieres by four winning composers responding to Hildegard von Bingen's illustrations, plus works by finalists, with animations and projections.",
-   "discipline": "Music",
-   "genre": "new music / contemporary classical",
-   "url": "https://www.nationalsawdust.org/event/hildegard-commission-concert-2026",
-   "notes": "",
+   "notes": "Offsite show; doors 7 PM; sliding scale from $25; Page does not give hall address or borough; from previous update",
    "free": false
   },
   {
@@ -10965,7 +8086,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -10987,7 +8108,7 @@ window.EVENTS = {
    "title": "Thursday Night Jazz Presents: Tyreek McDole",
    "org": "JCAL",
    "location": "Jamaica Performing Arts Center, 153-10 Jamaica Avenue, Jamaica, NY 11432",
-   "description": "A concert in JCAL's Thursday Night Jazz series featuring Tyreek McDole.",
+   "description": "A Thursday Night Jazz series concert featuring Tyreek McDole.",
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.eventbrite.com/e/thursday-night-jazz-presents-tyreek-mcdole-tickets-1993490765543",
@@ -11004,7 +8125,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/",
-   "notes": "Tickets $25",
+   "notes": "Tickets $25; from previous update",
    "free": false
   },
   {
@@ -11017,7 +8138,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11030,7 +8151,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/hannah-marks-dec-9-10-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -11043,7 +8164,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dance-theater",
    "url": "https://thetanknyc.org/calendar-1/echo",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -11056,7 +8177,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "new opera",
    "url": "https://lamama.org/allegra-the-cello-in-movements/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11069,7 +8190,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "radio play",
    "url": "https://nationalblacktheatre.org/event/home-going/",
-   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.",
+   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "",
+   "title": "Hildegard Commission Concert 2026",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Premieres by four winning composers responding to Hildegard von Bingen's illustrations, plus works by finalists, with animations and projections.",
+   "discipline": "Music",
+   "genre": "new music / contemporary classical",
+   "url": "https://www.nationalsawdust.org/event/hildegard-commission-concert-2026",
+   "notes": "",
    "free": false
   },
   {
@@ -11082,11 +8216,8 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new work",
    "url": "https://newyorklivearts.org/event/condolence-or-a-rug-an-elf/",
-   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.; also listed by New York Live Arts",
-   "free": false,
-   "also": [
-    "New York Live Arts"
-   ]
+   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.",
+   "free": false
   },
   {
    "date": "2026-12-10",
@@ -11098,7 +8229,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "waacking dance concert",
    "url": "",
-   "notes": "Start time not stated on page; listed as Wed and Thurs, December 9 and 10.",
+   "notes": "Start time not stated on page; listed as Wed and Thurs, December 9 and 10.; from previous update",
    "free": false
   },
   {
@@ -11111,7 +8242,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Mexican folkloric dance",
    "url": "https://www.flushingtownhall.org/show-details/calpullis-navidad",
-   "notes": "Calendar lists 10:30-11:30 AM",
+   "notes": "Calendar lists 10:30-11:30 AM; from previous update",
    "free": false
   },
   {
@@ -11124,7 +8255,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "puppetry",
    "url": "https://www.lincolncenter.org/series/lincoln-center-presents/cosmo-114",
-   "notes": "Details taken from a 'You Might Also Like' teaser; year inferred from the 2026-27 season; ticket price not stated",
+   "notes": "Details taken from a 'You Might Also Like' teaser; year inferred from the 2026-27 season; ticket price not stated; from previous update",
    "free": false
   },
   {
@@ -11163,11 +8294,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-11",
@@ -11179,7 +8307,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -11192,7 +8320,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged reading / new play",
    "url": "https://thebillieholidaytheatre.org/event/caribbean-theatre-festival-caribbean-calling-roots-resurgence-2/",
-   "notes": "Presented with Braata Productions; The overall festival page lists 5:00 pm as start, but the schedule says 6 PM",
+   "notes": "Presented with Braata Productions; The overall festival page lists 5:00 pm as start, but the schedule says 6 PM; from previous update",
    "free": true
   },
   {
@@ -11205,7 +8333,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://marthagraham.org/studioseries/",
-   "notes": "Studio Series; guest company Buglisi Dance Theatre",
+   "notes": "Studio Series; guest company Buglisi Dance Theatre; from previous update",
    "free": false
   },
   {
@@ -11214,11 +8342,11 @@ window.EVENTS = {
    "title": "Live! on Grand: An LES Talent Show 2026",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "A community talent show at Abrons featuring Lower East Side performers.",
+   "description": "A talent show of Lower East Side performers presented as part of the Live! on Grand series.",
    "discipline": "Multidisciplinary",
    "genre": "talent show",
    "url": "https://www.abronsartscenter.org/programs/live-on-grand-an-les-talent-show2026",
-   "notes": "Listed as December 11–12",
+   "notes": "Page lists December 11–12",
    "free": false
   },
   {
@@ -11227,11 +8355,11 @@ window.EVENTS = {
    "title": "Why Am I Here?",
    "org": "Ars Nova",
    "location": "Ars Nova, 511 W 54th Street",
-   "description": "Aneesa Folds stars in a one-woman psychedelic musical comedy about love, self-worth and identity, with surreal encounters and audience interaction.",
+   "description": "Aneesa Folds stars in a one-woman psychedelic musical comedy about love, self-worth and identity, directed by Whitney White with music by Alan Markley.",
    "discipline": "Theater",
    "genre": "musical comedy",
    "url": "https://arsnovanyc.com/events/why-am-i-here/",
-   "notes": "Doors at 6:30 PM; Directed by Whitney White",
+   "notes": "Doors at 6:30 PM",
    "free": false
   },
   {
@@ -11244,20 +8372,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "operatic musical",
    "url": "https://www.aaartsalliance.org/events/lifeview-a-new-operatic-musical-off-broadway",
-   "notes": "sliding-scale tickets",
+   "notes": "sliding-scale tickets; from previous update",
    "free": false
   },
   {
    "date": "2026-12-11",
    "time": "7:00 PM",
-   "title": "I'mPossible Holiday Wonders",
+   "title": "I’mPossible Holiday Wonders",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
-   "description": "Holiday circus show featuring multi-abled artists, with live music and storytelling.",
+   "location": "BAM",
+   "description": "Holiday circus show featuring multi-abled artists, live music and storytelling.",
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "https://www.bam.org/holiday/2026/impossible",
-   "notes": "All ages",
+   "notes": "",
    "free": false
   },
   {
@@ -11270,11 +8398,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-11",
@@ -11282,24 +8407,11 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-11",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -11312,7 +8424,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -11325,7 +8437,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -11334,11 +8446,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -11351,7 +8463,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11364,7 +8476,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -11377,7 +8489,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -11390,7 +8502,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11416,7 +8528,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -11429,7 +8541,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11442,7 +8554,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11455,7 +8567,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English",
+   "notes": "Songs in Spanish, narration in English; from previous update",
    "free": false
   },
   {
@@ -11481,7 +8593,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance / performance ritual",
    "url": "https://chocolatefactorytheater.org/devynn-emory-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11494,7 +8606,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/sabeth-perez-dec-11-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -11507,7 +8619,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short plays",
    "url": "https://thetanknyc.org/calendar-1/2026/10/13/boundtodesire",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -11520,7 +8632,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -11533,7 +8645,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11541,12 +8653,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Grace and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121126",
-   "notes": "Premiere Night",
+   "notes": "Tagged Premiere Night",
    "free": false
   },
   {
@@ -11557,8 +8669,8 @@ window.EVENTS = {
    "location": "Alice Tully Hall",
    "description": "Baroque Festival program on Bach and his composer sons.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/bach-and-sons-passing-the-torch",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/bach-and-sons-passing-the-torch",
    "notes": "Baroque Festival",
    "free": false
   },
@@ -11568,7 +8680,7 @@ window.EVENTS = {
    "title": "Bria Bacon + Annie MingHao Wang",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "A shared evening of two premieres: Bacon's work on grief, reparation and rest, and Wang's textile-driven piece fabrication.",
+   "description": "Two premieres on a shared bill: Bacon's work on reparation, grief and rest, and Wang's textile-based piece fabrication.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://danspaceproject.org/calendar/fw2026-bacon-wang/",
@@ -11580,8 +8692,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "An Exercise In Vulnerability",
    "org": "JACK Arts",
-   "location": "JACK, Brooklyn",
-   "description": "Brandon JonesMooney's solo work about a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
+   "location": "JACK, 20 Putnam Ave, Brooklyn, NY 11238",
+   "description": "Brandon JonesMooney's solo piece follows a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.jackny.org/brandonjonesmooney-anexerciseinvulnerability",
@@ -11598,20 +8710,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Cuban son / timba / social dance",
    "url": "https://www.lincolncenter.org/series/lincoln-center-presents/candeacutesar-orozco-andamp-sonahead-733",
-   "notes": "Part of ¡VAYA! series; details from a teaser listing; year inferred from the 2026-27 season",
-   "free": false
-  },
-  {
-   "date": "2026-12-11",
-   "time": "7:30 PM",
-   "title": "inti figgis-vizueta's Music for Transitions with Andrew Yee and Rothko String Quartet",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Performance of figgis-vizueta's 2026 debut album with cellist Andrew Yee and the Rothko String Quartet, built on group improvisation.",
-   "discipline": "Music",
-   "genre": "new music / improvisation",
-   "url": "https://www.nationalsawdust.org/event/inti-figgis-vizuetas-music-for-transitions-with-andrew-yee-and-rothko-string-quartet",
-   "notes": "",
+   "notes": "Part of ¡VAYA! series; details from a teaser listing; year inferred from the 2026-27 season; from previous update",
    "free": false
   },
   {
@@ -11637,7 +8736,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11646,11 +8745,11 @@ window.EVENTS = {
    "title": "Los Nutcrackers: A Christmas Carajo",
    "org": "BAAD! Bronx Academy of Arts and Dance",
    "location": "BAAD! Bronx Academy of Arts and Dance, 2474 Westchester Avenue, The Bronx, NY 10461",
-   "description": "A queer Latinx holiday play by Charles Rice-González, directed by Nicco Diaz, blending The Nutcracker and A Christmas Carol. A couple takes a psychedelic trip through their lives on Christmas Eve.",
+   "description": "A queer Latinx holiday play by Charles Rice-González, directed by Nicco Diaz, blending The Nutcracker and A Christmas Carol into a Christmas Eve journey for a couple.",
    "discipline": "Theater",
    "genre": "queer Latinx holiday play",
    "url": "https://www.eventbrite.com/e/los-nutcrackers-a-christmas-carajo-tickets-2003792759083?aff=ebdsoporgprofile",
-   "notes": "Page lists first date only (Dec 11, 8:00 PM) plus 5 more performances whose dates are not stated; Tickets from $5",
+   "notes": "Listing shows 'Fri, Dec 11, 8:00 PM and 5 more' dates; Tickets from $5",
    "free": false
   },
   {
@@ -11663,7 +8762,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.culturelablic.org/sunset-jazz",
-   "notes": "Held every Friday at 8pm",
+   "notes": "Held every Friday at 8pm; from previous update",
    "free": true
   },
   {
@@ -11672,15 +8771,12 @@ window.EVENTS = {
    "title": "Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric plays Anthony Braxton's Thunder Music",
    "org": "International Contemporary Ensemble",
    "location": "Roulette Intermedium, 509 Atlantic Avenue, Brooklyn, NY 11217",
-   "description": "New York premiere of Anthony Braxton's Thunder Music, played by a group including ICE members and Tri-Centric artists. GBSR Duo opens with Stockhausen's Kontakte.",
+   "description": "New York premiere of Anthony Braxton's Thunder Music, performed by a group including ICE members. GBSR Duo opens with Stockhausen's Kontakte.",
    "discipline": "Music",
-   "genre": "contemporary classical / experimental",
+   "genre": "contemporary / experimental",
    "url": "https://iceorg.org/events/darmstadt-at-80",
-   "notes": "Night two of a two-night mini-festival marking Darmstadt Summer Course's 80th anniversary; ticketed; also listed by Roulette",
-   "free": false,
-   "also": [
-    "Roulette"
-   ]
+   "notes": "Night two of a two-night mini-festival; the festival also includes listening sessions and lectures (not listed here)",
+   "free": false
   },
   {
    "date": "2026-12-11",
@@ -11692,7 +8788,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "comedic song competition",
    "url": "https://www.viewcy.com/event/filthy_song_night_4",
-   "notes": "Doors 8 PM; $20 advance / $30 day of show; no recording allowed",
+   "notes": "Doors 8 PM; $20 advance / $30 day of show; no recording allowed; from previous update",
    "free": false
   },
   {
@@ -11705,7 +8801,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://japansociety.org/events/white-stones/",
-   "notes": "Listed under Performing Arts; venue not explicitly stated on the calendar page",
+   "notes": "Listed under Performing Arts; venue not explicitly stated on the calendar page; from previous update",
    "free": false
   },
   {
@@ -11718,7 +8814,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral",
    "url": "https://newmusicusa.org/events/young-new-yorkers-chorus-presents-holiday-modulations-2/",
-   "notes": "8:00 PM listed",
+   "notes": "8:00 PM listed; from previous update",
    "free": false
   },
   {
@@ -11731,7 +8827,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11744,7 +8840,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://tickets.nyu.edu/sortileges",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -11757,7 +8853,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral holiday concert",
    "url": "https://tickets.nyu.edu/yuletidegayer",
-   "notes": "Limited availability",
+   "notes": "Limited availability; from previous update",
    "free": false
   },
   {
@@ -11770,7 +8866,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11783,7 +8879,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "puppetry satire",
    "url": "https://thetanknyc.org/calendar-1/puppetsofwar",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -11796,7 +8892,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "political comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/9/29/cherubspring",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -11805,11 +8901,11 @@ window.EVENTS = {
    "title": "Montgomery: An American Musical",
    "org": "A.R.T./New York",
    "location": "A.R.T./New York Theatres",
-   "description": "A new musical about the 1955 Montgomery bus arrests and the women connected to the civil rights movement.",
+   "description": "A new musical about two women arrested on Montgomery buses in 1955 for violating segregation law.",
    "discipline": "Theater",
-   "genre": "new musical",
+   "genre": "musical",
    "url": "https://art-newyork.org/events/montgomery/",
-   "notes": "Run Dec 11–14, 2026; showtimes not stated, only first date listed.",
+   "notes": "Run Dec 11–14, 2026; individual showtimes not stated. Listed as first date. Rental venue.",
    "free": false
   },
   {
@@ -11822,7 +8918,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "experimental operetta",
    "url": "https://lamama.org/country-convenience/",
-   "notes": "Presented as a workshop performance; run Dec 11-13, 2026; showtimes not stated",
+   "notes": "Presented as a workshop performance; run Dec 11-13, 2026; showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -11835,7 +8931,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "new opera",
    "url": "https://lamama.org/allegra-the-cello-in-movements/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -11848,7 +8944,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "radio play",
    "url": "https://nationalblacktheatre.org/event/home-going/",
-   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.",
+   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "",
+   "title": "inti figgis-vizueta's Music for Transitions with Andrew Yee and Rothko String Quartet",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Performance of figgis-vizueta's 2026 debut album with cellist Andrew Yee and the Rothko String Quartet, built on group improvisation.",
+   "discipline": "Music",
+   "genre": "new music / improvisation",
+   "url": "https://www.nationalsawdust.org/event/inti-figgis-vizuetas-music-for-transitions-with-andrew-yee-and-rothko-string-quartet",
+   "notes": "",
    "free": false
   },
   {
@@ -11861,23 +8970,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new work",
    "url": "https://newyorklivearts.org/event/condolence-or-a-rug-an-elf/",
-   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.; also listed by New York Live Arts",
-   "free": false,
-   "also": [
-    "New York Live Arts"
-   ]
+   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.",
+   "free": false
   },
   {
    "date": "2026-12-12",
    "time": "10:30 AM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -11890,11 +8996,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-12",
@@ -11906,7 +9009,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -11919,7 +9022,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -11932,11 +9035,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-12",
@@ -11948,20 +9048,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "2:00 PM",
-   "title": "Nut/Cracked",
-   "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "Family-oriented holiday production listed under 92NY's children and family programming; no further details on the page.",
-   "discipline": "Family/Education",
-   "genre": "",
-   "url": "https://www.92ny.org/children-family/m/nut-cracked",
-   "notes": "Only title, date and time given on the page",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -11969,8 +9056,8 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Family matinee with Memoria, Pas de Duke, Cry and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121226-mat",
@@ -11980,27 +9067,14 @@ window.EVENTS = {
   {
    "date": "2026-12-12",
    "time": "2:00 PM",
-   "title": "I'mPossible Holiday Wonders",
+   "title": "I’mPossible Holiday Wonders",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
-   "description": "Holiday circus show featuring multi-abled artists, with live music and storytelling.",
+   "location": "BAM",
+   "description": "Holiday circus show featuring multi-abled artists, live music and storytelling.",
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "https://www.bam.org/holiday/2026/impossible",
-   "notes": "All ages",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "2:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
+   "notes": "",
    "free": false
   },
   {
@@ -12013,7 +9087,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -12026,7 +9100,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://irishrep.org/whats-on/emerald-strings-a-winter-journey",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12039,7 +9113,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12052,7 +9126,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -12065,7 +9139,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://marthagraham.org/studioseries/",
-   "notes": "Studio Series; guest company Buglisi Dance Theatre",
+   "notes": "Studio Series; guest company Buglisi Dance Theatre; from previous update",
    "free": false
   },
   {
@@ -12078,7 +9152,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12104,7 +9178,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12130,7 +9204,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12143,7 +9217,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12156,7 +9230,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English; Mini singing class follows; Subsidized $10 tickets on Saturdays with code",
+   "notes": "Songs in Spanish, narration in English; Mini singing class follows; Subsidized $10 tickets on Saturdays with code; from previous update",
    "free": false
   },
   {
@@ -12182,24 +9256,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance / performance ritual",
    "url": "https://chocolatefactorytheater.org/devynn-emory-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "2:15 PM",
-   "title": "Calpulli's Navidad",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "Family holiday show blending mariachi trumpets, Tchaikovsky strings, Aztec-inspired dance and ballet in a story about belonging to two cultures.",
-   "discipline": "Family/Education",
-   "genre": "Mexican dance and music",
-   "url": "https://www.flushingtownhall.org/show-details/calpullis-navidad",
-   "notes": "Family show; also listed by Calpulli Mexican Dance Company",
-   "free": false,
-   "also": [
-    "Calpulli Mexican Dance Company"
-   ]
   },
   {
    "date": "2026-12-12",
@@ -12211,23 +9269,20 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-12",
    "time": "3:00 PM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -12236,11 +9291,11 @@ window.EVENTS = {
    "title": "Sri Lankan folk songs, Kandyan drumming, dancing and more!",
    "org": "Center for Traditional Music and Dance",
    "location": "Beef Up Noodle",
-   "description": "Showcase of Sri Lankan living traditions through flute, song, dance and drumming by Dilhan Pinnagoda, Kasun Primal, Ovini Rathnayake and Medhini Lokuhewa.",
+   "description": "Dilhan Pinnagoda, Kasun Primal, Ovini Rathnayake and Medhini Lokuhewa present Sri Lankan flute, song, dance and drumming traditions.",
    "discipline": "Multidisciplinary",
    "genre": "Sri Lankan traditional music and dance",
    "url": "https://ctmd.org/events/zayton-to-new-york-featuring-sri-lankan-artists/",
-   "notes": "Listed 3:00-4:30 pm; City/address not stated on the listing",
+   "notes": "Listed 3:00-4:30 pm; price not stated",
    "free": false
   },
   {
@@ -12253,7 +9308,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -12266,7 +9321,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://tickets.nyu.edu/sortileges",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -12279,7 +9334,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral holiday concert",
    "url": "https://tickets.nyu.edu/yuletidegayer",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12292,7 +9347,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "short plays",
    "url": "https://thetanknyc.org/calendar-1/2026/10/13/boundtodesire",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -12305,7 +9360,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12318,7 +9373,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Followed by the ticketed Land of the Sweets Party (separate post-show event, tickets required for both)",
+   "notes": "Followed by the ticketed Land of the Sweets Party (separate post-show event, tickets required for both); from previous update",
    "free": false
   },
   {
@@ -12327,7 +9382,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -12336,28 +9391,15 @@ window.EVENTS = {
   },
   {
    "date": "2026-12-12",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
    "time": "5:00 PM",
-   "title": "OR Works presents BLOW UP: Work in Floating",
+   "title": "@CPR | OR Works presents BLOW UP: Work in Floating",
    "org": "Center for Performance Research",
-   "location": "CPR – Center for Performance Research",
-   "description": "An @CPR presentation by OR Works, titled BLOW UP: Work in Floating. The listing gives no further description.",
-   "discipline": "Dance",
+   "location": "Center for Performance Research",
+   "description": "OR Works presents BLOW UP: Work in Floating at CPR. The listing gives no further description.",
+   "discipline": "Other",
    "genre": "",
    "url": "https://www.cprnyc.org/events/orworks-show-one",
-   "notes": "Only listing-page details available; discipline inferred from CPR's focus; Ends 6:00 PM",
+   "notes": "Only date/time/title on the listing; no price stated; Listed end time 6:00 PM",
    "free": false
   },
   {
@@ -12370,7 +9412,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -12383,7 +9425,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Sensory-friendly; sign-interpreted; audio-described; Venue not stated on page",
+   "notes": "Sensory-friendly; sign-interpreted; audio-described; Venue not stated on page; from previous update",
    "free": false
   },
   {
@@ -12409,7 +9451,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://marthagraham.org/studioseries/",
-   "notes": "Studio Series; guest company Buglisi Dance Theatre",
+   "notes": "Studio Series; guest company Buglisi Dance Theatre; from previous update",
    "free": false
   },
   {
@@ -12418,11 +9460,11 @@ window.EVENTS = {
    "title": "Live! on Grand: An LES Talent Show 2026",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "A community talent show at Abrons featuring Lower East Side performers.",
+   "description": "A talent show of Lower East Side performers presented as part of the Live! on Grand series.",
    "discipline": "Multidisciplinary",
    "genre": "talent show",
    "url": "https://www.abronsartscenter.org/programs/live-on-grand-an-les-talent-show2026",
-   "notes": "Listed as December 11–12",
+   "notes": "Page lists December 11–12",
    "free": false
   },
   {
@@ -12431,11 +9473,11 @@ window.EVENTS = {
    "title": "Why Am I Here?",
    "org": "Ars Nova",
    "location": "Ars Nova, 511 W 54th Street",
-   "description": "Aneesa Folds stars in a one-woman psychedelic musical comedy about love, self-worth and identity, with surreal encounters and audience interaction.",
+   "description": "Aneesa Folds stars in a one-woman psychedelic musical comedy about love, self-worth and identity, directed by Whitney White with music by Alan Markley.",
    "discipline": "Theater",
    "genre": "musical comedy",
    "url": "https://arsnovanyc.com/events/why-am-i-here/",
-   "notes": "Doors at 6:30 PM; Directed by Whitney White",
+   "notes": "Doors at 6:30 PM",
    "free": false
   },
   {
@@ -12448,46 +9490,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "operatic musical",
    "url": "https://www.aaartsalliance.org/events/lifeview-a-new-operatic-musical-off-broadway",
-   "notes": "sliding-scale tickets",
+   "notes": "sliding-scale tickets; from previous update",
    "free": false
   },
   {
    "date": "2026-12-12",
    "time": "7:00 PM",
-   "title": "I'mPossible Holiday Wonders",
+   "title": "I’mPossible Holiday Wonders",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
-   "description": "Holiday circus show featuring multi-abled artists, with live music and storytelling.",
+   "location": "BAM",
+   "description": "Holiday circus show featuring multi-abled artists, live music and storytelling.",
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "https://www.bam.org/holiday/2026/impossible",
-   "notes": "All ages",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "",
    "free": false
   },
   {
@@ -12500,7 +9516,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -12513,7 +9529,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://irishrep.org/whats-on/emerald-strings-a-winter-journey",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12522,11 +9538,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -12539,7 +9555,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://newmusicusa.org/events/zero-summer-4/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12565,7 +9581,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -12578,7 +9594,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12591,7 +9607,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "musical",
    "url": "https://repertorio.nyc/show/1369/la-llamada",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12604,7 +9620,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12617,7 +9633,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code",
+   "notes": "Songs in Spanish, narration in English; Subsidized $10 tickets on Saturdays with code; from previous update",
    "free": false
   },
   {
@@ -12643,7 +9659,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged readings",
    "url": "https://thebillieholidaytheatre.org/event/caribbean-theatre-festival-caribbean-calling-roots-resurgence-2/",
-   "notes": "Tickets $20; The evening ends with a panel conversation",
+   "notes": "Tickets $20; The evening ends with a panel conversation; from previous update",
    "free": false
   },
   {
@@ -12656,7 +9672,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance / performance ritual",
    "url": "https://chocolatefactorytheater.org/devynn-emory-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12669,7 +9685,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/lawrence-fields-dec-12-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -12682,7 +9698,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -12695,7 +9711,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -12708,7 +9724,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12716,28 +9732,25 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Song of the Anchorite, A Matter of Time and Grace.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121226-eve",
-   "notes": "also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
+   "notes": "",
+   "free": false
   },
   {
    "date": "2026-12-12",
    "time": "7:30 PM",
-   "title": "OR Works presents BLOW UP: Work in Floating",
+   "title": "@CPR | OR Works presents BLOW UP: Work in Floating",
    "org": "Center for Performance Research",
-   "location": "CPR – Center for Performance Research",
-   "description": "An @CPR presentation by OR Works, titled BLOW UP: Work in Floating. The listing gives no further description.",
-   "discipline": "Dance",
+   "location": "Center for Performance Research",
+   "description": "OR Works presents BLOW UP: Work in Floating at CPR. The listing gives no further description.",
+   "discipline": "Other",
    "genre": "",
    "url": "https://www.cprnyc.org/events/orworks-show-two",
-   "notes": "Only listing-page details available; discipline inferred from CPR's focus; Ends 8:30 PM",
+   "notes": "Only date/time/title on the listing; no price stated; Listed end time 8:30 PM",
    "free": false
   },
   {
@@ -12746,7 +9759,7 @@ window.EVENTS = {
    "title": "Bria Bacon + Annie MingHao Wang",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "A shared evening of two premieres: Bacon's work on grief, reparation and rest, and Wang's textile-driven piece fabrication.",
+   "description": "Two premieres on a shared bill: Bacon's work on reparation, grief and rest, and Wang's textile-based piece fabrication.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://danspaceproject.org/calendar/fw2026-bacon-wang/",
@@ -12758,25 +9771,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "An Exercise In Vulnerability",
    "org": "JACK Arts",
-   "location": "JACK, Brooklyn",
-   "description": "Brandon JonesMooney's solo work about a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
+   "location": "JACK, 20 Putnam Ave, Brooklyn, NY 11238",
+   "description": "Brandon JonesMooney's solo piece follows a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.jackny.org/brandonjonesmooney-anexerciseinvulnerability",
    "notes": "Resident artist series",
-   "free": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "7:30 PM",
-   "title": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Saxophonist Caleb Wheeler Curtis and pianist Jason Moran celebrate the release of their album Incantation.",
-   "discipline": "Music",
-   "genre": "jazz",
-   "url": "https://www.nationalsawdust.org/event/caleb-wheeler-curtis-jason-moran-incantation-album-release-celebration",
-   "notes": "",
    "free": false
   },
   {
@@ -12789,7 +9789,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12802,7 +9802,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12811,11 +9811,11 @@ window.EVENTS = {
    "title": "SHIRTLIFTERS",
    "org": "Blank Forms",
    "location": "Blank Forms, New York",
-   "description": "Live performance by Shirtlifters at Blank Forms; doors open at 7:00 PM.",
+   "description": "Listed as an upcoming Blank Forms performance. The listing gives no further details about the program or performers.",
    "discipline": "Music",
    "genre": "",
    "url": "https://www.blankforms.org/events/shirtlifters",
-   "notes": "Doors 7:00 PM; performance 8:00 PM",
+   "notes": "Doors 7:00 PM; Only the events-listing entry was available, so price and details are not stated; Venue is given as 'Blank Forms, New York'",
    "free": false
   },
   {
@@ -12837,11 +9837,11 @@ window.EVENTS = {
    "title": "Joel Watson",
    "org": "ISSUE Project Room",
    "location": "ISSUE Project Room, 22 Boerum Place, Brooklyn 11201",
-   "description": "Suzanne Fiol Curatorial Fellow Isabella Thorpe-Woods presents her culminating commission with artist Joel Watson, titled \"Valediction.\"",
+   "description": "Culminating commission by 2026 Suzanne Fiol Curatorial Fellow Isabella Thorpe-Woods featuring artist Joel Watson, titled \"Valediction,\" closing her year of exploring letters as a curatorial prompt.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://issueprojectroom.org/event/joel-watson",
-   "notes": "Suzanne Fiol Curatorial Fellowship 2026",
+   "notes": "Suzanne Fiol Curatorial Fellowship 2026 program",
    "free": false
   },
   {
@@ -12854,7 +9854,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12867,7 +9867,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -12880,7 +9880,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral",
    "url": "https://newmusicusa.org/events/young-new-yorkers-chorus-presents-holiday-modulations-2/",
-   "notes": "8:00 PM listed",
+   "notes": "8:00 PM listed; from previous update",
    "free": false
   },
   {
@@ -12893,7 +9893,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12906,7 +9906,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz / guitar",
    "url": "https://roulette.org/event/a-concert-to-benefit-roulette-bill-frisell/",
-   "notes": "Benefit concert; ticket price not stated on listing",
+   "notes": "Benefit concert; ticket price not stated on listing; from previous update",
    "free": false
   },
   {
@@ -12919,7 +9919,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral holiday concert",
    "url": "https://tickets.nyu.edu/yuletidegayer",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12932,7 +9932,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12945,7 +9945,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -12958,7 +9958,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dance-theater",
    "url": "https://thetanknyc.org/calendar-1/echo",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -12977,6 +9977,19 @@ window.EVENTS = {
   {
    "date": "2026-12-12",
    "time": "",
+   "title": "Calpulli's Navidad",
+   "org": "Flushing Town Hall",
+   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
+   "description": "Family show blending mariachi trumpets, Tchaikovsky strings, Aztec-inspired dance and ballet in a story about belonging to two cultures.",
+   "discipline": "Family/Education",
+   "genre": "Mexican dance and music",
+   "url": "https://www.flushingtownhall.org/show-details/calpullis-navidad",
+   "notes": "Family show. Start time not stated on listing page.",
+   "free": false
+  },
+  {
+   "date": "2026-12-12",
+   "time": "",
    "title": "Yacht Rock Choir!",
    "org": "Jalopy Theatre and School of Folk Music",
    "location": "Jalopy Theatre",
@@ -12984,7 +9997,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "yacht rock choir",
    "url": "https://www.viewcy.com/event/yacht_rock_choir_2",
-   "notes": "RSVP requested; start time not stated on page",
+   "notes": "RSVP requested; start time not stated on page; from previous update",
    "free": true
   },
   {
@@ -12997,7 +10010,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "radio play",
    "url": "https://nationalblacktheatre.org/event/home-going/",
-   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.",
+   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-12",
+   "time": "",
+   "title": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Saxophonist Caleb Wheeler Curtis and pianist Jason Moran celebrate the release of their album Incantation.",
+   "discipline": "Music",
+   "genre": "jazz",
+   "url": "https://www.nationalsawdust.org/event/caleb-wheeler-curtis-jason-moran-incantation-album-release-celebration",
+   "notes": "",
    "free": false
   },
   {
@@ -13010,23 +10036,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new work",
    "url": "https://newyorklivearts.org/event/condolence-or-a-rug-an-elf/",
-   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.; also listed by New York Live Arts",
-   "free": false,
-   "also": [
-    "New York Live Arts"
-   ]
+   "notes": "Page gives the run as Dec 10–12, 2026; individual showtimes not stated.",
+   "free": false
   },
   {
    "date": "2026-12-13",
    "time": "10:30 AM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -13035,7 +10058,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -13052,11 +10075,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-13",
@@ -13068,7 +10088,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "kids music",
    "url": "https://www.viewcy.com/event/princess_backpack__b_2",
-   "notes": "Family show; doors 10:30 AM; $10 adv / $15 door / $35 family of four",
+   "notes": "Family show; doors 10:30 AM; $10 adv / $15 door / $35 family of four; from previous update",
    "free": false
   },
   {
@@ -13081,7 +10101,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -13089,12 +10109,12 @@ window.EVENTS = {
    "time": "12:00 PM",
    "title": "December Youngblood Sunday Brunch",
    "org": "Ensemble Studio Theatre",
-   "location": "Ensemble Studio Theatre, 545 W 52nd Street",
-   "description": "Sunday brunch with a breakfast buffet and five new short plays by members of EST's Youngblood playwrights group.",
+   "location": "Ensemble Studio Theatre, 545 W 52nd Street, 2nd Floor",
+   "description": "Holiday-themed brunch buffet followed by five new short plays by up-and-coming Youngblood playwrights.",
    "discipline": "Theater",
    "genre": "new short plays",
    "url": "https://www.ensemblestudiotheatre.org/show-details/december-youngblood-sunday-brunch",
-   "notes": "Ticketed",
+   "notes": "Brunch at noon; the plays begin at 1 PM; Ticketed",
    "free": false
   },
   {
@@ -13107,7 +10127,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -13120,11 +10140,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-13",
@@ -13136,7 +10153,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13149,7 +10166,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -13157,16 +10174,13 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Song of the Anchorite, A Matter of Time and Grace.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121326-mat",
-   "notes": "Listing mentions a book signing; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
+   "notes": "Tagged Book Signing",
+   "free": false
   },
   {
    "date": "2026-12-13",
@@ -13178,33 +10192,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "operatic musical",
    "url": "https://www.aaartsalliance.org/events/lifeview-a-new-operatic-musical-off-broadway",
-   "notes": "sliding-scale tickets",
+   "notes": "sliding-scale tickets; from previous update",
    "free": false
   },
   {
    "date": "2026-12-13",
    "time": "2:00 PM",
-   "title": "I'mPossible Holiday Wonders",
+   "title": "I’mPossible Holiday Wonders",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
-   "description": "Holiday circus show featuring multi-abled artists, with live music and storytelling.",
+   "location": "BAM",
+   "description": "Holiday circus show featuring multi-abled artists, live music and storytelling.",
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "https://www.bam.org/holiday/2026/impossible",
-   "notes": "All ages",
-   "free": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "2:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
+   "notes": "",
    "free": false
   },
   {
@@ -13217,7 +10218,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical holiday",
    "url": "https://kupferbergcenter.org/event/qso-12132026/",
-   "notes": "Billed as a fundraiser concert; tickets sold via Zeffy",
+   "notes": "Billed as a fundraiser concert; tickets sold via Zeffy; from previous update",
    "free": false
   },
   {
@@ -13226,11 +10227,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -13282,7 +10283,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13295,7 +10296,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13308,7 +10309,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Puerto Rican holiday music",
    "url": "https://app.arts-people.com/index.php?show=342336",
-   "notes": "Songs in Spanish, narration in English",
+   "notes": "Songs in Spanish, narration in English; from previous update",
    "free": false
   },
   {
@@ -13321,7 +10322,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.joyce.org/performances/tao-dance-theater-jwfy",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13347,23 +10348,20 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "family dance with live orchestra",
    "url": "https://www.danceheginbotham.org/events-1/2026/12/5-peter-and-the-wolf",
-   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Presented by Works & Process at Guggenheim New York; 30-minute piece; conducted by Michael P; Atkinson",
+   "free": false
   },
   {
    "date": "2026-12-13",
    "time": "3:00 PM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -13372,7 +10370,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -13389,7 +10387,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -13402,7 +10400,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "family theater",
    "url": "https://www.lehmancenter.org/events/magic-school-bus-live",
-   "notes": "Details taken from the events listing only",
+   "notes": "Details taken from the events listing only; from previous update",
    "free": false
   },
   {
@@ -13415,7 +10413,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13428,7 +10426,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -13441,7 +10439,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -13454,7 +10452,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "holiday",
    "url": "https://newmusicusa.org/events/bkcms-holiday-fest-2026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13467,7 +10465,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -13480,7 +10478,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "musical",
    "url": "https://repertorio.nyc/show/1369/la-llamada",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13493,7 +10491,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://tickets.nyu.edu/sortileges",
-   "notes": "Listed as NYU Campus Event; specific venue not stated",
+   "notes": "Listed as NYU Campus Event; specific venue not stated; from previous update",
    "free": false
   },
   {
@@ -13506,7 +10504,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://thetanknyc.org/calendar-1/francesco",
-   "notes": "first date listed only; No description given on page",
+   "notes": "first date listed only; No description given on page; from previous update",
    "free": false
   },
   {
@@ -13519,7 +10517,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "one-act plays",
    "url": "https://thetanknyc.org/calendar-1/2026/12/13/michael-a-jones-presents-original-one-acts",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -13532,7 +10530,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13545,7 +10543,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "ballet",
    "url": "",
-   "notes": "Once Upon a Ballet family production",
+   "notes": "Once Upon a Ballet family production; from previous update",
    "free": false
   },
   {
@@ -13554,7 +10552,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -13567,24 +10565,11 @@ window.EVENTS = {
    "title": "En Comunidad: Holiday Family Fiesta",
    "org": "Flamenco Vivo Carlota Santana",
    "location": "Triad Theater, 158 W. 72nd St., New York, NY 10023",
-   "description": "An afternoon of flamenco music and dance featuring students, emerging dancers and professionals, co-directed by Olyda Espinal and Arielle Rosales. Families can join in singing traditional villancicos.",
+   "description": "An afternoon of flamenco music and dance featuring students, emerging dancers and professionals, co-directed by Olyda Espinal and Arielle Rosales. Families can learn to sing traditional villancicos.",
    "discipline": "Dance",
    "genre": "flamenco",
    "url": "https://flamenco-vivo.org/event/en-comunidad-holiday-family-fiesta-dec-13/",
-   "notes": "Tiered pricing ($5 to $50, choose what works for you); family-friendly; pass holders can reserve tickets",
-   "free": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "Sliding-scale pricing ($5/$15/$30/$50); family-friendly; audience sing-along portion",
    "free": false
   },
   {
@@ -13597,7 +10582,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical choral",
    "url": "https://kupferbergcenter.org/event/qccs-12132026/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13610,7 +10595,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "street dance / hip hop",
    "url": "https://newmusicusa.org/events/layerhythm-presents-triple-thread-street-dance-x-rap-x-beats/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13634,8 +10619,8 @@ window.EVENTS = {
    "location": "Alice Tully Hall",
    "description": "Performance of Bach's Brandenburg Concertos.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
    "notes": "",
    "free": false
   },
@@ -13649,7 +10634,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -13662,7 +10647,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13683,12 +10668,12 @@ window.EVENTS = {
    "time": "7:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "An all-Ailey program: Memoria, Pas de Duke, Cry and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121326-eve",
-   "notes": "All Ailey",
+   "notes": "Tagged All Ailey",
    "free": false
   },
   {
@@ -13701,33 +10686,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "operatic musical",
    "url": "https://www.aaartsalliance.org/events/lifeview-a-new-operatic-musical-off-broadway",
-   "notes": "sliding-scale tickets",
+   "notes": "sliding-scale tickets; from previous update",
    "free": false
   },
   {
    "date": "2026-12-13",
    "time": "7:00 PM",
-   "title": "MONO NO AWARE: A Catalogue of Fragility, 2026 by Nandini Sikand & Andy Smith",
+   "title": "@CPR | MONO NO AWARE: A Catalogue of Fragility, 2026 by Nandini Sikand & Andy Smith",
    "org": "Center for Performance Research",
-   "location": "CPR – Center for Performance Research",
-   "description": "An @CPR presentation of a work by Nandini Sikand and Andy Smith. The listing gives no further description.",
-   "discipline": "Multidisciplinary",
+   "location": "Center for Performance Research",
+   "description": "MONO NO AWARE: A Catalogue of Fragility, 2026, a work by Nandini Sikand and Andy Smith presented at CPR. The listing gives no further description.",
+   "discipline": "Other",
    "genre": "",
    "url": "https://www.cprnyc.org/events/mononoaware-dec13",
-   "notes": "Only listing-page details available; Ends 8:00 PM",
-   "free": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
+   "notes": "Only date/time/title on the listing; no price stated; Listed end time 8:00 PM",
    "free": false
   },
   {
@@ -13740,7 +10712,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "piano / jazz",
    "url": "https://newmusicusa.org/events/composers-concordance-presents-adam-holzman-solo-piano/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13753,7 +10725,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dance-theater",
    "url": "https://thetanknyc.org/calendar-1/echo",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -13766,7 +10738,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "political comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/9/29/cherubspring",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -13779,7 +10751,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical / holiday",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13792,7 +10764,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "festival",
    "url": "https://thewildproject.org/performances/international-human-rights-arts-festival/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13800,8 +10772,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "An Exercise In Vulnerability",
    "org": "JACK Arts",
-   "location": "JACK, Brooklyn",
-   "description": "Brandon JonesMooney's solo work about a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
+   "location": "JACK, 20 Putnam Ave, Brooklyn, NY 11238",
+   "description": "Brandon JonesMooney's solo piece follows a Black man from Oakland seeking joy and purpose, framed as a love letter to his community.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.jackny.org/brandonjonesmooney-anexerciseinvulnerability",
@@ -13831,7 +10803,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "bluegrass",
    "url": "https://www.viewcy.com/event/michael_daves__jacob_2",
-   "notes": "Doors 7:30 PM; tickets $25",
+   "notes": "Doors 7:30 PM; tickets $25; from previous update",
    "free": false
   },
   {
@@ -13844,7 +10816,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -13857,7 +10829,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/sheets",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -13870,7 +10842,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Mexican folkloric dance",
    "url": "https://elmuseo.org/event/navidad-by-calpulli-mexican-dance-company/",
-   "notes": "Start time not stated on page.",
+   "notes": "Start time not stated on page.; from previous update",
    "free": false
   },
   {
@@ -13883,7 +10855,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "radio play",
    "url": "https://nationalblacktheatre.org/event/home-going/",
-   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.",
+   "notes": "Dates Dec 10–13 come from the season page; time and venue not stated.; from previous update",
    "free": false
   },
   {
@@ -13922,7 +10894,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz jam session",
    "url": "https://jmih.org/event/monday-night-jam-hosted-by-jfa-3/",
-   "notes": "Open jam; session runs 6:00-8:30 PM; Monthly series; only this date listed on the page",
+   "notes": "Open jam; session runs 6:00-8:30 PM; Monthly series; only this date listed on the page; from previous update",
    "free": true
   },
   {
@@ -13954,14 +10926,14 @@ window.EVENTS = {
   {
    "date": "2026-12-14",
    "time": "7:30 PM",
-   "title": "The JACKie Kennedy Center Presents HOLIDAY ON ICE",
+   "title": "Holiday on Ice (The JACKie Kennedy Center presents STEWDIO ZERO)",
    "org": "JACK Arts",
-   "location": "JACK, Brooklyn",
+   "location": "JACK",
    "description": "An irreverent holiday evening of musical theater from Brooklyn's STEWDIO ZERO troupe, led by Stew Stewart.",
    "discipline": "Theater",
    "genre": "musical theater",
    "url": "https://www.jackny.org/stewdiozero-holidayonice",
-   "notes": "Resident artist series; Masks required",
+   "notes": "Resident artist series; masks required; Venue address not stated on this page",
    "free": false
   },
   {
@@ -14013,7 +10985,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "musical theater songwriters concert",
    "url": "",
-   "notes": "Date listed on the Pasek & Paul page; time and ticket details not yet given.",
+   "notes": "Date listed on the Pasek & Paul page; time and ticket details not yet given.; from previous update",
    "free": false
   },
   {
@@ -14039,7 +11011,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/291/en-el-tiempo-de-las-mariposas",
-   "notes": "Weekday morning showtime; possibly a school matinee (not stated)",
+   "notes": "Weekday morning showtime; possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -14058,19 +11030,6 @@ window.EVENTS = {
   {
    "date": "2026-12-15",
    "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-15",
-   "time": "7:00 PM",
    "title": "The Dead, 1904",
    "org": "Irish Repertory Theatre",
    "location": "The American Irish Historical Society",
@@ -14078,7 +11037,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -14091,7 +11050,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14104,7 +11063,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14117,7 +11076,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -14130,7 +11089,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14143,7 +11102,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged readings",
    "url": "https://www.eventbrite.com/e/new-federal-theatres-solo-performance-collective-readings-tickets-2004652784442?aff=oddtdtcreator",
-   "notes": "Page does not say which plays are read on which night",
+   "notes": "Page does not say which plays are read on which night; from previous update",
    "free": false
   },
   {
@@ -14156,7 +11115,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14169,7 +11128,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14182,7 +11141,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -14195,7 +11154,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14208,7 +11167,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14221,7 +11180,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://thetanknyc.org/calendar-1/francesco",
-   "notes": "first date listed only; No description given on page",
+   "notes": "first date listed only; No description given on page; from previous update",
    "free": false
   },
   {
@@ -14234,7 +11193,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/12/daughterhood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -14247,7 +11206,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "staged readings of new short plays",
    "url": "https://www.theworkingtheater.org/theaterworks2026",
-   "notes": "Reservation required but doesn't guarantee a seat; first-come seating; Venue not stated on page; NYC location assumed from program description (NYC stage); Price not stated",
+   "notes": "Reservation required but doesn't guarantee a seat; first-come seating; Venue not stated on page; NYC location assumed from program description (NYC stage); Price not stated; from previous update",
    "free": false
   },
   {
@@ -14255,16 +11214,13 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Song of the Anchorite, A Matter of Time and Grace.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121526",
-   "notes": "also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
+   "notes": "",
+   "free": false
   },
   {
    "date": "2026-12-15",
@@ -14274,8 +11230,8 @@ window.EVENTS = {
    "location": "Alice Tully Hall",
    "description": "Performance of Bach's Brandenburg Concertos.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
    "notes": "",
    "free": false
   },
@@ -14289,7 +11245,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/marc-andre-hamelin/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14302,7 +11258,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Baroque / classical",
    "url": "https://www.mastervoices.org/events/celebratinghandel/",
-   "notes": "Tickets from $29 including fees; A separate paid benefit reception follows",
+   "notes": "Tickets from $29 including fees; A separate paid benefit reception follows; from previous update",
    "free": false
   },
   {
@@ -14315,7 +11271,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14341,7 +11297,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "talent show",
    "url": "https://tickets.nyu.edu/elfnasdfnefneaifneifnw",
-   "notes": "Sold out",
+   "notes": "Sold out; from previous update",
    "free": false
   },
   {
@@ -14354,7 +11310,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "open mic / variety",
    "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
+   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page; from previous update",
    "free": false
   },
   {
@@ -14367,7 +11323,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/sheets",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -14380,7 +11336,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/eveadam",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -14393,7 +11349,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Mexican folkloric dance",
    "url": "https://elmuseo.org/event/navidad-by-calpulli-mexican-dance-company/",
-   "notes": "Start time not stated on page.",
+   "notes": "Start time not stated on page.; from previous update",
    "free": false
   },
   {
@@ -14406,11 +11362,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "Page lists the run as December 15 - January 3, 2027 without individual dates or showtimes; only the first date is listed. Times not stated.; also listed by The Joyce Theater",
-   "free": false,
-   "also": [
-    "The Joyce Theater"
-   ]
+   "notes": "Page lists the run as December 15 - January 3, 2027 without individual dates or showtimes; only the first date is listed. Times not stated.",
+   "free": false
   },
   {
    "date": "2026-12-16",
@@ -14422,7 +11375,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -14435,7 +11388,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -14444,7 +11397,7 @@ window.EVENTS = {
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
@@ -14461,7 +11414,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -14474,7 +11427,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14487,7 +11440,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14500,7 +11453,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14513,7 +11466,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -14532,40 +11485,14 @@ window.EVENTS = {
   {
    "date": "2026-12-16",
    "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "7:00 PM",
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -14578,7 +11505,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -14591,7 +11518,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14604,7 +11531,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14613,11 +11540,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -14630,7 +11557,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -14643,7 +11570,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14656,7 +11583,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14669,7 +11596,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Afterwords panel discussion is marked for this date",
+   "notes": "Afterwords panel discussion is marked for this date; from previous update",
    "free": false
   },
   {
@@ -14682,7 +11609,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical chamber",
    "url": "https://oslmusic.org/calendar/2026/12/16/hildegard-von-bingen-and-sofia-gubaidulina-7pm/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14695,7 +11622,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -14708,7 +11635,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14721,7 +11648,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14734,7 +11661,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -14747,7 +11674,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -14760,7 +11687,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "one-act plays",
    "url": "https://thetanknyc.org/calendar-1/2026/12/13/michael-a-jones-presents-original-one-acts",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -14773,7 +11700,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.yarnwire.org/events/livefromtroutmandec",
-   "notes": "RSVP via Eventbrite; page for this date does not state price",
+   "notes": "RSVP via Eventbrite; page for this date does not state price; from previous update",
    "free": false
   },
   {
@@ -14781,27 +11708,11 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of Blink of an Eye, Song of the Anchorite, A Matter of Time and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121626",
-   "notes": "also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "time": "7:30 PM",
-   "title": "National Sawdust Presents: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Intimate Silkroad Ensemble series concert with Yacouba Sissoko and Mike Block duo, plus Maeve Gilchrist and Seamus Egan.",
-   "discipline": "Music",
-   "genre": "world music",
-   "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
    "notes": "",
    "free": false
   },
@@ -14828,7 +11739,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14841,7 +11752,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -14854,7 +11765,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://thetanknyc.org/calendar-1/2026/12/16/there-are-no-pictures-of-us",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -14867,7 +11778,20 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "variety",
    "url": "https://tickets.frigid.nyc/event/6897:476",
-   "notes": "Monthly Nightcap series; start time not stated.",
+   "notes": "Monthly Nightcap series; start time not stated.; from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "",
+   "title": "National Sawdust Presents: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Intimate Silkroad Ensemble series concert with Yacouba Sissoko and Mike Block duo, plus Maeve Gilchrist and Seamus Egan.",
+   "discipline": "Music",
+   "genre": "world music",
+   "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
+   "notes": "",
    "free": false
   },
   {
@@ -14919,7 +11843,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -14938,40 +11862,14 @@ window.EVENTS = {
   {
    "date": "2026-12-17",
    "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:00 PM",
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -14984,7 +11882,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -14997,7 +11895,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15006,11 +11904,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -15023,7 +11921,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15036,7 +11934,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -15049,7 +11947,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/etudes/",
-   "notes": "Listed as a showing",
+   "notes": "Listed as a showing; from previous update",
    "free": true
   },
   {
@@ -15062,7 +11960,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15075,7 +11973,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -15088,7 +11986,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15101,7 +11999,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15114,7 +12012,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -15127,7 +12025,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15140,7 +12038,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "comedy",
    "url": "https://www.queenstheatre.org/events/holiday-b-side-4xx3",
-   "notes": "Part of B-Side Series; categorized as comedy",
+   "notes": "Part of B-Side Series; categorized as comedy; from previous update",
    "free": false
   },
   {
@@ -15153,7 +12051,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15166,7 +12064,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -15179,7 +12077,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15192,7 +12090,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/eveadam",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15200,12 +12098,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Hymn and Power of Love.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121726",
-   "notes": "All New Works",
+   "notes": "Tagged All New Works",
    "free": false
   },
   {
@@ -15218,7 +12116,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15231,7 +12129,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/zachary-wilder-rob-mounsey/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15244,7 +12142,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "choral / holiday",
    "url": "https://newmusicusa.org/events/classics-for-christmas-a-ceremony-of-carols/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15270,7 +12168,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15283,7 +12181,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "experimental",
    "url": "https://roulette.org/event/ka-baird-chris-ryan-williams-leila-bordreuil-luke-stewart/",
-   "notes": "Record release; tickets $25",
+   "notes": "Record release; tickets $25; from previous update",
    "free": false
   },
   {
@@ -15296,7 +12194,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / Connie Converse tribute",
    "url": "https://www.viewcy.com/event/katie_martucci__jaco",
-   "notes": "Doors 8 PM; $20 adv / $25 door",
+   "notes": "Doors 8 PM; $20 adv / $25 door; from previous update",
    "free": false
   },
   {
@@ -15309,7 +12207,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -15322,7 +12220,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/10/20/sheets",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15331,11 +12229,11 @@ window.EVENTS = {
    "title": "Open Working Rehearsal: The New York Pops – Sleigh Bells Ring",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "Public open working rehearsal for The New York Pops' holiday program Sleigh Bells Ring.",
+   "description": "Open working rehearsal of The New York Pops' holiday program Sleigh Bells Ring.",
    "discipline": "Music",
-   "genre": "pops / holiday",
+   "genre": "pops orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/18/open-working-rehearsal-the-new-york-pops-0300pm",
-   "notes": "Open working rehearsal",
+   "notes": "Open rehearsal; admission details not stated on listing",
    "free": false
   },
   {
@@ -15357,7 +12255,7 @@ window.EVENTS = {
    "title": "Fridays in Arnhold: Stephanie Shin",
    "org": "92NY Harkness Dance Center",
    "location": "92NY, Lexington Avenue at 92nd St",
-   "description": "An intimate first look at Stephanie Shin's newest work, Teeny Tiny.",
+   "description": "An intimate first-access look at Stephanie Shin's newest work, Teeny Tiny.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.92ny.org/event/fridays-in-arnhold-stephanie-shin",
@@ -15367,40 +12265,14 @@ window.EVENTS = {
   {
    "date": "2026-12-18",
    "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-18",
-   "time": "7:00 PM",
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-18",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -15413,7 +12285,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -15426,7 +12298,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-secret-diary-of-mrs-santa",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15439,7 +12311,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15448,11 +12320,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -15465,7 +12337,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15478,7 +12350,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -15504,7 +12376,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -15517,7 +12389,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15530,7 +12402,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -15543,7 +12415,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15556,7 +12428,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15569,7 +12441,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15595,7 +12467,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -15608,7 +12480,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15616,8 +12488,8 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Difference Between and Grace.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121826",
@@ -15632,8 +12504,8 @@ window.EVENTS = {
    "location": "Alice Tully Hall",
    "description": "Performance of Bach's Brandenburg Concertos.",
    "discipline": "Music",
-   "genre": "Baroque",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
+   "genre": "baroque",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/the-brandenburg-concertos",
    "notes": "",
    "free": false
   },
@@ -15643,7 +12515,7 @@ window.EVENTS = {
    "title": "Juliette Mapp + Vicky Shick",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "Longtime friends each present a piece: Mapp's solo Another Free Day and Shick's ensemble collage Including You, with objects by Jon Kinzel.",
+   "description": "Longtime friends Juliette Mapp (solo Another Free Day) and Vicky Shick (group work Including You) each present a piece.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://danspaceproject.org/calendar/fw2026-mapp-shick/",
@@ -15660,7 +12532,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15673,7 +12545,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/not-this-again/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15699,7 +12571,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15712,7 +12584,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15721,9 +12593,9 @@ window.EVENTS = {
    "title": "The New York Pops: Sleigh Bells Ring",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "The New York Pops perform a holiday program, Sleigh Bells Ring.",
+   "description": "The New York Pops perform a holiday program.",
    "discipline": "Music",
-   "genre": "pops / holiday",
+   "genre": "pops orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/18/the-new-york-pops-0800pm",
    "notes": "",
    "free": false
@@ -15738,7 +12610,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "salsa",
    "url": "https://kupferbergcenter.org/event/sho/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15751,7 +12623,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15764,7 +12636,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15773,7 +12645,7 @@ window.EVENTS = {
    "title": "esperanza spalding",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "Late-evening concert by esperanza spalding.",
+   "description": "Late-night concert by esperanza spalding.",
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.carnegiehall.org/calendar/2026/12/18/esperanza-spalding-0900pm",
@@ -15790,7 +12662,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/eveadam",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15803,7 +12675,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/12/daughterhood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -15811,12 +12683,12 @@ window.EVENTS = {
    "time": "10:30 AM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -15825,12 +12697,25 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
    "notes": "Atlantic for Kids",
    "free": false
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:00 PM",
+   "title": "Apollo Homecoming: Culture in Motion Boost Bus Stage",
+   "org": "Apollo Theater",
+   "location": "Culture in Motion Boost Bus Stage, 125th Street, Harlem (Apollo Historic Theater, 253 West 125th Street)",
+   "description": "Afternoon of free outdoor live performances including Roadshow DJ Battles, Amateur Night winners and Harlem-based artists as part of the Apollo's community day.",
+   "discipline": "Multidisciplinary",
+   "genre": "community celebration, DJ and live performance",
+   "url": "https://www.apollotheater.org/apollo-homecoming",
+   "notes": "Runs 12:00–5:00 PM; Separate registration-required theater tours are excluded (registration full)",
+   "free": true
   },
   {
    "date": "2026-12-19",
@@ -15842,7 +12727,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -15855,7 +12740,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "family rock concert",
    "url": "https://www.queenstheatre.org/events/the-great-holiday-rock-show-4mm3",
-   "notes": "Family show",
+   "notes": "Family show; from previous update",
    "free": false
   },
   {
@@ -15863,8 +12748,8 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Family matinee with Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121926-mat",
@@ -15877,24 +12762,11 @@ window.EVENTS = {
    "title": "Sri Lankan Dance Academy of NY's End of Year Recital",
    "org": "Center for Traditional Music and Dance",
    "location": "Christ Episcopal Church",
-   "description": "End-of-year recital by students of the Sri Lankan Dance Academy of NY.",
+   "description": "Year-end recital by the Sri Lankan Dance Academy of NY.",
    "discipline": "Dance",
    "genre": "Sri Lankan dance",
    "url": "https://ctmd.org/events/sri-lankan-dance-academy-of-nys-end-of-year-recital/",
-   "notes": "Listed 2:00-4:00 pm; Address not stated on the listing",
-   "free": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "2:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
+   "notes": "Listed 2:00-4:00 pm; price not stated; city not stated on listing",
    "free": false
   },
   {
@@ -15907,7 +12779,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-secret-diary-of-mrs-santa",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15920,7 +12792,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -15933,7 +12805,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15946,7 +12818,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15959,7 +12831,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -15972,7 +12844,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15985,7 +12857,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -15998,7 +12870,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16011,7 +12883,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16033,11 +12905,11 @@ window.EVENTS = {
    "title": "Conrad Tao: A Well-Being Concert",
    "org": "Carnegie Hall",
    "location": "Resnick Education Wing, Carnegie Hall",
-   "description": "Pianist Conrad Tao performs in a Well-Being Concert.",
+   "description": "Well-Being Concert featuring Conrad Tao.",
    "discipline": "Music",
    "genre": "classical",
    "url": "https://www.carnegiehall.org/calendar/2026/12/19/conrad-tao-0230pm",
-   "notes": "Part of Well-Being Concert series",
+   "notes": "",
    "free": false
   },
   {
@@ -16045,12 +12917,12 @@ window.EVENTS = {
    "time": "3:00 PM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -16059,11 +12931,11 @@ window.EVENTS = {
    "title": "DraftWork: Iliana Penichet-Ramírez + Joel Watson",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "Work-in-development showings by Iliana Penichet-Ramírez and Joel Watson, followed by a conversation with the artists, curator and audience.",
+   "description": "Work-in-development showings by Iliana Penichet-Ramírez and Joel Watson, followed by a discussion with the audience.",
    "discipline": "Dance",
    "genre": "work-in-progress showing",
    "url": "https://danspaceproject.org/calendar/draftwork-dec-fw26/",
-   "notes": "RSVP required; post-show discussion",
+   "notes": "Work-in-development showing; RSVP required; followed by conversation",
    "free": true
   },
   {
@@ -16076,7 +12948,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -16089,7 +12961,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16102,7 +12974,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -16111,24 +12983,11 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
    "notes": "Atlantic for Kids",
-   "free": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "4:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -16141,7 +13000,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "family folk",
    "url": "https://www.viewcy.com/event/elizabeth_mitchell",
-   "notes": "Doors 3:30 PM; kids $15, adults $25",
+   "notes": "Doors 3:30 PM; kids $15, adults $25; from previous update",
    "free": false
   },
   {
@@ -16150,11 +13009,11 @@ window.EVENTS = {
    "title": "Conrad Tao: A Well-Being Concert",
    "org": "Carnegie Hall",
    "location": "Resnick Education Wing, Carnegie Hall",
-   "description": "Pianist Conrad Tao performs in a Well-Being Concert.",
+   "description": "Well-Being Concert featuring Conrad Tao.",
    "discipline": "Music",
    "genre": "classical",
    "url": "https://www.carnegiehall.org/calendar/2026/12/19/conrad-tao-0500pm",
-   "notes": "Part of Well-Being Concert series",
+   "notes": "",
    "free": false
   },
   {
@@ -16167,7 +13026,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -16180,7 +13039,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Includes talk-back; Venue not stated on page",
+   "notes": "Includes talk-back; Venue not stated on page; from previous update",
    "free": false
   },
   {
@@ -16199,40 +13058,14 @@ window.EVENTS = {
   {
    "date": "2026-12-19",
    "time": "7:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "7:00 PM",
    "title": "The Matter of the Disappearance of Michael Anthony Smith, Jr.",
    "org": "En Garde Arts",
    "location": "Theatre Row - Theater Four, 410 W 42nd St, New York, NY 10036",
-   "description": "World premiere play about a soldier presumed dead who returns to his family, blending projections and live performance. Written by Bill Martin, directed by Seth Bockley.",
+   "description": "World premiere drama by Bill Martin about a soldier presumed dead who returns to his family, with projections and live performance.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://theatrerow.ludus.com/200547207",
    "notes": "Closing night",
-   "free": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "7:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Not created for children",
    "free": false
   },
   {
@@ -16245,7 +13078,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-secret-diary-of-mrs-santa",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16258,7 +13091,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16267,11 +13100,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -16284,7 +13117,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "new music",
    "url": "https://newmusicusa.org/events/composers-concordance-presents-centuries-trio/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16297,7 +13130,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -16310,7 +13143,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16323,7 +13156,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16336,7 +13169,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16362,7 +13195,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -16375,7 +13208,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/2026/11/10/tellmeimgood",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -16388,7 +13221,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "one-act plays",
    "url": "https://thetanknyc.org/calendar-1/2026/12/13/michael-a-jones-presents-original-one-acts",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -16401,7 +13234,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/eveadam",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -16409,16 +13242,13 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of Blink of an Eye, Song of the Anchorite, A Matter of Time and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-121926-eve",
-   "notes": "also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
+   "notes": "",
+   "free": false
   },
   {
    "date": "2026-12-19",
@@ -16426,7 +13256,7 @@ window.EVENTS = {
    "title": "Juliette Mapp + Vicky Shick",
    "org": "Danspace Project",
    "location": "Danspace Project, St. Mark's Church, 131 East 10th St.",
-   "description": "Longtime friends each present a piece: Mapp's solo Another Free Day and Shick's ensemble collage Including You, with objects by Jon Kinzel.",
+   "description": "Longtime friends Juliette Mapp (solo Another Free Day) and Vicky Shick (group work Including You) each present a piece.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://danspaceproject.org/calendar/fw2026-mapp-shick/",
@@ -16443,7 +13273,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16456,7 +13286,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/not-this-again/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16482,7 +13312,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16495,7 +13325,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16504,9 +13334,9 @@ window.EVENTS = {
    "title": "The New York Pops: Sleigh Bells Ring",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "The New York Pops perform a holiday program, Sleigh Bells Ring.",
+   "description": "The New York Pops perform a holiday program.",
    "discipline": "Music",
-   "genre": "pops / holiday",
+   "genre": "pops orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/19/the-new-york-pops-0800pm",
    "notes": "",
    "free": false
@@ -16517,11 +13347,11 @@ window.EVENTS = {
    "title": "Leila Bordreuil: Numinosum",
    "org": "ISSUE Project Room",
    "location": "ISSUE Project Room, 22 Boerum Place, Brooklyn 11201",
-   "description": "Cellist-composer Leila Bordreuil leads a work treating resonance itself as the main instrument, closing ISSUE's 2026 season.",
+   "description": "French cellist and composer Leila Bordreuil presents Numinosum, treating resonance as the primary instrument; it closes ISSUE's 2026 season.",
    "discipline": "Music",
-   "genre": "experimental",
+   "genre": "experimental cello / composition",
    "url": "https://issueprojectroom.org/event/leila-bordreuil-numinosum",
-   "notes": "Closes the 2026 season",
+   "notes": "",
    "free": false
   },
   {
@@ -16534,7 +13364,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16547,7 +13377,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -16560,7 +13390,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16573,7 +13403,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16586,7 +13416,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16599,7 +13429,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://thetanknyc.org/calendar-1/2026/12/16/there-are-no-pictures-of-us",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -16612,7 +13442,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "family variety",
    "url": "https://lamama.org/the-la-mama-familys-winter-wonderland-performance/",
-   "notes": "La MaMa Kids; family event; time not stated",
+   "notes": "La MaMa Kids; family event; time not stated; from previous update",
    "free": false
   },
   {
@@ -16625,7 +13455,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.louisarmstronghouse.org/event-details/sullivan-fortner/",
-   "notes": "Page gives only 'December 19' (no year, time or price); year inferred from the upcoming-events list. Details to come via newsletter.",
+   "notes": "Page gives only 'December 19' (no year, time or price); year inferred from the upcoming-events list. Details to come via newsletter.; from previous update",
    "free": false
   },
   {
@@ -16633,12 +13463,12 @@ window.EVENTS = {
    "time": "10:30 AM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -16647,7 +13477,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -16664,7 +13494,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -16677,7 +13507,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16685,51 +13515,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122026-mat",
-   "notes": "Listing mentions a book signing",
-   "free": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
    "location": "New York City Center",
-   "description": "Ailey's company performs a mixed bill featuring Jamar Roberts' world premiere Power of Love and the signature Revelations.",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122026-mat",
-   "notes": "Repertory: Power of Love; Revelations; Page also lists a Book Signing",
-   "free": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "2:00 PM",
-   "title": "Penelope",
-   "org": "Classic Stage Company",
-   "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
-   "discipline": "Theater",
-   "genre": "new musical",
-   "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "2:00 PM",
-   "title": "Arias with a Twist",
-   "org": "HERE",
-   "location": "Dorothy B. Williams Theatre, HERE Arts Center, 145 6th Avenue, New York, NY 10013",
-   "description": "Joey Arias's voice meets Basil Twist's inventive puppetry in a cabaret-meets-fever-dream spectacle. Adults-oriented show.",
-   "discipline": "Theater",
-   "genre": "puppetry cabaret",
-   "url": "https://here.org/shows/arias-with-a-twist-2026/",
-   "notes": "Closing performance; Not created for children",
+   "notes": "Tagged Book Signing",
    "free": false
   },
   {
@@ -16742,7 +13533,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16751,11 +13542,11 @@ window.EVENTS = {
    "title": "Saigon",
    "org": "L'Alliance New York",
    "location": "St. Ann's Warehouse",
-   "description": "Caroline Guiela Nguyen's play set in a restaurant spanning 1990s France and 1950s Vietnam, following people rebuilding their lives across generations.",
+   "description": "Caroline Guiela Nguyen's play unfolds in a restaurant where people rebuild their lives across generations, set between 1990s France and 1950s Vietnam.",
    "discipline": "Theater",
    "genre": "contemporary French theater",
    "url": "https://lallianceny.org/event/saigon/",
-   "notes": "US premiere; Crossing The Line festival, presented by St; Ann's Warehouse",
+   "notes": "US Premiere; Crossing The Line festival; National Theatre of Strasbourg",
    "free": false
   },
   {
@@ -16768,7 +13559,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16794,7 +13585,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16807,7 +13598,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.primarystages.org/fantasma",
-   "notes": "Closing performance",
+   "notes": "Closing performance; from previous update",
    "free": false
   },
   {
@@ -16820,7 +13611,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16828,12 +13619,12 @@ window.EVENTS = {
    "time": "3:00 PM",
    "title": "Annie",
    "org": "92NY Harkness Dance Center",
-   "location": "92NY, 1395 Lexington Avenue",
-   "description": "A staging of the musical Annie, based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Musical based on Harold Gray's comic strip, featuring songs such as \"Tomorrow.\"",
    "discipline": "Theater",
-   "genre": "musical",
+   "genre": "musical theater",
    "url": "https://www.92ny.org/event/annie",
-   "notes": "",
+   "notes": "only first date shown (Dec 6); time not stated; Venue assumed from page context not explicit",
    "free": false
   },
   {
@@ -16846,7 +13637,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-good-thief",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16859,7 +13650,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16872,7 +13663,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -16885,7 +13676,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo plays",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1C51ED2-CCDD-FEDA-2C782C9EC3648F1C",
-   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date",
+   "notes": "Page gives one shared schedule for both shows; it does not say which show plays on which date; from previous update",
    "free": false
   },
   {
@@ -16898,7 +13689,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
-   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes",
+   "notes": "Sold out (standby line may be available); about 4 hours; 18+ with nudity and graphic sexual scenes; from previous update",
    "free": false
   },
   {
@@ -16911,7 +13702,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16924,7 +13715,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16933,7 +13724,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -16956,14 +13747,14 @@ window.EVENTS = {
   {
    "date": "2026-12-20",
    "time": "5:00 PM",
-   "title": "Joshua Roman, Cello; Camila Meza, Vocals and Guitar; Zane Rodulfo, Percussion: A Well-Being Concert",
+   "title": "Joshua Roman, Cello / Camila Meza, Vocals and Guitar / Zane Rodulfo, Percussion: A Well-Being Concert",
    "org": "Carnegie Hall",
    "location": "Resnick Education Wing, Carnegie Hall",
-   "description": "A trio of cello, vocals/guitar and percussion performs in a Well-Being Concert.",
+   "description": "Well-Being Concert with cellist Joshua Roman, vocalist-guitarist Camila Meza and percussionist Zane Rodulfo.",
    "discipline": "Music",
-   "genre": "crossover",
+   "genre": "",
    "url": "https://www.carnegiehall.org/calendar/2026/12/20/joshua-roman-cello-camila-meza-vocals-and-guitar-zane-rodulfo-percussion-0500pm",
-   "notes": "Part of Well-Being Concert series",
+   "notes": "",
    "free": false
   },
   {
@@ -16976,7 +13767,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -16989,7 +13780,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -17002,7 +13793,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17023,8 +13814,8 @@ window.EVENTS = {
    "time": "7:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of Power of Love, Blink of an Eye and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122026-eve",
@@ -17034,40 +13825,14 @@ window.EVENTS = {
   {
    "date": "2026-12-20",
    "time": "7:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Evening program pairing Power of Love and Blink of an Eye with the closing classic Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122026-eve",
-   "notes": "Repertory: Power of Love; Blink of an Eye; Revelations",
-   "free": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "7:00 PM",
    "title": "Penelope",
    "org": "Classic Stage Company",
    "location": "Classic Stage Company, Lynn F. Angelson Theater, 136 East 13th Street",
-   "description": "New musical starring Grace McLean, with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
+   "description": "New musical starring Grace McLean with music and lyrics by Alex Bechtel, directed by Eva Steinmetz.",
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.classicstage.org/penelope/",
-   "notes": "Only this date is listed as best availability",
-   "free": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "7:00 PM",
-   "title": "The RumbaTap Jam",
-   "org": "Flushing Town Hall",
-   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
-   "description": "A tap jam led by Max Pollak, a tap dancer honored on a USPS Forever Stamp.",
-   "discipline": "Dance",
-   "genre": "tap",
-   "url": "https://www.flushingtownhall.org/show-details/max-pollak-the-rumbatap-jam",
-   "notes": "tickets sold via external site",
+   "notes": "only the date listed as best availability is included; Tickets from $109",
    "free": false
   },
   {
@@ -17080,7 +13845,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz, holiday",
    "url": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17093,7 +13858,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "dark comedy",
    "url": "https://thetanknyc.org/calendar-1/2026/12/9/santa-is-an-a0lamp",
-   "notes": "first date listed only since individual days aren't stated; Mature content",
+   "notes": "first date listed only since individual days aren't stated; Mature content; from previous update",
    "free": false
   },
   {
@@ -17106,7 +13871,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "The RumbaTap Jam",
+   "org": "Flushing Town Hall",
+   "location": "Flushing Town Hall, 137-35 Northern Blvd., Flushing",
+   "description": "Tap jam led by Max Pollak, a tap artist featured on a USPS Forever Stamp.",
+   "discipline": "Dance",
+   "genre": "tap",
+   "url": "https://www.flushingtownhall.org/show-details/max-pollak-the-rumbatap-jam",
+   "notes": "Venue assumed from Flushing Town Hall events listing; tickets sold via external site. Start time not stated.",
    "free": false
   },
   {
@@ -17132,7 +13910,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -17145,7 +13923,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "holiday storytelling with music",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1FC764E-D12C-330A-46586A756A4DB948",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17158,7 +13936,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17171,7 +13949,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz composition",
    "url": "https://jazzgallery.org/calendar/jcs-dec-21-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -17184,7 +13962,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.cthnyc.org/branford-marsalis-quartet/",
-   "notes": "One night only; limited seating; ticketed event that also supports CTH's next chapter",
+   "notes": "One night only; limited seating; ticketed event that also supports CTH's next chapter; from previous update",
    "free": false
   },
   {
@@ -17197,7 +13975,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "holiday variety",
    "url": "https://lamama.org/christmas-in-nickyland-2026/",
-   "notes": "Listed for Dec 21-22",
+   "notes": "Listed for Dec 21-22; from previous update",
    "free": false
   },
   {
@@ -17223,7 +14001,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/anton-kot-youngarts-at-pac-nyc/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
@@ -17236,7 +14014,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -17249,7 +14027,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17262,7 +14040,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -17275,7 +14053,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17288,7 +14066,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "holiday storytelling with music",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1FC764E-D12C-330A-46586A756A4DB948",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17301,7 +14079,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17314,7 +14092,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17327,7 +14105,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17340,7 +14118,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/jamile-dec-22-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -17348,28 +14126,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Program of In the Middle, Somewhat Elevated, Pas de Duke, A Matter of Time and Hymn.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122226",
-   "notes": "All New Works; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
    "location": "New York City Center",
-   "description": "An 'All New Works' program including Forsythe's In The Middle, Somewhat Elevated, Pas de Duke, A Matter of Time and Hymn.",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122226",
-   "notes": "Repertory: In The Middle, Somewhat Elevated; Pas de Duke; A Matter of Time; Hymn; Billed as All New Works",
+   "notes": "Tagged All New Works",
    "free": false
   },
   {
@@ -17382,7 +14144,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17395,7 +14157,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "open mic / variety",
    "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
+   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page; from previous update",
    "free": false
   },
   {
@@ -17408,7 +14170,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "holiday variety",
    "url": "https://lamama.org/christmas-in-nickyland-2026/",
-   "notes": "Listed for Dec 21-22",
+   "notes": "Listed for Dec 21-22; from previous update",
    "free": false
   },
   {
@@ -17429,42 +14191,13 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "An all-Ailey program: Night Creature, A Song For You, Pas de Duke, Cry and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122326-mat",
-   "notes": "All Ailey",
-   "free": false
-  },
-  {
-   "date": "2026-12-23",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
    "location": "New York City Center",
-   "description": "An all-Ailey matinee with Night Creature, A Song For You, Pas de Duke, Cry and Revelations.",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122326-mat",
-   "notes": "Repertory: Night Creature; A Song For You; Pas de Duke; Cry; Revelations; Billed as All Ailey",
+   "notes": "Tagged All Ailey",
    "free": false
-  },
-  {
-   "date": "2026-12-23",
-   "time": "2:00 PM",
-   "title": "The Nutcracker Suite",
-   "org": "Dorrance Dance",
-   "location": "NYU Skirball Center, 566 LaGuardia Place, New York, NY 10012",
-   "description": "Dorrance Dance's tap version of The Nutcracker, set to the Ellington/Strayhorn arrangement of Tchaikovsky, with a large ensemble of tap dancers.",
-   "discipline": "Dance",
-   "genre": "tap dance",
-   "url": "https://www.dorrancedance.com/upcoming-shows/nyu-skirball",
-   "notes": "also listed by Skirball Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Skirball Center for the Performing Arts"
-   ]
   },
   {
    "date": "2026-12-23",
@@ -17476,7 +14209,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17489,7 +14222,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -17502,7 +14235,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17515,7 +14248,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17528,7 +14261,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17541,7 +14274,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "holiday storytelling with music",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1FC764E-D12C-330A-46586A756A4DB948",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17554,7 +14287,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17580,7 +14313,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -17593,7 +14326,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-secret-diary-of-mrs-santa",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17606,7 +14339,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17619,7 +14352,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "holiday storytelling with music",
    "url": "https://www.instantseats.com/index.cfm?fuseaction=home.event&eventID=F1FC764E-D12C-330A-46586A756A4DB948",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17632,7 +14365,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17645,7 +14378,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17658,7 +14391,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz vocal",
    "url": "https://jazzgallery.org/calendar/theo-bleckmann-dec23-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -17666,25 +14399,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performs Power of Love and Revelations.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122326-eve",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-23",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Evening performance of Power of Love and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122326-eve",
-   "notes": "Repertory: Power of Love; Revelations",
    "free": false
   },
   {
@@ -17697,20 +14417,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-23",
-   "time": "7:30 PM",
-   "title": "The Nutcracker Suite: Dorrance Dance",
-   "org": "Skirball Center for the Performing Arts",
-   "location": "NYU Skirball Center, 566 LaGuardia Pl",
-   "description": "Dorrance Dance's take on The Nutcracker Suite in the Skirball Access series.",
-   "discipline": "Dance",
-   "genre": "tap / contemporary dance",
-   "url": "https://tickets.nyu.edu/thenutcrackersuite",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17723,7 +14430,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17736,7 +14443,7 @@ window.EVENTS = {
    "discipline": "Opera",
    "genre": "opera",
    "url": "https://www.metopera.org/season/2026-27-season/samson-et-dalila/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17749,7 +14456,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17762,8 +14469,24 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "",
+   "title": "The Nutcracker Suite",
+   "org": "Dorrance Dance",
+   "location": "NYU Skirball Center, 566 LaGuardia Place, New York, NY 10012",
+   "description": "Dorrance Dance's tap version of The Nutcracker, set to the Ellington/Strayhorn arrangement of Tchaikovsky, with a large ensemble of tap dancers.",
+   "discipline": "Dance",
+   "genre": "tap dance",
+   "url": "https://www.dorrancedance.com/upcoming-shows/nyu-skirball",
+   "notes": "also listed by Skirball Center for the Performing Arts",
+   "free": false,
+   "also": [
+    "Skirball Center for the Performing Arts"
+   ]
   },
   {
    "date": "2026-12-24",
@@ -17775,7 +14498,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17783,25 +14506,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater performance at City Center; program not listed.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs a Christmas Eve matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122426",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-24",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Matinee program of In The Middle, Somewhat Elevated, Difference Between and Grace.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122426",
-   "notes": "Repertory: In The Middle, Somewhat Elevated; Difference Between; Grace",
    "free": false
   },
   {
@@ -17814,7 +14524,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17827,7 +14537,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -17840,7 +14550,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17853,7 +14563,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17866,7 +14576,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "tap / contemporary dance",
    "url": "https://tickets.nyu.edu/thenutcrackersuite",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17879,7 +14589,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17903,7 +14613,7 @@ window.EVENTS = {
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
    "description": "Concert by the New York String Orchestra.",
    "discipline": "Music",
-   "genre": "orchestral",
+   "genre": "classical orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/24/new-york-string-orchestra-0700pm",
    "notes": "",
    "free": false
@@ -17931,7 +14641,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -17939,25 +14649,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Family matinee by Alvin Ailey American Dance Theater at City Center.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122626-mat",
    "notes": "Family Matinee; post-performance Q&A",
-   "free": false
-  },
-  {
-   "date": "2026-12-26",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Family matinee of an all-Ailey bill with Night Creature, A Song For You, Pas de Duke, Cry and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122626-mat",
-   "notes": "Family Matinee with post-performance Q&A; Repertory: Night Creature; A Song For You; Pas de Duke; Cry; Revelations",
    "free": false
   },
   {
@@ -17970,7 +14667,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -17983,7 +14680,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -17996,7 +14693,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18009,7 +14706,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18022,7 +14719,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18035,7 +14732,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "tap / contemporary dance",
    "url": "https://tickets.nyu.edu/thenutcrackersuite",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18048,7 +14745,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18061,7 +14758,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -18087,7 +14784,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18095,28 +14792,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122626-eve",
-   "notes": "All New Works; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "An 'All New Works' evening with In The Middle, Somewhat Elevated, Pas de Duke, A Matter of Time and Hymn.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122626-eve",
-   "notes": "Repertory: In The Middle, Somewhat Elevated; Pas de Duke; A Matter of Time; Hymn; Billed as All New Works",
+   "notes": "Tagged All New Works",
    "free": false
   },
   {
@@ -18129,7 +14810,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18142,7 +14823,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "tap / contemporary dance",
    "url": "https://tickets.nyu.edu/thenutcrackersuite",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18155,7 +14836,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18168,7 +14849,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18181,7 +14862,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -18194,7 +14875,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18207,7 +14888,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18220,7 +14901,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18229,11 +14910,11 @@ window.EVENTS = {
    "title": "Yiddish New York - 13th Annual Festival",
    "org": "Center for Traditional Music and Dance",
    "location": "14th Street Y",
-   "description": "Annual festival of Yiddish culture running December 26-31 at the 14th Street Y and other sites.",
+   "description": "Annual Yiddish culture festival running December 26-31 at the 14th Street Y and elsewhere, with live performances among its programs.",
    "discipline": "Multidisciplinary",
-   "genre": "Yiddish culture",
+   "genre": "Yiddish culture / klezmer",
    "url": "https://ctmd.org/events/yiddish-new-york-13th-annual-festival/",
-   "notes": "Multi-day festival (Dec 26-31); individual performance times not given on the listing page. Entry covers opening date only.",
+   "notes": "Multi-day festival (Dec 26-31); start time and individual performance schedule not stated in this listing; also includes non-performance programs.",
    "free": false
   },
   {
@@ -18246,7 +14927,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -18259,7 +14940,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18267,42 +14948,13 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122726-mat",
    "notes": "",
    "free": false
-  },
-  {
-   "date": "2026-12-27",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Matinee of Power of Love and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122726-mat",
-   "notes": "Repertory: Power of Love; Revelations",
-   "free": false
-  },
-  {
-   "date": "2026-12-27",
-   "time": "2:00 PM",
-   "title": "The Nutcracker Suite",
-   "org": "Dorrance Dance",
-   "location": "NYU Skirball Center, 566 LaGuardia Place, New York, NY 10012",
-   "description": "Dorrance Dance's tap version of The Nutcracker, set to the Ellington/Strayhorn arrangement of Tchaikovsky, with a large ensemble of tap dancers.",
-   "discipline": "Dance",
-   "genre": "tap dance",
-   "url": "https://www.dorrancedance.com/upcoming-shows/nyu-skirball",
-   "notes": "also listed by Skirball Center for the Performing Arts",
-   "free": false,
-   "also": [
-    "Skirball Center for the Performing Arts"
-   ]
   },
   {
    "date": "2026-12-27",
@@ -18314,7 +14966,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18327,7 +14979,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -18340,7 +14992,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18353,7 +15005,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18366,7 +15018,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18379,7 +15031,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18392,7 +15044,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18405,7 +15057,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -18418,7 +15070,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18439,25 +15091,12 @@ window.EVENTS = {
    "time": "7:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122726-eve",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-27",
-   "time": "7:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Evening program of Power of Love, Blink of an Eye and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122726-eve",
-   "notes": "Repertory: Power of Love; Blink of an Eye; Revelations",
    "free": false
   },
   {
@@ -18470,7 +15109,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18483,7 +15122,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18496,7 +15135,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18509,7 +15148,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18522,6 +15161,19 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
+   "notes": "from previous update",
+   "free": false
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "The Nutcracker Suite",
+   "org": "Dorrance Dance",
+   "location": "NYU Skirball Center, 566 LaGuardia Place, New York, NY 10012",
+   "description": "Dorrance Dance's tap version of The Nutcracker, set to the Ellington/Strayhorn arrangement of Tchaikovsky, with a large ensemble of tap dancers.",
+   "discipline": "Dance",
+   "genre": "tap dance",
+   "url": "https://www.dorrancedance.com/upcoming-shows/nyu-skirball",
    "notes": "",
    "free": false
   },
@@ -18535,7 +15187,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18561,7 +15213,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18574,7 +15226,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18587,7 +15239,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18600,7 +15252,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18611,7 +15263,7 @@ window.EVENTS = {
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
    "description": "Concert by the New York String Orchestra.",
    "discipline": "Music",
-   "genre": "orchestral",
+   "genre": "classical orchestra",
    "url": "https://www.carnegiehall.org/calendar/2026/12/28/new-york-string-orchestra-0800pm",
    "notes": "",
    "free": false
@@ -18626,7 +15278,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18639,7 +15291,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18652,7 +15304,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18678,7 +15330,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "",
    "url": "https://pacnyc.org/whats-on/anton-kot-youngarts-at-pac-nyc/",
-   "notes": "RSVP offered",
+   "notes": "RSVP offered; from previous update",
    "free": true
   },
   {
@@ -18691,7 +15343,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18704,7 +15356,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -18717,7 +15369,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18730,7 +15382,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18743,7 +15395,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18751,25 +15403,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater all-Ailey program at City Center.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-122926",
-   "notes": "All Ailey",
-   "free": false
-  },
-  {
-   "date": "2026-12-29",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
    "location": "New York City Center",
-   "description": "An all-Ailey evening featuring Night Creature, A Song For You, Pas de Duke, Cry and Revelations.",
+   "description": "Alvin Ailey American Dance Theater performs at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-122926",
-   "notes": "Repertory: Night Creature; A Song For You; Pas de Duke; Cry; Revelations; Billed as All Ailey",
+   "notes": "Tagged All Ailey",
    "free": false
   },
   {
@@ -18782,7 +15421,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18795,7 +15434,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18808,7 +15447,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18821,7 +15460,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "open mic / variety",
    "url": "https://tickets.frigid.nyc/event/6897:24",
-   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page",
+   "notes": "Every Tuesday, Nov 24 to Dec 29, 2026 per page; from previous update",
    "free": false
   },
   {
@@ -18834,7 +15473,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -18842,25 +15481,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-123026-mat",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-30",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Matinee of In The Middle, Somewhat Elevated, Grace and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-123026-mat",
-   "notes": "Repertory: In The Middle, Somewhat Elevated; Grace; Revelations",
    "free": false
   },
   {
@@ -18873,7 +15499,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18886,7 +15512,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -18899,7 +15525,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18912,7 +15538,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18925,7 +15551,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18938,7 +15564,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -18964,7 +15590,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "Listed as sold out",
+   "notes": "Listed as sold out; from previous update",
    "free": false
   },
   {
@@ -18977,7 +15603,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -18990,7 +15616,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19003,7 +15629,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19011,28 +15637,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-123026-eve",
-   "notes": "All New Works; also listed by Asian American Arts Alliance (A4)",
-   "free": false,
-   "also": [
-    "Asian American Arts Alliance (A4)"
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "An 'All New Works' evening with In The Middle, Somewhat Elevated, Pas de Duke, A Matter of Time and Hymn.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-123026-eve",
-   "notes": "Repertory: In The Middle, Somewhat Elevated; Pas de Duke; A Matter of Time; Hymn; Billed as All New Works",
+   "notes": "Tagged All New Works",
    "free": false
   },
   {
@@ -19045,7 +15655,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19058,7 +15668,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19071,7 +15681,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/a-few-good-men/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19084,7 +15694,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -19097,7 +15707,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://www.lct.org/shows/seven-guitars/",
-   "notes": "entry uses first date in window",
+   "notes": "entry uses first date in window; from previous update",
    "free": false
   },
   {
@@ -19105,25 +15715,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater New Year's Eve matinee at City Center.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater performs a New Year's Eve matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-123126",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2026-12-31",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "New Year's Eve matinee of Power of Love and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-123126",
-   "notes": "Repertory: Power of Love; Revelations",
    "free": false
   },
   {
@@ -19136,7 +15733,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19149,7 +15746,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19162,7 +15759,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19188,7 +15785,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19201,7 +15798,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19227,7 +15824,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19240,7 +15837,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19253,7 +15850,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19266,7 +15863,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19274,25 +15871,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Family matinee by Alvin Ailey American Dance Theater at City Center.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-1227-mat",
    "notes": "Family Matinee; post-performance Q&A",
-   "free": false
-  },
-  {
-   "date": "2027-01-02",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Family matinee of In The Middle, Somewhat Elevated, Grace and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-1227-mat",
-   "notes": "Family Matinee with post-performance Q&A; Repertory: In The Middle, Somewhat Elevated; Grace; Revelations",
    "free": false
   },
   {
@@ -19305,7 +15889,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19318,7 +15902,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19344,7 +15928,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19357,7 +15941,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19370,7 +15954,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19379,7 +15963,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -19396,7 +15980,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19409,7 +15993,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19435,7 +16019,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19443,25 +16027,12 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
+   "location": "New York City Center",
    "description": "Alvin Ailey American Dance Theater evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-1227-eve",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-02",
-   "time": "7:30 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Evening program of Power of Love, Blink of an Eye and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-1227-eve",
-   "notes": "Repertory: Power of Love; Blink of an Eye; Revelations",
    "free": false
   },
   {
@@ -19487,7 +16058,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Closed-captioned performance",
+   "notes": "Closed-captioned performance; from previous update",
    "free": false
   },
   {
@@ -19500,7 +16071,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19513,7 +16084,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19526,7 +16097,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19539,7 +16110,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19548,7 +16119,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -19565,7 +16136,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19578,7 +16149,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/sensory-friendly-performance",
-   "notes": "Sensory-friendly performance; limited availability",
+   "notes": "Sensory-friendly performance; limited availability; from previous update",
    "free": false
   },
   {
@@ -19586,25 +16157,12 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater matinee at City Center, closing weekend.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-1327-mat",
-   "notes": "Listing mentions a book signing",
-   "free": false
-  },
-  {
-   "date": "2027-01-03",
-   "time": "2:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
    "location": "New York City Center",
-   "description": "Matinee of Hymn, A Song For You and Revelations.",
+   "description": "Alvin Ailey American Dance Theater matinee at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-1327-mat",
-   "notes": "Repertory: Hymn; A Song For You; Revelations; Page also lists a Book Signing",
+   "notes": "Tagged Book Signing",
    "free": false
   },
   {
@@ -19617,7 +16175,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19643,7 +16201,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Closed-captioned performance",
+   "notes": "Closed-captioned performance; from previous update",
    "free": false
   },
   {
@@ -19656,7 +16214,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19669,7 +16227,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "comic ballet",
    "url": "https://www.joyce.org/performances/les-ballets-trockadero-de-monte-carlo-yktl",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19678,7 +16236,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -19695,7 +16253,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "circus",
    "url": "",
-   "notes": "Venue not stated on page; ages 5+",
+   "notes": "Venue not stated on page; ages 5+; from previous update",
    "free": false
   },
   {
@@ -19716,25 +16274,12 @@ window.EVENTS = {
    "time": "7:00 PM",
    "title": "Ailey at New York City Center",
    "org": "AILEY",
-   "location": "New York City Center, 131 W 55th Street",
-   "description": "Alvin Ailey American Dance Theater evening performance at City Center, closing weekend.",
+   "location": "New York City Center",
+   "description": "Alvin Ailey American Dance Theater closing-day evening performance at City Center.",
    "discipline": "Dance",
    "genre": "modern dance",
    "url": "https://ailey.org/events/new-york-city-center-1327-eve",
    "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-03",
-   "time": "7:00 PM",
-   "title": "Alvin Ailey American Dance Theater at New York City Center",
-   "org": "AILEY",
-   "location": "New York City Center",
-   "description": "Closing-night style evening of Power of Love and Revelations.",
-   "discipline": "Dance",
-   "genre": "modern dance",
-   "url": "https://ailey.org/events/new-york-city-center-1327-eve",
-   "notes": "Repertory: Power of Love; Revelations",
    "free": false
   },
   {
@@ -19760,7 +16305,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/the-dead-1904",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19773,7 +16318,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19799,7 +16344,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19825,7 +16370,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19851,7 +16396,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Shoptalk audience discussion also listed this date",
+   "notes": "Shoptalk audience discussion also listed this date; from previous update",
    "free": false
   },
   {
@@ -19864,7 +16409,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19877,7 +16422,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19890,7 +16435,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.roundabouttheatre.org/production/2026-2027-season/mix-and-master/",
-   "notes": "5 – Feb; 28, 2027; only this performance date/time is listed on the page; Tickets from $49",
+   "notes": "5 – Feb; 28, 2027; only this performance date/time is listed on the page; Tickets from $49; from previous update",
    "free": false
   },
   {
@@ -19903,7 +16448,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19916,7 +16461,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19942,7 +16487,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19955,7 +16500,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Young Defenders (member) night with post-show reception",
+   "notes": "Young Defenders (member) night with post-show reception; from previous update",
    "free": false
   },
   {
@@ -19968,7 +16513,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -19981,7 +16526,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20020,7 +16565,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20033,7 +16578,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20046,7 +16591,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazz.org/concert/wynton-marsalis-quintet/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20059,7 +16604,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20068,11 +16613,11 @@ window.EVENTS = {
    "title": "The Unraveling",
    "org": "A.R.T./New York",
    "location": "A.R.T./New York Theatres",
-   "description": "Play by Nushin Arbabzadah, directed by Roya Sadat, produced by Remote Theater Project.",
+   "description": "New play by Nushin Arbabzadah, directed by Roya Sadat, commissioned and produced by Remote Theater Project.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://art-newyork.org/events/the-unraveling/",
-   "notes": "Run Jan 7–24, 2027; showtimes not stated, only first date listed.",
+   "notes": "Run Jan 7–24, 2027; individual showtimes not stated. Listed as first date. Rental venue.",
    "free": false
   },
   {
@@ -20111,7 +16656,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20124,7 +16669,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "ASL-interpreted performance",
+   "notes": "ASL-interpreted performance; from previous update",
    "free": false
   },
   {
@@ -20137,7 +16682,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20150,7 +16695,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20163,7 +16708,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazz.org/concert/wynton-marsalis-quintet/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20176,7 +16721,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20202,7 +16747,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://danspaceproject.org/calendar/os2027_pioneers_go_east/",
-   "notes": "Split bill; The page's header lists 7:00 PM; the program schedule says 7:30pm",
+   "notes": "Split bill; The page's header lists 7:00 PM; the program schedule says 7:30pm; from previous update",
    "free": false
   },
   {
@@ -20215,7 +16760,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20228,7 +16773,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://lamama.org/spider-rabbit-2027/",
-   "notes": "Run Jan 8-12, 2027; individual showtimes not stated",
+   "notes": "Run Jan 8-12, 2027; individual showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -20241,7 +16786,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://mcctheater.org/tix/the-heart-sellers/",
-   "notes": "First performance date; run is listed as Jan 8 - Feb 28, 2027, but the page gives no individual showtimes or days, so only the opening date is listed. Showtime not stated. Tickets on sale Nov 23; patrons and subscribers can book now.",
+   "notes": "First performance date; run is listed as Jan 8 - Feb 28, 2027, but the page gives no individual showtimes or days, so only the opening date is listed. Showtime not stated. Tickets on sale Nov 23; patrons and subscribers can book now.; from previous update",
    "free": false
   },
   {
@@ -20250,7 +16795,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -20267,7 +16812,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20280,7 +16825,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20293,7 +16838,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20306,7 +16851,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20315,7 +16860,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -20332,7 +16877,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://danspaceproject.org/calendar/os2027_pioneers_go_east/",
-   "notes": "Split bill; The page's header lists 9:30 PM; the program schedule says 6pm",
+   "notes": "Split bill; The page's header lists 9:30 PM; the program schedule says 6pm; from previous update",
    "free": false
   },
   {
@@ -20341,11 +16886,11 @@ window.EVENTS = {
    "title": "FLOCK: The Designer (US Premiere)",
    "org": "92NY Harkness Dance Center",
    "location": "92NY, Lexington Avenue at 92nd St",
-   "description": "FLOCK presents a US premiere following a fashion designer's spiral from artistry into obsession, with lush partnering and elaborate costumes.",
+   "description": "FLOCK presents a US premiere with lush partnering and striking costumes following a fashion designer's slide from artistry to obsession.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.92ny.org/event/flock-the-designer",
-   "notes": "US premiere",
+   "notes": "",
    "free": false
   },
   {
@@ -20358,7 +16903,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20371,7 +16916,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20384,7 +16929,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "Opening performance; work evolves across the run",
+   "notes": "Opening performance; work evolves across the run; from previous update",
    "free": false
   },
   {
@@ -20397,7 +16942,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazz.org/concert/wynton-marsalis-quintet/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20410,7 +16955,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20436,7 +16981,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20449,7 +16994,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20458,7 +17003,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -20475,7 +17020,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20488,7 +17033,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "",
-   "notes": "Benefit-themed dance weekend; showtime not stated on page.",
+   "notes": "Benefit-themed dance weekend; showtime not stated on page.; from previous update",
    "free": false
   },
   {
@@ -20497,7 +17042,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -20510,11 +17055,11 @@ window.EVENTS = {
    "title": "FLOCK: The Designer (US Premiere)",
    "org": "92NY Harkness Dance Center",
    "location": "92NY, Lexington Avenue at 92nd St",
-   "description": "FLOCK presents a US premiere following a fashion designer's spiral from artistry into obsession, with lush partnering and elaborate costumes.",
+   "description": "FLOCK presents a US premiere with lush partnering and striking costumes following a fashion designer's slide from artistry to obsession.",
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.92ny.org/event/flock-the-designer",
-   "notes": "US premiere",
+   "notes": "",
    "free": false
   },
   {
@@ -20527,7 +17072,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20553,7 +17098,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Closing day of the run",
+   "notes": "Closing day of the run; from previous update",
    "free": false
   },
   {
@@ -20566,7 +17111,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "Open Captioned (OC) performance",
+   "notes": "Open Captioned (OC) performance; from previous update",
    "free": false
   },
   {
@@ -20579,7 +17124,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "Latin dance and music",
    "url": "https://www.joyce.org/performances/sekou-mcmiller-and-friends-7z58",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20592,7 +17137,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20618,7 +17163,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "comedy",
    "url": "https://repertorio.nyc/show/2273/parejas-disparejas",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20627,7 +17172,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -20640,7 +17185,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -20657,7 +17202,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -20670,7 +17215,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "",
-   "notes": "Presented in collaboration with Under the Radar – Under Construction",
+   "notes": "Presented in collaboration with Under the Radar – Under Construction; from previous update",
    "free": false
   },
   {
@@ -20683,7 +17228,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new musical",
    "url": "https://www.nytw.org/show/wild-rose/",
-   "notes": "Closing day of the run",
+   "notes": "Closing day of the run; from previous update",
    "free": false
   },
   {
@@ -20696,7 +17241,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "",
-   "notes": "Benefit-themed dance weekend; showtime not stated on page.",
+   "notes": "Benefit-themed dance weekend; showtime not stated on page.; from previous update",
    "free": false
   },
   {
@@ -20705,15 +17250,12 @@ window.EVENTS = {
    "title": "On the Town in Concert",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "Concert performance of the Bernstein musical On the Town.",
+   "description": "Concert presentation of the musical On the Town.",
    "discipline": "Theater",
    "genre": "musical in concert",
    "url": "https://www.carnegiehall.org/calendar/2027/01/11/on-the-town-in-concert-0700pm",
-   "notes": "also listed by Orchestra of St. Luke's",
-   "free": false,
-   "also": [
-    "Orchestra of St. Luke's"
-   ]
+   "notes": "",
+   "free": false
   },
   {
    "date": "2027-01-11",
@@ -20738,7 +17280,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "classical",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/julian-rhee-violin/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20747,7 +17289,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -20760,15 +17302,12 @@ window.EVENTS = {
    "title": "On the Town in Concert",
    "org": "Carnegie Hall",
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "description": "Concert performance of the Bernstein musical On the Town.",
+   "description": "Concert presentation of the musical On the Town.",
    "discipline": "Theater",
    "genre": "musical in concert",
    "url": "https://www.carnegiehall.org/calendar/2027/01/12/on-the-town-in-concert-0700pm",
-   "notes": "also listed by Orchestra of St. Luke's",
-   "free": false,
-   "also": [
-    "Orchestra of St. Luke's"
-   ]
+   "notes": "",
+   "free": false
   },
   {
    "date": "2027-01-12",
@@ -20780,7 +17319,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20793,7 +17332,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch",
-   "notes": "Split bill",
+   "notes": "Split bill; from previous update",
    "free": false
   },
   {
@@ -20806,7 +17345,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20815,11 +17354,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -20832,7 +17371,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20845,7 +17384,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://newyorklivearts.org/event/here/",
-   "notes": "Live Artery festival",
+   "notes": "Live Artery festival; from previous update",
    "free": false
   },
   {
@@ -20858,7 +17397,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20871,7 +17410,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "Student Matinee",
+   "notes": "Student Matinee; from previous update",
    "free": false
   },
   {
@@ -20884,7 +17423,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20897,7 +17436,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://newyorklivearts.org/event/work-over-time/",
-   "notes": "Live Artery festival; presenter tickets",
+   "notes": "Live Artery festival; presenter tickets; from previous update",
    "free": false
   },
   {
@@ -20910,7 +17449,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20923,7 +17462,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch",
-   "notes": "Split bill",
+   "notes": "Split bill; from previous update",
    "free": false
   },
   {
@@ -20936,7 +17475,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20949,7 +17488,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -20962,7 +17501,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz",
    "url": "https://jazzgallery.org/calendar/patrick-cornelius-jan-13-2027",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -20975,7 +17514,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -20984,7 +17523,7 @@ window.EVENTS = {
    "title": "Symara Sarai: Angelic Architectures",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "Under the Radar festival presentation by Symara Sarai at Abrons.",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
@@ -20997,7 +17536,7 @@ window.EVENTS = {
    "title": "Where We Meet",
    "org": "Ars Nova",
    "location": "Ars Nova, 511 W 54th St",
-   "description": "Kate Eberstadt wrote, composed and performs this part-physics-experiment, part-pop-concert show about loss and quantum entanglement, directed by Molly Rose Heller.",
+   "description": "Kate Eberstadt writes, composes and performs a pop-concert-meets-physics-experiment piece about loss and quantum entanglement, directed by Molly Rose Heller.",
    "discipline": "Theater",
    "genre": "pop musical theater",
    "url": "https://arsnovanyc.com/events/wherewemeet/",
@@ -21010,11 +17549,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -21027,20 +17566,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-13",
-   "time": "7:30 PM",
-   "title": "National Sawdust Presents: Silkroad Up-Close featuring Kaoru Watanabe and Layale Chaker",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "Intimate Silkroad Ensemble series concert led by members Kaoru Watanabe and Layale Chaker.",
-   "discipline": "Music",
-   "genre": "world music",
-   "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21053,7 +17579,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://newyorklivearts.org/event/here/",
-   "notes": "Live Artery festival",
+   "notes": "Live Artery festival; from previous update",
    "free": false
   },
   {
@@ -21066,7 +17592,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://nyuskirball.org/performance/pity-whore/",
-   "notes": "Opening night; world premiere; presented with Under the Radar",
+   "notes": "Opening night; world premiere; presented with Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21079,7 +17605,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21088,7 +17614,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -21105,7 +17631,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "",
-   "notes": "Works & Process production",
+   "notes": "Works & Process production; from previous update",
    "free": false
   },
   {
@@ -21118,7 +17644,20 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "movement and live music",
    "url": "https://lamama.org/anima-mundi/",
-   "notes": "Run Jan 13-17, 2027; individual showtimes not stated",
+   "notes": "Run Jan 13-17, 2027; individual showtimes not stated; from previous update",
+   "free": false
+  },
+  {
+   "date": "2027-01-13",
+   "time": "",
+   "title": "National Sawdust Presents: Silkroad Up-Close featuring Kaoru Watanabe and Layale Chaker",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Intimate Silkroad Ensemble series concert led by members Kaoru Watanabe and Layale Chaker.",
+   "discipline": "Music",
+   "genre": "world music",
+   "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker",
+   "notes": "",
    "free": false
   },
   {
@@ -21131,7 +17670,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new performance piece",
    "url": "",
-   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.",
+   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.; from previous update",
    "free": false
   },
   {
@@ -21144,7 +17683,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21157,7 +17696,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -21166,7 +17705,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -21183,7 +17722,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21196,7 +17735,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch",
-   "notes": "Split bill",
+   "notes": "Split bill; from previous update",
    "free": false
   },
   {
@@ -21209,7 +17748,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21222,7 +17761,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -21235,7 +17774,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/phillip-golub-jan-14-2026",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -21248,7 +17787,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21257,7 +17796,7 @@ window.EVENTS = {
    "title": "Symara Sarai: Angelic Architectures",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "Under the Radar festival presentation by Symara Sarai at Abrons.",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
@@ -21270,11 +17809,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -21282,7 +17821,7 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "THIS IS RISK",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
+   "location": "BAM",
    "description": "Urban Bush Women perform three works by founder Jawole Willa Jo Zollar, their first BAM appearance since 2015.",
    "discipline": "Dance",
    "genre": "contemporary dance",
@@ -21299,24 +17838,24 @@ window.EVENTS = {
    "title": "Beethoven Piano Sonatas IV",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Daniel and Joanna S. Rose Studio at CMS",
-   "description": "Piano recital in the Beethoven piano sonata cycle.",
+   "description": "Part of the Beethoven piano sonata cycle in the Rose Studio. Added date.",
    "discipline": "Music",
    "genre": "classical",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iv",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iv",
    "notes": "New date added",
    "free": false
   },
   {
    "date": "2027-01-14",
    "time": "7:30 PM",
-   "title": "Gibney Company at New York City Center",
+   "title": "Gibney Company at New York City Center: Opening Night",
    "org": "Gibney Dance",
    "location": "New York City Center",
-   "description": "Gibney Company appears at New York City Center as part of a multi-day engagement listed on the calendar.",
+   "description": "Gibney Company performs Another Look by Lucinda Childs + Philip Glass at New York City Center.",
    "discipline": "Dance",
    "genre": "contemporary dance",
-   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/",
-   "notes": "individual show times for each date are not stated; Details page text not available; also listed by New York City Center",
+   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/gibney-company-at-new-york-city-center-opening-night/",
+   "notes": "Ends 9:00 PM; Street address not given on page; also listed by New York City Center",
    "free": false,
    "also": [
     "New York City Center"
@@ -21332,7 +17871,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://japansociety.org/events/yoroboshi/",
-   "notes": "Venue not explicitly stated on the calendar page",
+   "notes": "Venue not explicitly stated on the calendar page; from previous update",
    "free": false
   },
   {
@@ -21345,11 +17884,8 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz / contemporary",
    "url": "https://www.kaufmanmusiccenter.org/mch/event/stand-up-sit-down-the-westerlies-play-bill-frisell-album-release-show/",
-   "notes": "also listed by New Music USA",
-   "free": false,
-   "also": [
-    "New Music USA"
-   ]
+   "notes": "also listed by New Music USA; from previous update",
+   "free": false
   },
   {
    "date": "2027-01-14",
@@ -21361,7 +17897,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "hip-hop",
    "url": "https://www.lincolncenter.org/series/lincoln-center-presents/nordic-next-423",
-   "notes": "Part of the Nordic Next series; details from a teaser listing; year inferred from the 2026-27 season",
+   "notes": "Part of the Nordic Next series; details from a teaser listing; year inferred from the 2026-27 season; from previous update",
    "free": false
   },
   {
@@ -21374,7 +17910,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21387,7 +17923,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://newyorklivearts.org/event/here/",
-   "notes": "Live Artery festival",
+   "notes": "Live Artery festival; from previous update",
    "free": false
   },
   {
@@ -21400,7 +17936,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://nyuskirball.org/performance/pity-whore/",
-   "notes": "World premiere; presented with Under the Radar",
+   "notes": "World premiere; presented with Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21413,7 +17949,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21422,7 +17958,7 @@ window.EVENTS = {
    "title": "Thursday Night Jazz Presents: Julieta Eugenio",
    "org": "JCAL",
    "location": "Jamaica Performing Arts Center, 153-10 Jamaica Avenue, Jamaica, NY 11432",
-   "description": "A concert in JCAL's Thursday Night Jazz series featuring Julieta Eugenio.",
+   "description": "A Thursday Night Jazz series concert featuring Julieta Eugenio.",
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://www.eventbrite.com/e/thursday-night-jazz-presents-julieta-eugenio-tickets-1993492607051",
@@ -21439,7 +17975,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -21452,7 +17988,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21465,7 +18001,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "",
-   "notes": "Works & Process production",
+   "notes": "Works & Process production; from previous update",
    "free": false
   },
   {
@@ -21478,7 +18014,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical / jazz / cross-genre",
    "url": "https://www.composersnow.org/event/2027-composers-now-festival-kick-off-concert",
-   "notes": "Start time not stated on page. Other composers: Tamar Muskal, Niloufar Nourbakhsh, Alexis Cuadrado, Yuhan Su, Daniel Prim.",
+   "notes": "Start time not stated on page. Other composers: Tamar Muskal, Niloufar Nourbakhsh, Alexis Cuadrado, Yuhan Su, Daniel Prim.; from previous update",
    "free": false
   },
   {
@@ -21491,7 +18027,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new work",
    "url": "https://lamama.org/the-life-and-times-of-daisy-forbes-2/",
-   "notes": "Run Jan 14-17, 2027; individual showtimes not stated",
+   "notes": "Run Jan 14-17, 2027; individual showtimes not stated; from previous update",
    "free": false
   },
   {
@@ -21504,7 +18040,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new performance piece",
    "url": "",
-   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.",
+   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.; from previous update",
    "free": false
   },
   {
@@ -21517,7 +18053,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21530,7 +18066,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -21543,7 +18079,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.hbartscollective.org/events-performances/hopeboykindance-at-apap",
-   "notes": "Ticket details coming soon per the page; listed end time 8:00 PM",
+   "notes": "Ticket details coming soon per the page; listed end time 8:00 PM; from previous update",
    "free": false
   },
   {
@@ -21552,11 +18088,11 @@ window.EVENTS = {
    "title": "JACK Plays JACK",
    "org": "JACK Quartet",
    "location": "The Metropolitan Museum of Art, European Paintings galleries, 1000 5th Avenue",
-   "description": "JACK Quartet premieres a new string quartet by Christopher Otto and plays works by Otto and Austin Wulliman, in the galleries alongside the Ecologies of Painting installation.",
+   "description": "JACK Quartet premieres a new string quartet by Christopher Otto and plays works by Austin Wulliman and Otto, alongside the Ecologies of Painting installation (Gallery 638).",
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.jackquartet.com/upcoming-performances/met-museum-jack",
-   "notes": "",
+   "notes": "Presented by Met Live Arts",
    "free": false
   },
   {
@@ -21569,7 +18105,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz festival",
    "url": "https://jazz.org/concert/unity-jazz-festival/",
-   "notes": "Five stages across the House of Swing",
+   "notes": "Five stages across the House of Swing; from previous update",
    "free": false
   },
   {
@@ -21582,7 +18118,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "new music / contemporary classical",
    "url": "https://www.composersnow.org/event/second-stage-2027",
-   "notes": "Part of the 2027 Composers Now Festival; supported by the Virginia B; Toulmin Foundation",
+   "notes": "Part of the 2027 Composers Now Festival; supported by the Virginia B; Toulmin Foundation; from previous update",
    "free": false
   },
   {
@@ -21595,7 +18131,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21608,7 +18144,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21621,7 +18157,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -21634,7 +18170,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/allegra-excerpts/",
-   "notes": "Live Artery festival; presenter tickets",
+   "notes": "Live Artery festival; presenter tickets; from previous update",
    "free": false
   },
   {
@@ -21647,7 +18183,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch",
-   "notes": "Split bill",
+   "notes": "Split bill; from previous update",
    "free": false
   },
   {
@@ -21660,7 +18196,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "multimedia staged reading",
    "url": "https://pregonesprtt.org/cuervo-2026-27/",
-   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35",
+   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35; from previous update",
    "free": false
   },
   {
@@ -21673,7 +18209,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21686,7 +18222,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -21699,7 +18235,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21708,7 +18244,7 @@ window.EVENTS = {
    "title": "Symara Sarai: Angelic Architectures",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "Under the Radar festival presentation by Symara Sarai at Abrons.",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
@@ -21721,11 +18257,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -21733,7 +18269,7 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "THIS IS RISK",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
+   "location": "BAM",
    "description": "Urban Bush Women perform three works by founder Jawole Willa Jo Zollar, their first BAM appearance since 2015.",
    "discipline": "Dance",
    "genre": "contemporary dance",
@@ -21750,24 +18286,24 @@ window.EVENTS = {
    "title": "Beethoven Piano Sonatas IV",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Daniel and Joanna S. Rose Studio at CMS",
-   "description": "Piano recital in the Beethoven piano sonata cycle.",
+   "description": "Part of the Beethoven piano sonata cycle in the Rose Studio. Added date.",
    "discipline": "Music",
    "genre": "classical",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iv",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-iv",
    "notes": "New date added",
    "free": false
   },
   {
    "date": "2027-01-15",
    "time": "7:30 PM",
-   "title": "Gibney Company at New York City Center",
+   "title": "Gibney Company at New York City Center: Night II",
    "org": "Gibney Dance",
    "location": "New York City Center",
-   "description": "Gibney Company appears at New York City Center as part of a multi-day engagement listed on the calendar.",
+   "description": "Gibney Company performs Another Look by Lucinda Childs + Philip Glass at New York City Center.",
    "discipline": "Dance",
    "genre": "contemporary dance",
-   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/",
-   "notes": "individual show times for each date are not stated; Details page text not available",
+   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/gibney-company-at-new-york-city-center-night-ii/",
+   "notes": "Ends 9:00 PM; Street address not given on page",
    "free": false
   },
   {
@@ -21776,11 +18312,11 @@ window.EVENTS = {
    "title": "JACK Plays JACK",
    "org": "JACK Quartet",
    "location": "The Metropolitan Museum of Art, European Paintings galleries, 1000 5th Avenue",
-   "description": "JACK Quartet premieres a new string quartet by Christopher Otto and plays works by Otto and Austin Wulliman, in the galleries alongside the Ecologies of Painting installation.",
+   "description": "JACK Quartet premieres a new string quartet by Christopher Otto and plays works by Austin Wulliman and Otto, alongside the Ecologies of Painting installation (Gallery 638).",
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.jackquartet.com/upcoming-performances/met-museum-jack",
-   "notes": "",
+   "notes": "Presented by Met Live Arts",
    "free": false
   },
   {
@@ -21793,7 +18329,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://japansociety.org/events/yoroboshi/",
-   "notes": "Venue not explicitly stated on the calendar page",
+   "notes": "Venue not explicitly stated on the calendar page; from previous update",
    "free": false
   },
   {
@@ -21806,7 +18342,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21819,7 +18355,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://nyuskirball.org/performance/pity-whore/",
-   "notes": "World premiere; presented with Under the Radar",
+   "notes": "World premiere; presented with Under the Radar; from previous update",
    "free": false
   },
   {
@@ -21832,7 +18368,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -21841,7 +18377,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -21858,7 +18394,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -21871,7 +18407,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/doomers/",
-   "notes": "Live Artery festival; Jan 15 & 16",
+   "notes": "Live Artery festival; Jan 15 & 16; from previous update",
    "free": false
   },
   {
@@ -21884,7 +18420,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "",
-   "notes": "Works & Process production",
+   "notes": "Works & Process production; from previous update",
    "free": false
   },
   {
@@ -21893,7 +18429,7 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
@@ -21906,11 +18442,11 @@ window.EVENTS = {
    "title": "The Great Soviet Bucket",
    "org": "A.R.T./New York",
    "location": "A.R.T./New York Theatres",
-   "description": "Timur's performance piece with puppetry, piano and violin, presented by Beth Morrison Projects as part of Prototype Festival 2027.",
+   "description": "Beth Morrison Projects presents a work created and performed by Timur with puppetry, piano and violin, part of Prototype Festival 2027.",
    "discipline": "Multidisciplinary",
-   "genre": "music-theater / puppetry",
+   "genre": "music theater / puppetry",
    "url": "https://art-newyork.org/events/the-great-soviet-bucket/",
-   "notes": "Run Jan 15–17, 2027; showtimes not stated, only first date listed.",
+   "notes": "Run Jan 15–17, 2027; individual showtimes not stated. Listed as first date. Rental venue.",
    "free": false
   },
   {
@@ -21923,7 +18459,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new performance piece",
    "url": "",
-   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.",
+   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.; from previous update",
    "free": false
   },
   {
@@ -21936,7 +18472,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "performance art",
    "url": "https://www.bronxriverart.org/gallery.cfm",
-   "notes": "Time listed as TBA on the page; RSVP via Eventbrite; price not stated.",
+   "notes": "Time listed as TBA on the page; RSVP via Eventbrite; price not stated.; from previous update",
    "free": false
   },
   {
@@ -21949,7 +18485,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "experimental theater",
    "url": "https://thewoostergroup.org/work/lsd-just-the-high-points-2026",
-   "notes": "Run is January 15–February 14, 2027, presented with Under the Radar. Individual show dates and times are not given on the page, so only the first date of the run is listed. Opening night performance on Jan 21 is tied to a benefit ticket.",
+   "notes": "Run is January 15–February 14, 2027, presented with Under the Radar. Individual show dates and times are not given on the page, so only the first date of the run is listed. Opening night performance on Jan 21 is tied to a benefit ticket.; from previous update",
    "free": false
   },
   {
@@ -21958,7 +18494,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -21975,7 +18511,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "gospel / neo-soul / new music",
    "url": "https://signaturetheatre.org/show/terce-a-practical-breviary/",
-   "notes": "Listed as sold out; Pay-what-you-choose admission; a block of free tickets is mentioned but not confirmed for this show; Hour-long, mostly standing",
+   "notes": "Listed as sold out; Pay-what-you-choose admission; a block of free tickets is mentioned but not confirmed for this show; Hour-long, mostly standing; from previous update",
    "free": false
   },
   {
@@ -21984,7 +18520,7 @@ window.EVENTS = {
    "title": "Musical Explorers Family Concert",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "A family concert in the Musical Explorers series.",
+   "description": "Family concert in the Musical Explorers series.",
    "discipline": "Family/Education",
    "genre": "family concert",
    "url": "https://www.carnegiehall.org/calendar/2027/01/16/musical-explorers-family-concert-1200pm",
@@ -22001,7 +18537,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -22010,7 +18546,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -22022,7 +18558,7 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "THIS IS RISK",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
+   "location": "BAM",
    "description": "Urban Bush Women perform three works by founder Jawole Willa Jo Zollar, their first BAM appearance since 2015.",
    "discipline": "Dance",
    "genre": "contemporary dance",
@@ -22043,7 +18579,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -22056,7 +18592,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22082,7 +18618,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22095,7 +18631,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22108,7 +18644,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22121,7 +18657,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22130,7 +18666,7 @@ window.EVENTS = {
    "title": "Musical Explorers Family Concert",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "A family concert in the Musical Explorers series.",
+   "description": "Family concert in the Musical Explorers series.",
    "discipline": "Family/Education",
    "genre": "family concert",
    "url": "https://www.carnegiehall.org/calendar/2027/01/16/musical-explorers-family-concert-0300pm",
@@ -22147,7 +18683,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -22160,7 +18696,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://nyuskirball.org/performance/pity-whore/",
-   "notes": "World premiere; presented with Under the Radar",
+   "notes": "World premiere; presented with Under the Radar; from previous update",
    "free": false
   },
   {
@@ -22169,7 +18705,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -22182,7 +18718,7 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
@@ -22199,7 +18735,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://japansociety.org/events/yoroboshi/",
-   "notes": "Venue not explicitly stated on the calendar page",
+   "notes": "Venue not explicitly stated on the calendar page; from previous update",
    "free": false
   },
   {
@@ -22212,7 +18748,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/doomers/",
-   "notes": "Live Artery festival; Jan 15 & 16",
+   "notes": "Live Artery festival; Jan 15 & 16; from previous update",
    "free": false
   },
   {
@@ -22225,7 +18761,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -22238,7 +18774,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -22247,11 +18783,11 @@ window.EVENTS = {
    "title": "Arturo O'Farrill and The Afro Latin Jazz Orchestra at Jazz at Lincoln Center",
    "org": "Belongó",
    "location": "The Appel Room, 10 Columbus Cir, New York, NY 10023",
-   "description": "The Afro Latin Jazz Orchestra opens Jazz at Lincoln Center's Unity Jazz Festival under Arturo O'Farrill with original works and reimagined traditions.",
+   "description": "Arturo O'Farrill leads the Afro Latin Jazz Orchestra in the opening night of Jazz at Lincoln Center's Unity Jazz Festival.",
    "discipline": "Music",
    "genre": "Afro Latin jazz",
    "url": "https://www.afrolatinjazz.org/events/arturo-ofarrill-and-the-afro-latin-jazz-orchestra-at-jazz-at-lincoln-center",
-   "notes": "Opening night of the Unity Jazz Festival",
+   "notes": "Part of the Unity Jazz Festival opening night",
    "free": false
   },
   {
@@ -22264,7 +18800,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz festival",
    "url": "https://jazz.org/concert/unity-jazz-festival/",
-   "notes": "Five stages across the House of Swing",
+   "notes": "Five stages across the House of Swing; from previous update",
    "free": false
   },
   {
@@ -22277,7 +18813,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -22286,11 +18822,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -22303,7 +18839,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "queer contemporary dance / performance art",
    "url": "https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch",
-   "notes": "Split bill",
+   "notes": "Split bill; from previous update",
    "free": false
   },
   {
@@ -22316,7 +18852,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "multimedia staged reading",
    "url": "https://pregonesprtt.org/cuervo-2026-27/",
-   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35",
+   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35; from previous update",
    "free": false
   },
   {
@@ -22329,7 +18865,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22342,7 +18878,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22355,7 +18891,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22363,7 +18899,7 @@ window.EVENTS = {
    "time": "7:30 PM",
    "title": "THIS IS RISK",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
+   "location": "BAM",
    "description": "Urban Bush Women perform three works by founder Jawole Willa Jo Zollar, their first BAM appearance since 2015.",
    "discipline": "Dance",
    "genre": "contemporary dance",
@@ -22377,14 +18913,14 @@ window.EVENTS = {
   {
    "date": "2027-01-16",
    "time": "7:30 PM",
-   "title": "Gibney Company at New York City Center",
+   "title": "Gibney Company at New York City Center: Night III",
    "org": "Gibney Dance",
    "location": "New York City Center",
-   "description": "Gibney Company appears at New York City Center as part of a multi-day engagement listed on the calendar.",
+   "description": "Gibney Company performs Another Look by Lucinda Childs + Philip Glass at New York City Center.",
    "discipline": "Dance",
    "genre": "contemporary dance",
-   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/",
-   "notes": "individual show times for each date are not stated; Details page text not available",
+   "url": "https://gibneydance.org/event/gibney-company-at-new-york-city-center/gibney-company-at-new-york-city-center-night-iii/",
+   "notes": "Ends 9:00 PM; Street address not given on page",
    "free": false
   },
   {
@@ -22397,7 +18933,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22410,7 +18946,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "chamber orchestra",
    "url": "https://newmusicusa.org/events/whco-mainstage-concert-unyielding-voices/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22423,7 +18959,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://nyuskirball.org/performance/pity-whore/",
-   "notes": "World premiere; 7:30 PM show appears on the ticketing page only",
+   "notes": "World premiere; 7:30 PM show appears on the ticketing page only; from previous update",
    "free": false
   },
   {
@@ -22436,7 +18972,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22445,7 +18981,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -22462,7 +18998,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22475,7 +19011,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/doomers/",
-   "notes": "Live Artery festival; Jan 15 & 16",
+   "notes": "Live Artery festival; Jan 15 & 16; from previous update",
    "free": false
   },
   {
@@ -22488,7 +19024,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "folk / bluegrass",
    "url": "https://www.viewcy.com/event/the_cody_sisters",
-   "notes": "Doors 8 PM; $20 adv / $25 day of show",
+   "notes": "Doors 8 PM; $20 adv / $25 day of show; from previous update",
    "free": false
   },
   {
@@ -22501,7 +19037,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/agua-viva/",
-   "notes": "Live Artery festival; Jan 16 & 17",
+   "notes": "Live Artery festival; Jan 16 & 17; from previous update",
    "free": false
   },
   {
@@ -22514,7 +19050,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://japansociety.org/events/yoroboshi/",
-   "notes": "Time as listed on calendar (9:00 PM); venue not explicitly stated",
+   "notes": "Time as listed on calendar (9:00 PM); venue not explicitly stated; from previous update",
    "free": false
   },
   {
@@ -22527,7 +19063,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new performance piece",
    "url": "",
-   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.",
+   "notes": "Part of the Exponential Festival; page gives run dates Jan 13–16, 2027 but no showtimes or ticket info.; from previous update",
    "free": false
   },
   {
@@ -22540,7 +19076,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/live-artery-showings-january-16-2027/",
-   "notes": "Presenter tickets; time not stated.",
+   "notes": "Presenter tickets; time not stated.; from previous update",
    "free": false
   },
   {
@@ -22566,7 +19102,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "gospel / neo-soul / new music",
    "url": "https://signaturetheatre.org/show/terce-a-practical-breviary/",
-   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing",
+   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing; from previous update",
    "free": false
   },
   {
@@ -22575,7 +19111,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -22592,7 +19128,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -22601,7 +19137,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -22618,7 +19154,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -22631,7 +19167,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22644,7 +19180,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22657,7 +19193,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22670,7 +19206,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22683,7 +19219,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "",
    "url": "https://kupferbergcenter.org/event/mlk2027/",
-   "notes": "No ticket link or price on listing page; performance content not specified",
+   "notes": "No ticket link or price on listing page; performance content not specified; from previous update",
    "free": false
   },
   {
@@ -22696,7 +19232,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -22722,7 +19258,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "multimedia staged reading",
    "url": "https://pregonesprtt.org/cuervo-2026-27/",
-   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35",
+   "notes": "New York premiere, presented with Under the Radar Festival; performed in English; ages 12+; tickets $35; from previous update",
    "free": false
   },
   {
@@ -22735,7 +19271,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -22744,7 +19280,7 @@ window.EVENTS = {
    "title": "Finn",
    "org": "Atlantic Theater Company",
    "location": "Atlantic Stage 2, 330 West 16th Street",
-   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a colorful ocean world.",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
    "discipline": "Family/Education",
    "genre": "family musical",
    "url": "https://atlantictheater.org/production/finn/",
@@ -22757,7 +19293,7 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
@@ -22774,7 +19310,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/this-is-the-beginning-this-is-the-end-2/",
-   "notes": "Live Artery festival",
+   "notes": "Live Artery festival; from previous update",
    "free": false
   },
   {
@@ -22783,11 +19319,11 @@ window.EVENTS = {
    "title": "Magos Herrera: A Well-Being Concert",
    "org": "Carnegie Hall",
    "location": "Resnick Education Wing, Carnegie Hall",
-   "description": "Vocalist Magos Herrera performs in a Well-Being Concert.",
+   "description": "Well-Being Concert featuring Magos Herrera.",
    "discipline": "Music",
-   "genre": "Latin jazz / vocal",
+   "genre": "",
    "url": "https://www.carnegiehall.org/calendar/2027/01/17/magos-herrera-0500pm",
-   "notes": "Part of Well-Being Concert series",
+   "notes": "",
    "free": false
   },
   {
@@ -22800,7 +19336,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -22813,7 +19349,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -22826,7 +19362,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -22835,7 +19371,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -22848,11 +19384,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -22865,7 +19401,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -22874,9 +19410,9 @@ window.EVENTS = {
    "title": "SongStudio: Golden Orbit – Songs in Search of a Listener",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "SongStudio concert by Golden Orbit titled Songs in Search of a Listener.",
+   "description": "SongStudio concert by Golden Orbit, titled Songs in Search of a Listener.",
    "discipline": "Music",
-   "genre": "art song",
+   "genre": "song",
    "url": "https://www.carnegiehall.org/calendar/2027/01/17/songstudio-golden-orbit-0730pm",
    "notes": "",
    "free": false
@@ -22891,7 +19427,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "Carnatic classical",
    "url": "https://www.viewcy.com/event/siddharth_ashokkumar_1",
-   "notes": "Doors 7 PM; $20 limited advance / $25 GA",
+   "notes": "Doors 7 PM; $20 limited advance / $25 GA; from previous update",
    "free": false
   },
   {
@@ -22904,7 +19440,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://lincolncenter.org/series/lincoln-center-presents/shamel-pitts-or-tribe",
-   "notes": "Choose-What-You-Pay ticketing; pre-show talk at 6:15 pm; strobe, haze and loud sound; about 1 hour; ages 2+",
+   "notes": "Choose-What-You-Pay ticketing; pre-show talk at 6:15 pm; strobe, haze and loud sound; about 1 hour; ages 2+; from previous update",
    "free": false
   },
   {
@@ -22917,7 +19453,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/agua-viva/",
-   "notes": "Live Artery festival; Jan 16 & 17",
+   "notes": "Live Artery festival; Jan 16 & 17; from previous update",
    "free": false
   },
   {
@@ -22930,7 +19466,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://newyorklivearts.org/event/faggotica/",
-   "notes": "Live Artery festival",
+   "notes": "Live Artery festival; from previous update",
    "free": false
   },
   {
@@ -22943,7 +19479,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/live-artery-showings-january-17-2027/",
-   "notes": "Presenter tickets; time not stated.",
+   "notes": "Presenter tickets; time not stated.; from previous update",
    "free": false
   },
   {
@@ -22956,7 +19492,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "gospel / neo-soul / new music",
    "url": "https://signaturetheatre.org/show/terce-a-practical-breviary/",
-   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing",
+   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing; from previous update",
    "free": false
   },
   {
@@ -22964,7 +19500,7 @@ window.EVENTS = {
    "time": "2:00 PM",
    "title": "THIS IS RISK",
    "org": "Brooklyn Academy of Music",
-   "location": "Brooklyn Academy of Music",
+   "location": "BAM",
    "description": "Urban Bush Women perform three works by founder Jawole Willa Jo Zollar, their first BAM appearance since 2015.",
    "discipline": "Dance",
    "genre": "contemporary dance",
@@ -22985,7 +19521,7 @@ window.EVENTS = {
    "discipline": "Family/Education",
    "genre": "",
    "url": "",
-   "notes": "Venue not stated on page; ages 7+",
+   "notes": "Venue not stated on page; ages 7+; from previous update",
    "free": false
   },
   {
@@ -22998,7 +19534,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "gospel / neo-soul / new music",
    "url": "https://signaturetheatre.org/show/terce-a-practical-breviary/",
-   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing",
+   "notes": "Listed as sold out; Pay-what-you-choose admission; hour-long, mostly standing; from previous update",
    "free": false
   },
   {
@@ -23011,11 +19547,8 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "modern dance open rehearsal",
    "url": "https://www.worksandprocess.org/calendar?type=upcoming",
-   "notes": "Open rehearsal followed by panel discussion; tickets $15-$65 per Works & Process calendar; also listed by Works & Process",
-   "free": false,
-   "also": [
-    "Works & Process"
-   ]
+   "notes": "Open rehearsal followed by panel discussion; tickets $15-$65 per Works & Process calendar; also listed by Works & Process; from previous update",
+   "free": false
   },
   {
    "date": "2027-01-18",
@@ -23023,11 +19556,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -23040,7 +19573,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://lincolncenter.org/series/lincoln-center-presents/shamel-pitts-or-tribe",
-   "notes": "Choose-What-You-Pay ticketing; pre-show talk at 6:15 pm; audio description available; strobe, haze and loud sound; ages 2+",
+   "notes": "Choose-What-You-Pay ticketing; pre-show talk at 6:15 pm; audio description available; strobe, haze and loud sound; ages 2+; from previous update",
    "free": false
   },
   {
@@ -23049,7 +19582,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -23062,11 +19595,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -23079,7 +19612,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23092,7 +19625,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23105,7 +19638,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23118,7 +19651,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/winter-2027/romeo-and-juliet",
-   "notes": "Opening night; a separate black-tie benefit event is tied to this performance",
+   "notes": "Opening night; a separate black-tie benefit event is tied to this performance; from previous update",
    "free": false
   },
   {
@@ -23131,7 +19664,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23142,7 +19675,7 @@ window.EVENTS = {
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
    "description": "Orchestral concert by The Cleveland Orchestra.",
    "discipline": "Music",
-   "genre": "orchestral",
+   "genre": "classical orchestra",
    "url": "https://www.carnegiehall.org/calendar/2027/01/19/the-cleveland-orchestra-0800pm",
    "notes": "",
    "free": false
@@ -23157,7 +19690,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -23166,7 +19699,7 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
@@ -23196,7 +19729,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -23209,7 +19742,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23222,7 +19755,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23235,7 +19768,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23244,7 +19777,7 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
@@ -23261,7 +19794,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23274,7 +19807,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23287,7 +19820,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/kofi-hunter-jan-20-2027",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -23300,7 +19833,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23309,9 +19842,9 @@ window.EVENTS = {
    "title": "January Explosion",
    "org": "AILEY",
    "location": "New York, NY",
-   "description": "Student performance presented by The Ailey School.",
+   "description": "Performance by students of The Ailey School.",
    "discipline": "Dance",
-   "genre": "student dance showcase",
+   "genre": "student showcase",
    "url": "https://ailey.org/events/january-explosion-12027",
    "notes": "Venue not stated on listing page",
    "free": false
@@ -23322,11 +19855,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -23352,7 +19885,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23365,7 +19898,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/winter-2027/romeo-and-juliet",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23378,7 +19911,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23387,7 +19920,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -23402,7 +19935,7 @@ window.EVENTS = {
    "location": "Stern Auditorium / Perelman Stage, Carnegie Hall",
    "description": "Orchestral concert by The Cleveland Orchestra.",
    "discipline": "Music",
-   "genre": "orchestral",
+   "genre": "classical orchestra",
    "url": "https://www.carnegiehall.org/calendar/2027/01/20/the-cleveland-orchestra-0800pm",
    "notes": "",
    "free": false
@@ -23417,7 +19950,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -23430,7 +19963,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -23439,7 +19972,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -23449,25 +19982,12 @@ window.EVENTS = {
   {
    "date": "2027-01-21",
    "time": "7:00 PM",
-   "title": "Vildwerk. Presents Dancing for the Wild",
-   "org": "EMERGE125",
-   "location": "",
-   "description": "A dance presentation by Vildwerk listed on EMERGE125's calendar. The listing gives no further details.",
-   "discipline": "Dance",
-   "genre": "dance",
-   "url": "https://emerge125.org/calendar-events/2027/1/21/vildwerk-presents-dancing-for-the-wild",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-21",
-   "time": "7:00 PM",
    "title": "The Harmnf",
    "org": "HERE",
    "location": "HERE",
-   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed by a lecture about directing it with AI collaborators.",
+   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed around his failed attempt to stage it with AI collaborators including a synthetic lead actor.",
    "discipline": "Theater",
-   "genre": "new play",
+   "genre": "new play / Chekhov adaptation",
    "url": "https://here.org/shows/the-harmnf/",
    "notes": "",
    "free": false
@@ -23482,7 +20002,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23495,7 +20015,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23508,7 +20028,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -23521,7 +20041,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "jazz",
    "url": "https://jazzgallery.org/calendar/uncommon-tones-jan-21-2027",
-   "notes": "Sets at 7pm and 9pm ET",
+   "notes": "Sets at 7pm and 9pm ET; from previous update",
    "free": false
   },
   {
@@ -23534,7 +20054,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/whatifeveryonelives",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -23547,7 +20067,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23556,9 +20076,9 @@ window.EVENTS = {
    "title": "January Explosion",
    "org": "AILEY",
    "location": "New York, NY",
-   "description": "Student performance presented by The Ailey School.",
+   "description": "Performance by students of The Ailey School.",
    "discipline": "Dance",
-   "genre": "student dance showcase",
+   "genre": "student showcase",
    "url": "https://ailey.org/events/january-explosion-12127",
    "notes": "Venue not stated on listing page",
    "free": false
@@ -23569,7 +20089,7 @@ window.EVENTS = {
    "title": "Symara Sarai: Angelic Architectures",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "Under the Radar festival presentation by Symara Sarai at Abrons.",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
@@ -23582,11 +20102,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -23608,9 +20128,9 @@ window.EVENTS = {
    "title": "When Ravel Meets Gershwin in Manhattan",
    "org": "Carnegie Hall",
    "location": "Zankel Hall, Carnegie Hall",
-   "description": "A concert program pairing the music of Ravel and Gershwin.",
+   "description": "Concert program pairing the music of Ravel and Gershwin.",
    "discipline": "Music",
-   "genre": "classical / jazz-influenced",
+   "genre": "classical/jazz",
    "url": "https://www.carnegiehall.org/calendar/2027/01/21/when-ravel-meets-gershwin-in-manhattan-0730pm",
    "notes": "",
    "free": false
@@ -23621,10 +20141,10 @@ window.EVENTS = {
    "title": "Sonic Spectrum II",
    "org": "Chamber Music Society of Lincoln Center",
    "location": "Daniel and Joanna S. Rose Studio at CMS",
-   "description": "Chamber concert in the Sonic Spectrum series.",
+   "description": "Second concert in the Sonic Spectrum series at the Rose Studio.",
    "discipline": "Music",
    "genre": "chamber music",
-   "url": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/sonic-spectrum-ii",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/sonic-spectrum-ii",
    "notes": "",
    "free": false
   },
@@ -23638,7 +20158,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz",
    "url": "https://jazz.org/concert/folk-blues-and-spirituals-the-jazz-at-lincoln-center-orchestra-with-wynton-marsalis/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23651,20 +20171,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-21",
-   "time": "7:30 PM",
-   "title": "The Seen and the Unseen: An Evening of Two Visionary Chamber Operas",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "PROTOTYPE Festival double bill: world premiere of HILMA by Daniel Zlatkin and a work-in-development presentation of Wang Lu's Red Thread.",
-   "discipline": "Opera",
-   "genre": "new chamber opera",
-   "url": "https://www.nationalsawdust.org/event/the-seen-and-the-unseen-1-21-27",
-   "notes": "Produced with Yale School of Music and Yale School of Drama",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23677,7 +20184,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/winter-2027/romeo-and-juliet",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23690,7 +20197,7 @@ window.EVENTS = {
    "discipline": "Multidisciplinary",
    "genre": "performance art",
    "url": "https://newyorklivearts.org/event/incontrovertible-being/",
-   "notes": "Live Artery festival; Jan 21 & 23",
+   "notes": "Live Artery festival; Jan 21 & 23; from previous update",
    "free": false
   },
   {
@@ -23716,7 +20223,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23729,7 +20236,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -23738,11 +20245,24 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
    "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "",
+   "title": "Vildwerk. Presents Dancing for the Wild",
+   "org": "EMERGE125",
+   "location": "",
+   "description": "A dance presentation by Vildwerk listed on EMERGE125's calendar. The listing gives no further details.",
+   "discipline": "Dance",
+   "genre": "dance",
+   "url": "https://emerge125.org/calendar-events/2027/1/21/vildwerk-presents-dancing-for-the-wild",
+   "notes": "Venue and time not stated on the calendar page.",
    "free": false
   },
   {
@@ -23755,7 +20275,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "",
    "url": "https://irishrep.org/whats-on/trade-the-human-voice",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23768,7 +20288,20 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "performance",
    "url": "https://lamama.org/notice-to-appear/",
-   "notes": "Run Jan 21-24, 2027; individual showtimes not stated",
+   "notes": "Run Jan 21-24, 2027; individual showtimes not stated; from previous update",
+   "free": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "",
+   "title": "The Seen and the Unseen: An Evening of Two Visionary Chamber Operas",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "PROTOTYPE Festival double bill: world premiere of HILMA by Daniel Zlatkin and a work-in-development presentation of Wang Lu's Red Thread.",
+   "discipline": "Opera",
+   "genre": "new chamber opera",
+   "url": "https://www.nationalsawdust.org/event/the-seen-and-the-unseen-1-21-27",
+   "notes": "Produced with Yale School of Music and Yale School of Drama.",
    "free": false
   },
   {
@@ -23781,11 +20314,8 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://www.nytw.org/show/the-grief-eater-near-north-bender/",
-   "notes": "Run is Jan 21–Mar 21, 2027; only the run start date is given on the page, no individual showtimes. Produced with Roundabout Theatre Company.; also listed by Roundabout Theatre Company",
-   "free": false,
-   "also": [
-    "Roundabout Theatre Company"
-   ]
+   "notes": "Run is Jan 21–Mar 21, 2027; only the run start date is given on the page, no individual showtimes. Produced with Roundabout Theatre Company.; also listed by Roundabout Theatre Company; from previous update",
+   "free": false
   },
   {
    "date": "2027-01-22",
@@ -23797,7 +20327,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "https://repertorio.nyc/show/292/la-gringa",
-   "notes": "possibly a school matinee (not stated)",
+   "notes": "possibly a school matinee (not stated); from previous update",
    "free": false
   },
   {
@@ -23823,7 +20353,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -23836,7 +20366,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "contemporary dance",
    "url": "https://www.maboumines.org/production/flybabyfly/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -23845,9 +20375,9 @@ window.EVENTS = {
    "title": "The Harmnf",
    "org": "HERE",
    "location": "HERE",
-   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed by a lecture about directing it with AI collaborators.",
+   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed around his failed attempt to stage it with AI collaborators including a synthetic lead actor.",
    "discipline": "Theater",
-   "genre": "new play",
+   "genre": "new play / Chekhov adaptation",
    "url": "https://here.org/shows/the-harmnf/",
    "notes": "",
    "free": false
@@ -23862,7 +20392,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "immersive new play",
    "url": "https://lmcc.net/events/the-mushroom-under-the-radar/",
-   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar",
+   "notes": "General admission; $40 ticket includes roundtrip Governors Island ferry; Part of Under the Radar; from previous update",
    "free": false
   },
   {
@@ -23875,7 +20405,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23888,7 +20418,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "Broadway musical",
    "url": "https://2st.com/shows/the-fantasticks",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23901,7 +20431,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "music-theater",
    "url": "https://chocolatefactorytheater.org/paul-lazar-2027/",
-   "notes": "Co-presented with Under The Radar; a staged performance despite the title",
+   "notes": "Co-presented with Under The Radar; a staged performance despite the title; from previous update",
    "free": false
   },
   {
@@ -23914,7 +20444,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo play",
    "url": "https://thetanknyc.org/calendar-1/acatinabox",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -23927,7 +20457,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://thetanknyc.org/calendar-1/whatifeveryonelives",
-   "notes": "first date listed only since individual days aren't stated",
+   "notes": "first date listed only since individual days aren't stated; from previous update",
    "free": false
   },
   {
@@ -23940,7 +20470,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "solo show",
    "url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -23949,7 +20479,7 @@ window.EVENTS = {
    "title": "Symara Sarai: Angelic Architectures",
    "org": "Abrons Arts Center",
    "location": "Abrons Arts Center",
-   "description": "Under the Radar festival presentation by Symara Sarai at Abrons.",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
    "discipline": "Multidisciplinary",
    "genre": "",
    "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
@@ -23962,24 +20492,11 @@ window.EVENTS = {
    "title": "PROTOTYPE 2027",
    "org": "Beth Morrison Projects",
    "location": "New York City",
-   "description": "Date in the 13th PROTOTYPE Festival, NYC's festival of new opera and music-theatre produced by Beth Morrison Projects.",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
    "discipline": "Opera",
-   "genre": "new opera / music-theatre",
+   "genre": "new opera / music-theatre festival",
    "url": "https://www.prototypefestival.org/calendar",
-   "notes": "Specific production and venue not given on page; see festival calendar",
-   "free": false
-  },
-  {
-   "date": "2027-01-22",
-   "time": "7:30 PM",
-   "title": "IABD Established Artists Performance",
-   "org": "EMERGE125",
-   "location": "",
-   "description": "A performance by established artists, listed on EMERGE125's calendar. The listing gives no further details.",
-   "discipline": "Dance",
-   "genre": "dance",
-   "url": "https://emerge125.org/calendar-events/2027/1/22/iabd-established-artists-performance",
-   "notes": "",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
    "free": false
   },
   {
@@ -23992,7 +20509,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "big band jazz",
    "url": "https://jazz.org/concert/folk-blues-and-spirituals-the-jazz-at-lincoln-center-orchestra-with-wynton-marsalis/",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -24005,20 +20522,7 @@ window.EVENTS = {
    "discipline": "Theater",
    "genre": "play",
    "url": "",
-   "notes": "",
-   "free": false
-  },
-  {
-   "date": "2027-01-22",
-   "time": "7:30 PM",
-   "title": "The Seen and the Unseen: An Evening of Two Visionary Chamber Operas",
-   "org": "National Sawdust",
-   "location": "National Sawdust, 80 North 6th St, Brooklyn",
-   "description": "PROTOTYPE Festival double bill: world premiere of HILMA by Daniel Zlatkin and a work-in-development presentation of Wang Lu's Red Thread.",
-   "discipline": "Opera",
-   "genre": "new chamber opera",
-   "url": "https://www.nationalsawdust.org/event/the-seen-and-the-unseen-1-22-2027",
-   "notes": "Produced with Yale School of Music and Yale School of Drama",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -24031,7 +20535,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "ballet",
    "url": "https://www.nycballet.com/season-and-tickets/winter-2027/romeo-and-juliet",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -24044,7 +20548,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "",
    "url": "https://newyorklivearts.org/event/control/",
-   "notes": "Live Artery festival; Jan 22 & 23",
+   "notes": "Live Artery festival; Jan 22 & 23; from previous update",
    "free": false
   },
   {
@@ -24057,7 +20561,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "contemporary classical",
    "url": "https://www.taleaensemble.org/event-details/dark-light",
-   "notes": "Tickets $20 general, $10 seniors, students write a price",
+   "notes": "Tickets $20 general, $10 seniors, students write a price; from previous update",
    "free": false
   },
   {
@@ -24070,7 +20574,7 @@ window.EVENTS = {
    "discipline": "Other",
    "genre": "contemporary circus",
    "url": "https://www.joyce.org/performances/circa-xt46",
-   "notes": "",
+   "notes": "from previous update",
    "free": false
   },
   {
@@ -24079,7 +20583,7 @@ window.EVENTS = {
    "title": "Too Bad For Her",
    "org": "Atlantic Theater Company",
    "location": "Linda Gross Theater, 336 West 20th Street",
-   "description": "World premiere play by Clare Barron, directed by Anne Kauffman, about a thirty-year affair and its consequences.",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
    "discipline": "Theater",
    "genre": "new play",
    "url": "https://atlantictheater.org/production/too-bad-for-her/",
@@ -24096,7 +20600,7 @@ window.EVENTS = {
    "discipline": "Music",
    "genre": "country harmony trio",
    "url": "https://www.viewcy.com/event/hammer_county_1",
-   "notes": "Doors 7:30 PM; price not stated",
+   "notes": "Doors 7:30 PM; price not stated; from previous update",
    "free": false
   },
   {
@@ -24109,7 +20613,7 @@ window.EVENTS = {
    "discipline": "Dance",
    "genre": "folk dance / performance",
    "url": "https://www.maboumines.org/production/creature/",
-   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used)",
+   "notes": "individual show dates and times not stated, so only first date listed; Venue not explicitly stated (company address used); from previous update",
    "free": false
   },
   {
@@ -24118,11 +20622,583 @@ window.EVENTS = {
    "title": "Looking at You",
    "org": "HERE",
    "location": "HERE",
-   "description": "Immersive techno-noir music-theatre piece about an AI-run global surveillance company, returning to HERE.",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
    "discipline": "Theater",
    "genre": "immersive music theatre",
    "url": "https://here.org/shows/looking-at-you-2/",
    "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-22",
+   "time": "",
+   "title": "IABD Established Artists Performance",
+   "org": "EMERGE125",
+   "location": "",
+   "description": "A performance by established artists, listed on EMERGE125's calendar. The listing gives no further details.",
+   "discipline": "Dance",
+   "genre": "dance",
+   "url": "https://emerge125.org/calendar-events/2027/1/22/iabd-established-artists-performance",
+   "notes": "Venue and time not stated on the calendar page.",
+   "free": false
+  },
+  {
+   "date": "2027-01-22",
+   "time": "",
+   "title": "The Seen and the Unseen: An Evening of Two Visionary Chamber Operas",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "PROTOTYPE Festival double bill: world premiere of HILMA by Daniel Zlatkin and a work-in-development presentation of Wang Lu's Red Thread.",
+   "discipline": "Opera",
+   "genre": "new chamber opera",
+   "url": "https://www.nationalsawdust.org/event/the-seen-and-the-unseen-1-22-2027",
+   "notes": "Produced with Yale School of Music and Yale School of Drama.",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "11:00 AM",
+   "title": "Finn",
+   "org": "Atlantic Theater Company",
+   "location": "Atlantic Stage 2, 330 West 16th Street",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
+   "discipline": "Family/Education",
+   "genre": "family musical",
+   "url": "https://atlantictheater.org/production/finn/",
+   "notes": "Atlantic for Kids; relaxed performance",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "11:00 AM",
+   "title": "Finn (Relaxed Performance)",
+   "org": "Atlantic Theater Company",
+   "location": "Atlantic Stage 2, 330 West 16th Street",
+   "description": "Sensory-friendly performance of the underwater family musical about a young shark, with lowered sound, dimmed house lights and a calm lobby space.",
+   "discipline": "Family/Education",
+   "genre": "family musical",
+   "url": "https://atlantictheater.org/production/finn/",
+   "notes": "Relaxed Performance for the general public; general admission seating",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "2:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "2:00 PM",
+   "title": "The Harmnf",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed around his failed attempt to stage it with AI collaborators including a synthetic lead actor.",
+   "discipline": "Theater",
+   "genre": "new play / Chekhov adaptation",
+   "url": "https://here.org/shows/the-harmnf/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "4:00 PM",
+   "title": "Finn",
+   "org": "Atlantic Theater Company",
+   "location": "Atlantic Stage 2, 330 West 16th Street",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
+   "discipline": "Family/Education",
+   "genre": "family musical",
+   "url": "https://atlantictheater.org/production/finn/",
+   "notes": "Atlantic for Kids",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "5:00 PM",
+   "title": "Adult Dance Student Showcase",
+   "org": "92NY Harkness Dance Center",
+   "location": "92NY, Lexington Avenue at 92nd St",
+   "description": "Adult students from the Harkness Dance Center's classes share their dancing in a showcase.",
+   "discipline": "Dance",
+   "genre": "student showcase",
+   "url": "https://www.92ny.org/event/adult-student-dance-showcase",
+   "notes": "A streaming version is offered Jan 24 at 12 PM (online only, not listed)",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "7:00 PM",
+   "title": "PROTOTYPE 2027",
+   "org": "Beth Morrison Projects",
+   "location": "New York City",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
+   "discipline": "Opera",
+   "genre": "new opera / music-theatre festival",
+   "url": "https://www.prototypefestival.org/calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "7:00 PM",
+   "title": "The Harmnf",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed around his failed attempt to stage it with AI collaborators including a synthetic lead actor.",
+   "discipline": "Theater",
+   "genre": "new play / Chekhov adaptation",
+   "url": "https://here.org/shows/the-harmnf/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "7:30 PM",
+   "title": "Symara Sarai: Angelic Architectures",
+   "org": "Abrons Arts Center",
+   "location": "Abrons Arts Center",
+   "description": "Symara Sarai's work presented as part of the Under the Radar festival at Abrons.",
+   "discipline": "Multidisciplinary",
+   "genre": "",
+   "url": "https://www.abronsartscenter.org/programs/UTR-angelic-architectures",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "7:30 PM",
+   "title": "Mirga Gražinytė-Tyla Conducts Shostakovich's Symphony No. 14",
+   "org": "New York Philharmonic",
+   "location": "Wu Tsai Theater, David Geffen Hall at Lincoln Center",
+   "description": "Britten's Peter Grimes interludes, Elgar's Cello Concerto with Julia Hagen, and Shostakovich's Symphony No. 14 with soprano and bass soloists.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://www.nyphil.org/concerts-tickets/event-calendar",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "8:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "8:30 PM",
+   "title": "Looking at You",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Immersive music-theatre techno-noir thriller set at Rix, a company where AI runs global surveillance. Composed by the creator of The Many Deaths of Laila Starr.",
+   "discipline": "Theater",
+   "genre": "immersive music theatre",
+   "url": "https://here.org/shows/looking-at-you-2/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "",
+   "title": "Monologue Slam",
+   "org": "Black Spectrum Theatre Co, Inc.",
+   "location": "Black Spectrum Theatre Co",
+   "description": "A monologue slam event listed on the season calendar.",
+   "discipline": "Theater",
+   "genre": "monologue slam",
+   "url": "",
+   "notes": "Time and venue address not stated; listing block also mentions a Holiday Jazz Concert title, so details are uncertain.",
+   "free": false
+  },
+  {
+   "date": "2027-01-23",
+   "time": "",
+   "title": "The Drop-Outs Crew",
+   "org": "Teatro SEA",
+   "location": "Teatro SEA @ The Clemente Center, 107 Suffolk Street",
+   "description": "Musical encouraging teens to stay in school by exploring real choices and challenges facing today's youth.",
+   "discipline": "Family/Education",
+   "genre": "educational musical",
+   "url": "",
+   "notes": "Time not stated; tickets not yet released per announcement.",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:00 AM",
+   "title": "Finn",
+   "org": "Atlantic Theater Company",
+   "location": "Atlantic Stage 2, 330 West 16th Street",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
+   "discipline": "Family/Education",
+   "genre": "family musical",
+   "url": "https://atlantictheater.org/production/finn/",
+   "notes": "Atlantic for Kids",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "12:00 PM",
+   "title": "January Youngblood Sunday Brunch",
+   "org": "Ensemble Studio Theatre",
+   "location": "Ensemble Studio Theatre, 545 W 52nd Street, 2nd Floor",
+   "description": "Sunday breakfast buffet paired with five new short plays by members of EST Youngblood.",
+   "discipline": "Theater",
+   "genre": "new short plays",
+   "url": "https://www.ensemblestudiotheatre.org/show-details/january-youngblood-sunday-brunch",
+   "notes": "Tickets go on sale January 10, 2027",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "2:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "2:00 PM",
+   "title": "The Harmnf",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Kevin Laibson's adaptation of Chekhov's The Harmfulness of Tobacco, framed around his failed attempt to stage it with AI collaborators including a synthetic lead actor.",
+   "discipline": "Theater",
+   "genre": "new play / Chekhov adaptation",
+   "url": "https://here.org/shows/the-harmnf/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "4:00 PM",
+   "title": "Finn",
+   "org": "Atlantic Theater Company",
+   "location": "Atlantic Stage 2, 330 West 16th Street",
+   "description": "New York premiere family musical about Finn, a young shark who dreams of joining the Shark Guard, set in a lively underwater world.",
+   "discipline": "Family/Education",
+   "genre": "family musical",
+   "url": "https://atlantictheater.org/production/finn/",
+   "notes": "Atlantic for Kids",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "4:00 PM",
+   "title": "Carnegie Hall Citywide: Naomi Steele, Mezzo-Soprano / John Arida, Piano",
+   "org": "Carnegie Hall",
+   "location": "St. Paul & St. Andrew United Methodist Church",
+   "description": "Citywide recital by mezzo-soprano Naomi Steele with pianist John Arida.",
+   "discipline": "Music",
+   "genre": "classical vocal recital",
+   "url": "https://www.carnegiehall.org/calendar/2027/01/24/carnegie-hall-citywide-naomi-steele-mezzosoprano-john-arida-piano-0400pm",
+   "notes": "Carnegie Hall Citywide event held off-site",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "5:00 PM",
+   "title": "Schubert's Winterreise",
+   "org": "Chamber Music Society of Lincoln Center",
+   "location": "Alice Tully Hall",
+   "description": "Performance of Schubert's Winterreise song cycle.",
+   "discipline": "Music",
+   "genre": "classical song",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/schuberts-winterreise",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "7:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "7:00 PM",
+   "title": "PROTOTYPE 2027",
+   "org": "Beth Morrison Projects",
+   "location": "New York City",
+   "description": "A date in the 13th PROTOTYPE Festival, New York's festival of new opera and music-theatre, produced by Beth Morrison Projects.",
+   "discipline": "Opera",
+   "genre": "new opera / music-theatre festival",
+   "url": "https://www.prototypefestival.org/calendar",
+   "notes": "Specific production and venue not stated on this page; see festival calendar",
+   "free": false
+  },
+  {
+   "date": "2027-01-24",
+   "time": "",
+   "title": "Innocent Eyes: A Workshop Presentation",
+   "org": "Brooklyn Academy of Music",
+   "location": "BAM",
+   "description": "Catapult Opera presents a workshop of David Hertzberg's new opera about Joan Crawford, centered on a strange enchanted dinner party.",
+   "discipline": "Opera",
+   "genre": "new opera",
+   "url": "https://www.bam.org/innocent-eyes",
+   "notes": "Workshop presentation; time and venue not stated.",
+   "free": false
+  },
+  {
+   "date": "2027-01-26",
+   "time": "7:30 PM",
+   "title": "Beethoven Piano Sonatas V",
+   "org": "Chamber Music Society of Lincoln Center",
+   "location": "Daniel and Joanna S. Rose Studio at CMS",
+   "description": "Part of the Beethoven piano sonata cycle in the Rose Studio. Added date.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-v",
+   "notes": "New date added",
+   "free": false
+  },
+  {
+   "date": "2027-01-26",
+   "time": "7:30 PM",
+   "title": "Mirga Gražinytė-Tyla Conducts Shostakovich's Symphony No. 14",
+   "org": "New York Philharmonic",
+   "location": "Wu Tsai Theater, David Geffen Hall at Lincoln Center",
+   "description": "Britten's Peter Grimes interludes, Elgar's Cello Concerto with Julia Hagen, and Shostakovich's Symphony No. 14 with soprano and bass soloists.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://www.nyphil.org/concerts-tickets/event-calendar",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "7:30 PM",
+   "title": "Beethoven Piano Sonatas V",
+   "org": "Chamber Music Society of Lincoln Center",
+   "location": "Daniel and Joanna S. Rose Studio at CMS",
+   "description": "Part of the Beethoven piano sonata cycle in the Rose Studio. Added date.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/beethoven-piano-sonatas-v",
+   "notes": "New date added",
+   "free": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "8:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "",
+   "title": "A Play: Mae Jemison",
+   "org": "Black Spectrum Theatre Co, Inc.",
+   "location": "Black Spectrum Theatre Co",
+   "description": "A play about Mae Jemison, running Jan 27–30.",
+   "discipline": "Theater",
+   "genre": "play",
+   "url": "",
+   "notes": "Run listed as Wed Jan 27 - Sat Jan 30; showtimes not stated.",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "7:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "7:00 PM",
+   "title": "The Black Monk",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Egor Trukhin's new adaptation of Chekhov's short story about a young philosopher who develops delusions of grandeur and meets seven versions of himself.",
+   "discipline": "Theater",
+   "genre": "Chekhov adaptation",
+   "url": "https://here.org/shows/the-black-monk/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "7:00 PM",
+   "title": "Big City Folk Song Club",
+   "org": "Irish Arts Center",
+   "location": "The Devlin Café at Irish Arts Center, 726 11th Avenue",
+   "description": "Niall Connolly hosts his songwriter concert series for new songs; spring line-up still to be announced.",
+   "discipline": "Music",
+   "genre": "folk / singer-songwriter",
+   "url": "https://irishartscenter.org/event/big-city-folk-song-club-fall-2026-spring-2027",
+   "notes": "Recurring concert series; listed 7:00-10:00pm; Line-up to be announced",
+   "free": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "7:30 PM",
+   "title": "Decoda: of Earth and Air",
+   "org": "Carnegie Hall",
+   "location": "Weill Recital Hall, Carnegie Hall",
+   "description": "Chamber ensemble Decoda performs a program titled of Earth and Air.",
+   "discipline": "Music",
+   "genre": "chamber music",
+   "url": "https://www.carnegiehall.org/calendar/2027/01/28/decoda-0730pm",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "7:30 PM",
+   "title": "Mirga Gražinytė-Tyla Conducts Adès's The Exterminating Angel; Maxim Vengerov Plays Brahms",
+   "org": "New York Philharmonic",
+   "location": "Wu Tsai Theater, David Geffen Hall at Lincoln Center",
+   "description": "Maxim Vengerov plays Brahms's Violin Concerto, alongside Haydn's Le Midi and Adès's Exterminating Angel Symphony.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://www.nyphil.org/concerts-tickets/event-calendar",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "",
+   "title": "EGG; or anything dipped in egg gone soften",
+   "org": "A.R.T./New York",
+   "location": "A.R.T./New York Theatres",
+   "description": "A play by jeremy o'brian about a lovesick songwriter in New York City, developed through National Black Theatre's I Am SOUL residency.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://art-newyork.org/events/egg-or-anything-dipped-in-egg-gone-soften/",
+   "notes": "Run Jan 28–31, 2027; individual showtimes not stated. Listed as first date. Rental venue.",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "",
+   "title": "A Play: Mae Jemison",
+   "org": "Black Spectrum Theatre Co, Inc.",
+   "location": "Black Spectrum Theatre Co",
+   "description": "A play about Mae Jemison, running Jan 27–30.",
+   "discipline": "Theater",
+   "genre": "play",
+   "url": "",
+   "notes": "Run listed as Wed Jan 27 - Sat Jan 30; showtimes not stated.",
+   "free": false
+  },
+  {
+   "date": "2027-01-28",
+   "time": "",
+   "title": "Kyle Sanna: Everything Again Is New (Live Coding with Ensemble)",
+   "org": "National Sawdust",
+   "location": "National Sawdust, 80 North 6th St, Brooklyn",
+   "description": "Premiere of algorithmic compositions for electronics and ensemble, with live coding projected as the music unfolds.",
+   "discipline": "Music",
+   "genre": "live coding / new music",
+   "url": "https://www.nationalsawdust.org/event/kyle-sanna-everything-again-is-new-live-coding-with-ensemble-1-28-2027",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "7:00 PM",
+   "title": "The Black Monk",
+   "org": "HERE",
+   "location": "HERE",
+   "description": "Egor Trukhin's new adaptation of Chekhov's short story about a young philosopher who develops delusions of grandeur and meets seven versions of himself.",
+   "discipline": "Theater",
+   "genre": "Chekhov adaptation",
+   "url": "https://here.org/shows/the-black-monk/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "7:30 PM",
+   "title": "18th Annual Fire This Time Festival",
+   "org": "Apollo Theater",
+   "location": "SoundStage, The Apollo Stages at The Victoria, 233 W 125th St, Third Floor",
+   "description": "Ten-minute play festival spotlighting early-career playwrights of African and African American descent, presented in the Apollo's renovated SoundStage.",
+   "discipline": "Theater",
+   "genre": "ten-minute play festival",
+   "url": "https://www.apollotheater.org/event/the-fire-this-time-festival",
+   "notes": "Ticket price $40",
+   "free": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "7:30 PM",
+   "title": "Mirga Gražinytė-Tyla Conducts Adès's The Exterminating Angel; Maxim Vengerov Plays Brahms",
+   "org": "New York Philharmonic",
+   "location": "Wu Tsai Theater, David Geffen Hall at Lincoln Center",
+   "description": "Maxim Vengerov plays Brahms's Violin Concerto, alongside Haydn's Le Midi and Adès's Exterminating Angel Symphony.",
+   "discipline": "Music",
+   "genre": "classical",
+   "url": "https://www.nyphil.org/concerts-tickets/event-calendar",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "8:00 PM",
+   "title": "Too Bad For Her",
+   "org": "Atlantic Theater Company",
+   "location": "Linda Gross Theater, 336 West 20th Street",
+   "description": "World premiere play by Clare Barron about a thirty-year affair and its consequences, directed by Anne Kauffman.",
+   "discipline": "Theater",
+   "genre": "new play",
+   "url": "https://atlantictheater.org/production/too-bad-for-her/",
+   "notes": "",
+   "free": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "",
+   "title": "A Play: Mae Jemison",
+   "org": "Black Spectrum Theatre Co, Inc.",
+   "location": "Black Spectrum Theatre Co",
+   "description": "A play about Mae Jemison, running Jan 27–30.",
+   "discipline": "Theater",
+   "genre": "play",
+   "url": "",
+   "notes": "Run listed as Wed Jan 27 - Sat Jan 30; showtimes not stated.",
    "free": false
   }
  ]
