@@ -455,7 +455,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.baryshnikovarts.org/"
    }
   },
@@ -471,7 +471,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bax.org/"
    }
   },
@@ -1270,7 +1270,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.gemsny.org/"
    }
   },
@@ -2495,10 +2495,15 @@
    "performing_arts_majority": true,
    "active": true,
    "discovery": {
-    "status": "error",
-    "checked": "2026-11-30",
-    "note": "timed out or crashed"
-   }
+    "status": "ok",
+    "checked": "2026-12-07",
+    "note": "1 dates in window at https://my.onecause.com/event/organizations/ead139b7-0b61-4288-95ad-0e5e72388f9f/events/vevt:94cb08c6-b398-460a-930e-ac5ccadcd50b/home/story"
+   },
+   "pages": [
+    {
+     "url": "https://my.onecause.com/event/organizations/ead139b7-0b61-4288-95ad-0e5e72388f9f/events/vevt:94cb08c6-b398-460a-930e-ac5ccadcd50b/home/story"
+    }
+   ]
   },
   {
    "slug": "new-york-theatre-ballet",
@@ -4415,7 +4420,7 @@
    "active": true,
    "discovery": {
     "status": "error",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "timed out or crashed"
    }
   },
@@ -4892,7 +4897,7 @@
    "active": true,
    "discovery": {
     "status": "error",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "timed out or crashed"
    }
   },
@@ -5186,7 +5191,7 @@
    "active": true,
    "discovery": {
     "status": "unreachable",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "note": "homepage did not load: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.evidencedance.com/"
    }
   },
